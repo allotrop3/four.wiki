@@ -6,9 +6,9 @@ Entity is the base class from which all classes in the framework inherit.
 new Four.Entity({ name* })
 ```
 
-| Name | Type | Default | Description
+Name | Type | Default | Description
 --- | --- | --- | --- | ---
-| `name` | _`string`_ | `entity` | Specifies the entities friendly name.
+`name` | _`string`_ | `entity` | Specifies the entities friendly name.
 
 ## Classes
 
@@ -43,7 +43,7 @@ The entities` friendly name.
 Auto-generate the entities index based on the number of instantiations of its basename.
 
 Name | Type | Default | Description
---- | --- | ---
+--- | --- | --- | ---
 `name` | `string` | | Specifies the entities friendly name.
 
 **`is(identity)`** → _`boolean`_
@@ -51,5 +51,5 @@ Name | Type | Default | Description
 Validate the identity of an entity against the given identity.
 
 Name | Type | Default | Description
---- | --- | ---
+--- | --- | --- | ---
 `identity` | _`boolean`_ | | Specifies the entity name to check against.
