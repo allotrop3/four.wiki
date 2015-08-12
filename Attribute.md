@@ -9,7 +9,7 @@ new Four.Attribute({ name, program*, attribute*, length, format, normalize, offs
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `attribute` | Specifies the entities friendly name.
-`program` | _**`Entity.Program`**_ | | Specifies the program in which the generic vertex attribute is used.
+`program` | [_**`Entity.Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the generic vertex attribute is used.
 `attribute` | _`string`_ | | Specifies the generic vertex attribute name as used in the shader.
 `length` | _`number`_ | | Specifies the number of components per generic vertex attribute. Must be 1, 2, 3, 4.
 `format` | _`number`_ | `gl.FLOAT` | Specifies the data type of each component in the array.
