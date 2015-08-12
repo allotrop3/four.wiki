@@ -3,7 +3,7 @@
 Entity is the base class from which all classes in the framework inherit.
 
 ```javascript
-new Four.Entity()
+new Four.Entity({ name })
 ```
 
 | Name | Type | Attributes | Default | Description
