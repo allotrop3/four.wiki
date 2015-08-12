@@ -46,7 +46,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | `string` | | Specifies the entities friendly name.
 
-**`is(identity)`** → _`boolean`_
+_`boolean`_ **`is(identity)`**
 
 Validate the identity of an entity against the given identity.
 
