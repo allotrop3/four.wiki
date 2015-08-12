@@ -8,7 +8,7 @@ new Four.Entity({ name* })
 
 | Name | Type | Default | Description
 --- | --- | --- | --- | ---
-| `name` | `string` | `entity` | Specifies the entities friendly name.
+| `name` | _`string`_ | `entity` | Specifies the entities friendly name.
 
 ## Classes
 
@@ -38,18 +38,18 @@ The entities` friendly name.
 
 ## Methods
 
-**`index(name)`** → `{string}`
+**`index(name)`** → _`string`_
 
 Auto-generate the entities index based on the number of instantiations of its basename.
 
-Name | Type | Description
+Name | Type | Default | Description
 --- | --- | ---
-`name` | `string` | Specifies the entities friendly name.
+`name` | `string` | | Specifies the entities friendly name.
 
-**`is(identity)`** → `{boolean}`
+**`is(identity)`** → _`boolean`_
 
 Validate the identity of an entity against the given identity.
 
-Name | Type | Description
+Name | Type | Default | Description
 --- | --- | ---
-identity | boolean | Specifies the entity name to check against.
+`identity` | _`boolean`_ | | Specifies the entity name to check against.
