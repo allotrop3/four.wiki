@@ -6,9 +6,6 @@ This provides a wrapper to simplify locating, enabling and disabling generic ver
 new Four.Attribute({ name })
 ```
 
-_optional_ `string` `name` - Specifies the entities friendly name.  
-_required_ `program` **`Entity.Program`** - Specifies the program in which the generic vertex attribute is used.
-
 Type | Parameter | Default | Description
 --- | --- | --- | ---
 _`string`_ | `name` | `attribute` | Specifies the entities friendly name.
