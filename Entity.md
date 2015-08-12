@@ -38,7 +38,7 @@ The entities` friendly name.
 
 ## Methods
 
-**`index(name)`** → _`string`_
+_`string`_ **`index(name)`**
 
 Auto-generate the entities index based on the number of instantiations of its basename.
 
