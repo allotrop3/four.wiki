@@ -12,19 +12,19 @@ Name | Type | Default | Description
 
 ## Classes
 
-- Attribute
-- Fluid
-- Framebuffer
-- Mesh
-- MeshLoader
-- Program
-- Renderbuffer
-- Renderer
-- Shader
-- Structure
-- Texture
-- Uniform
-- VertexArrayObject
+- [Attribute](/allotrop3/four/wiki/Attribute)
+- [Fluid](/allotrop3/four/wiki/Fluid)
+- [Framebuffer](/allotrop3/four/wiki/Framebuffer)
+- [Mesh](/allotrop3/four/wiki/Mesh)
+- [MeshLoader](/allotrop3/four/wiki/MeshLoader)
+- [Program](/allotrop3/four/wiki/Program)
+- [Renderbuffer](/allotrop3/four/wiki/Renderbuffer)
+- [Renderer](/allotrop3/four/wiki/Renderer)
+- [Shader](/allotrop3/four/wiki/Shader)
+- [Structure](/allotrop3/four/wiki/Structure)
+- [Texture](/allotrop3/four/wiki/Texture)
+- [Uniform](/allotrop3/four/wiki/Uniform)
+- [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
 
 ## Members
 
