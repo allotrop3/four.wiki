@@ -47,3 +47,11 @@ The front most boundary of the projection.
 **`far`** :`number`
 
 The back most boundary of the projection.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+
+_`undefined`_ **`bind()`**
+
+Specify the value of the uniform variables for the current program object; disable depth testing and set the viewport boundaries with the given bounds.
