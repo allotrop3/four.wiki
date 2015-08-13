@@ -51,5 +51,3 @@ Restore the default framebuffer as the destination for rendering.
 _`undefined`_ **`flush()`**
 
 Flush the contents of the active framebuffer.
-
----------
