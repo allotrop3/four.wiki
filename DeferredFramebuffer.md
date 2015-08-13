@@ -25,3 +25,7 @@ The framebuffer object used as the destination for rendering.
 **`colorAttachment`** :[_**`DataTexture`**_](/allotrop3/four/wiki/DataTexture)
 
 The framebuffer object color attachment.
+
+**`depthAttachment`** :[_**`Renderbuffer`**_](/allotrop3/four/wiki/Renderbuffer)
+
+The framebuffer object depth attachment.
