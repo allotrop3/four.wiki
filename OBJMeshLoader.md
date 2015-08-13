@@ -1,0 +1,6 @@
+## [Entity](/allotrop3/four/wiki/Entity).[MeshLoader](/allotrop3/four/wiki/MeshLoader).Attribute
+
+An OBJ mesh loader is a .obj file parser that extracts the collections of vertices and faces that define a shape. It may also include data to shade the mesh, such as vertex colors, coordinates and per-vertex/face normals.
+
+```javascript
+```
