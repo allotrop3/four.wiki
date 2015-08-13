@@ -1,0 +1,28 @@
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).DirectionalLight
+
+A directional light radiates light in a specific direction.
+
+```javascript
+new Four.DirectionalLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, intensity, location*, direction })
+```
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`name` | _`string`_ | `orthographic.camera` | Specifies the entities friendly name.
+`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the camera is used.
+`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`ambient` | `vec3` | | Specifies the ambient component of the light source.
+`diffuse` | `vec3` | | Specifies the diffuse component of the light source.
+`specular` | `vec3` | | Specifies the specular component of the light source.
+`intensity` | `number` | `1` | Specifies the intensity of the light source.
+`location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
+`direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the light aimed.
+
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
+
+**`direction`** :`vec3`
+
+The position at which the light aimed.
