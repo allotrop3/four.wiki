@@ -70,7 +70,7 @@ The translation of the mesh.
 
 > See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`draw({ primitive*, offset*, count* })`**
+_`undefined`_ **`draw({ primitive, offset, count })`**
 
 Render the mesh to the active framebuffer object.
 
