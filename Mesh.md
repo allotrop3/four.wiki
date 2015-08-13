@@ -47,3 +47,35 @@ The mesh vertex normals.
 **`indices`** :`boolean|Array`
 
 The indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
+
+**`usage`** :`number`
+
+The expected usage pattern of the data store.
+
+**`material`** :[_**`Material*`**_](/allotrop3/four/wiki/Material)
+
+The visual make-up of the mesh.
+
+**`scale`** :`vec3`
+
+The scale of the mesh.
+
+**`rotation`** :`number`
+
+The rotation of the mesh in degrees.
+
+**`translation`** :`vec3`
+
+The translation of the mesh.
+
+## Methods
+
+> See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
+
+_`undefined`_ **`draw({ primitive*, offset*, count* })`**
+
+Render the mesh to the active framebuffer object.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`primitive ` | `number ` | `gl.TRIANGLES` | Specifies what kind of primitives to render - `gl[LINES|LINE_STRIP|LINE_LOOP|TRIANGLES|TRIANGLE_STRIP|TRIANGLE_FAN|POINTS]`
