@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Framebuffer](/allotrop3/four/wiki/Framebuffer).DeferredFramebuffer
+> ## [Entity](/allotrop3/four/wiki/Entity).[Framebuffer](/allotrop3/four/wiki/Framebuffer).DeferredFramebuffer
 
 A deferred framebuffer encapsulates user-created framebuffer objects that can be used as the destination for rendering. Framebuffer objects require a color and, optionally, depth attachment to retain the rendered content.
 
