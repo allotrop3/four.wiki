@@ -17,3 +17,7 @@ Name | Type | Default | Description
 `specular` | `vec3` | | Specifies the specular component of the light source.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
 `location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
+
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure).
