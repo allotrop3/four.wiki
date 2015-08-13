@@ -8,7 +8,7 @@ new Four.DirectionalLight({ name, program*, path, uniforms, ambient*, diffuse*, 
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`name` | _`string`_ | `orthographic.camera` | Specifies the entities friendly name.
+`name` | _`string`_ | `directional.light` | Specifies the entities friendly name.
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the camera is used.
 `path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location', 'vec3 direction']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
@@ -26,3 +26,7 @@ Name | Type | Default | Description
 **`direction`** :`vec3`
 
 The position at which the light aimed.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
