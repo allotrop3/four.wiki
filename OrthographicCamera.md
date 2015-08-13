@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Camera](/allotrop3/four/wiki/Camera).OrthographicCamera
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Camera](/allotrop3/four/wiki/Camera).OrthographicCamera
 
 An orthographic camera produces a two dimensional projection into framebuffers.
 
