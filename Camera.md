@@ -51,13 +51,19 @@ _`undefined`_ **`bind()`**
 
 Specify the value of the uniform variables for the current program object.
 
+
+
 _`undefined`_ **`save()`**
 
 Save the current state of the camera into the view transformation stack.
 
+
+
 _`undefined`_ **`restore()`**
 
 Revert the current view state to the previously saved state in view transformation stack.
+
+
 
 _`undefined`_ **`scale(scaleX*, scaleY*, scaleZ*)`**
 
@@ -69,6 +75,8 @@ Name | Type | Default | Description
 `scaleY` | `number` | | Specifies the scale multiplier along the y axis.
 `scaleZ` | `number` | | Specifies the scale multiplier along the z axis.
 
+
+
 _`undefined`_ **`scaleX(scale*)`**
 
 Zoom the camera by a given multiplier along the x axis.
@@ -76,6 +84,8 @@ Zoom the camera by a given multiplier along the x axis.
 Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the x axis.
+
+
 
 _`undefined`_ **`scaleY(scale*)`**
 
@@ -85,6 +95,8 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the y axis.
 
+
+
 _`undefined`_ **`scaleZ(scale*)`**
 
 Zoom the camera by a given multiplier along the z axis.
@@ -93,11 +105,43 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the z axis.
 
+
+
 _`undefined`_ **`rotate(rotation*, pivot)`**
 
-Rotate the camera by a given amount around the given axis. The amount should be provided in degrees.
+Rotate the camera by a given amount around the given axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `rotation` | `number` | | Specifies the rotation in degrees around the given pivot.
 `pivot` | `string` | `y` | Specifies the axis around which to rotate the view.
+
+
+
+_`undefined`_ **`rotateX(rotation*)`**
+
+Rotate the camera by a given amount around the x axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`rotation` | `number` | | Specifies the rotation in degrees around the x axis.
+
+
+
+_`undefined`_ **`rotateY(rotation*)`**
+
+Rotate the camera by a given amount around the y axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`rotation` | `number` | | Specifies the rotation in degrees around the y axis.
+
+
+
+_`undefined`_ **`rotateZ(rotation*)`**
+
+Rotate the camera by a given amount around the z axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`rotation` | `number` | | Specifies the rotation in degrees around the z axis.
