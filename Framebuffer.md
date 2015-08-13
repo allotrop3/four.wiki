@@ -26,7 +26,7 @@ The framebuffer is set to `null` and thus references the default framebuffer as 
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`bind(flush*)`**
+_`undefined`_ **`bind(flush)`**
 
 Bind the framebuffer as the destination for rendering until it is deleted or another framebuffer is bound.
 
