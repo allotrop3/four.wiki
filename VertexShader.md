@@ -10,3 +10,11 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `vertex.shader` | Specifies the entities friendly name.
 `path`	| `string` | | Specifies the relative path to the shader file.
+
+## Properties
+
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Shader](/allotrop3/four/wiki/Shader).
+
+## Methods
+
+> See inherited methods – [Entity](/allotrop3/four/wiki/Entity) and [Shader](/allotrop3/four/wiki/Shader).
