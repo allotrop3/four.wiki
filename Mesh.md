@@ -17,3 +17,33 @@ Name | Type | Default | Description
 `indices` | `boolean|Array` | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
 `usage` | `number` | `gl.STATIC_DRAW` | Specifies the expected usage pattern of the data store.
 `material` | [_**`Material*`**_](/allotrop3/four/wiki/Material) | | Specifies the visual make-up of the mesh.
+
+## Properties
+
+**`name`** :`string`
+
+The entities` friendly name.
+
+**`vao`** :[_**`VertexArrayObject`**_](/allotrop3/four/wiki/VertexArrayObject)
+
+The vertex array object via which the mesh data is stored and sent to the shader.
+
+**`vertices`** :`Array`
+
+The mesh vertex positions.
+
+**`colors`** :`Array`
+
+The mesh vertex colors.
+
+**`uvs`** :`Array`
+
+The mesh vertex texture mapping coordinates.
+
+**`normals`** :`Array`
+
+The mesh vertex normals.
+
+**`indices`** :`boolean|Array`
+
+The indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
