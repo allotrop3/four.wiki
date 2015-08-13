@@ -29,7 +29,7 @@ The shader `struct` path to the uniform, if required.
 
 **`uniforms`** :`Array`
 
-The collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used.
+The collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 
 ## Methods
 
