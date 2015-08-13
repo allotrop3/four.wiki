@@ -35,7 +35,7 @@ The illuminated field of the light source.
 
 **`direction`** :`vec3`
 
-The position at which the light aimed.
+The position at which the light is aimed.
 
 ## Methods
 
