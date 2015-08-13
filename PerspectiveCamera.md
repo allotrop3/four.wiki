@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Camera](/allotrop3/four/wiki/Camera).PerspectiveCamera
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Camera](/allotrop3/four/wiki/Camera).PerspectiveCamera
 
 An perspective camera produces a three dimensional projection into framebuffers.
 
@@ -24,7 +24,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Camera](/allotrop3/four/wiki/Camera).
 
 **`width`** :`number`
 
@@ -52,7 +52,7 @@ The orientation of the projection.
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Camera](/allotrop3/four/wiki/Camera).
 
 _`undefined`_ **`bind()`**
 
