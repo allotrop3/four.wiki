@@ -1,1 +1,1 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure].Camera
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Camera
