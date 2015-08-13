@@ -46,7 +46,7 @@ The offset of the first component of the first generic vertex attribute in the a
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity)
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
 _`undefined`_ **`disable()`**
 
