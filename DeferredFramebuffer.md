@@ -29,3 +29,7 @@ The framebuffer object color attachment.
 **`depthAttachment`** :[_**`Renderbuffer`**_](/allotrop3/four/wiki/Renderbuffer)
 
 The framebuffer object depth attachment.
+
+## Methods
+
+See [Framebuffer](/allotrop3/four/wiki/Framebuffer).
