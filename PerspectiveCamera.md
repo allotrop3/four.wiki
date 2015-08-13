@@ -49,3 +49,11 @@ The position of the projection.
 **`up`** :`vec3`
 
 The orientation of the projection.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+
+_`undefined`_ **`bind()`**
+
+Specify the value of the uniform variables for the current program object; enable depth testing and set the viewport boundaries with the given bounds.
