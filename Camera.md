@@ -42,3 +42,29 @@ The normal matrix is the transpose of the modelview matrix. It is used to orient
 **`stack`** :`Array`
 
 The view transformation stack to retain saved modelview states.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
+
+_`undefined`_ **`bind()`**
+
+Specify the value of the uniform variables for the current program object.
+
+_`undefined`_ **`save()`**
+
+Save the current state of the camera into the view transformation stack.
+
+_`undefined`_ **`restore()`**
+
+Revert the current view state to the previously saved state in view transformation stack.
+
+_`undefined`_ **`scale(scaleX, scaleY, scaleZ)`**
+
+Zoom the camera by a given multiplier.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`scaleX` | `number` | | Scale multiplier along the x axis.
+`scaleY` | `number` | | Scale multiplier along the y axis.
+`scaleZ` | `number` | | Scale multiplier along the z axis.
