@@ -18,6 +18,13 @@ Name | Type | Default | Description
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
 `location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
 
+## Classes
+
+- [DirectionalLight](/allotrop3/four/wiki/DirectionalLight)
+- [PointLight](/allotrop3/four/wiki/PointLight)
+- [SpotLight](/allotrop3/four/wiki/SpotLight)
+
 ## Properties
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure).
+
