@@ -2,6 +2,10 @@
 
 A camera simplifies transforming the perspective of the view, including scaling, rotating and translating, thereby configuring projections into framebuffers or output display.
 
+```javascript
+new Four.Camera({ name, program*, path*, uniforms, background })
+```
+
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `camera` | Specifies the entities friendly name.
@@ -9,3 +13,32 @@ Name | Type | Default | Description
 `path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `background` | `vec4` | `[0, 0, 0, 1]` | Specifies the clear value for the color buffers.
+
+## Classes
+
+- [OrthographicCamera](/allotrop3/four/wiki/OrthographicCamera)
+- [PerspectiveCamera](/allotrop3/four/wiki/PerspectiveCamera)
+
+## Properties
+
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
+
+**`background`** :`vec4`
+
+The clear value for the color buffers.
+
+**`modelViewMatrix`** :`mat4`
+
+The modelview matrix contains modeling and viewing transformations, which transform object space coordinates into eye space coordinates.
+
+**`projectionMatrix`** :`mat4`
+
+The projection matrix contains the transformation calls it needs to transform eye space coordinates into clip coordinates.
+
+**`normalMatrix`** :`mat4`
+
+The normal matrix is the transpose of the modelview matrix. It is used to orient vertex normals correctly based on the on the transformation of its governing mesh.
+
+**`stack`** :`Array`
+
+The view transformation stack to retain saved modelview states.
