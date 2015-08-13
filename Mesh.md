@@ -16,4 +16,4 @@ Name | Type | Default | Description
 `normals` | `Array` | `[]` | Specifies the mesh vertex normals.
 `indices` | `boolean|Array` | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
 `usage` | `number` | `gl.STATIC_DRAW` | Specifies the expected usage pattern of the data store.
-`material` | [_**`Material`**_](/allotrop3/four/wiki/Material)|[_**`PhongMaterial`**_](/allotrop3/four/wiki/PhongMaterial) | Specifies the visual make-up of the mesh.
+`material` | [_**`Material`**_](/allotrop3/four/wiki/Material**) | Specifies the visual make-up of the mesh.
