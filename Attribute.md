@@ -62,6 +62,8 @@ Name | Type | Default | Description
 
 _`number`_ **`getByteCount(bytes)`**
 
+---------
+
 Compute and return the number of occupying bytes.
 
 Name | Type | Default | Description
