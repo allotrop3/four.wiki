@@ -1,7 +1,19 @@
-> ## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Light
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Light
 
 A light source to globally illuminate the scene.
 
 ```javascript
 new Four.Light({ name, program*, path, uniforms, ambient*, diffuse*, specular*, intensity, location* })
 ```
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`name` | _`string`_ | `orthographic.camera` | Specifies the entities friendly name.
+`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the camera is used.
+`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | `Array` | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`ambient` | `vec3` | | Specifies the ambient component of the light source.
+`diffuse` | `vec3` | | Specifies the diffuse component of the light source.
+`specular` | `vec3` | | Specifies the specular component of the light source.
+`intensity` | `number` | `1` | Specifies the intensity of the light source.
+`location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
