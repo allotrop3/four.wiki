@@ -14,7 +14,7 @@ Name | Type | Default | Description
 `colors` | `Array` | `[]` | Specifies the mesh vertex colors.
 `uvs` | `Array` | `[]` | Specifies the mesh vertex texture mapping coordinates.
 `normals` | `Array` | `[]` | Specifies the mesh vertex normals.
-`indices` | `boolean|Array` | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
+`indices` | `boolean | Array` | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
 `usage` | `number` | `gl.STATIC_DRAW` | Specifies the expected usage pattern of the data store.
 `material` | [_**`Material*`**_](/allotrop3/four/wiki/Material) | | Specifies the visual make-up of the mesh.
 
@@ -44,7 +44,7 @@ The mesh vertex texture mapping coordinates.
 
 The mesh vertex normals.
 
-**`indices`** :`boolean|Array`
+**`indices`** :`boolean | Array`
 
 The indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
 
