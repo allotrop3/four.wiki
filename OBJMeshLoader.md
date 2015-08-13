@@ -3,7 +3,7 @@
 An OBJ mesh loader is a .obj file parser that extracts the collections of vertices and faces that define a shape. It may also include data to shade the mesh, such as vertex colors, coordinates and per-vertex/face normals.
 
 ```javascript
-new Four.OBJMeshLoader({ name*, path })
+new Four.OBJMeshLoader({ name, path* })
 ```
 
 Name | Type | Default | Description
