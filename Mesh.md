@@ -78,4 +78,4 @@ Render the mesh to the active framebuffer object.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`primitive ` | `number ` | `gl.TRIANGLES` | Specifies what kind of primitives to render - `gl[LINES|LINE_STRIP|LINE_LOOP|TRIANGLES|TRIANGLE_STRIP|TRIANGLE_FAN|POINTS]`
+`primitive ` | `number ` | `gl.TRIANGLES` | Specifies what kind of primitives to render - `gl[LINES | LINE_STRIP | LINE_LOOP | TRIANGLES | TRIANGLE_STRIP | TRIANGLE_FAN | POINTS]`
