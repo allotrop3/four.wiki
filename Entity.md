@@ -46,7 +46,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | `string` | | Specifies the entities friendly name.
 
----------
+
 
 _`boolean`_ **`is(identity)`**
 
