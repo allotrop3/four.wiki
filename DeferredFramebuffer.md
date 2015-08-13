@@ -32,4 +32,4 @@ The framebuffer object depth attachment.
 
 ## Methods
 
-See [Framebuffer](/allotrop3/four/wiki/Framebuffer).
+See inherited methods – [Framebuffer](/allotrop3/four/wiki/Framebuffer).
