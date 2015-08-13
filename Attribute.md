@@ -18,7 +18,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties – [Entity](/allotrop3/four/wiki/Entity)
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
 
 **`attribute`** :`string`
 
