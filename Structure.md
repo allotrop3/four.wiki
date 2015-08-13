@@ -18,3 +18,21 @@ Name | Type | Default | Description
 - [Camera](/allotrop3/four/wiki/Camera)
 - [Light](/allotrop3/four/wiki/Light)
 - [Material](/allotrop3/four/wiki/Material)
+
+## Properties
+
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
+
+**`path`** :`string`
+
+The shader `struct` path to the uniform, if required.
+
+**`uniforms`** :`Array`
+
+The collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used.
+
+## Methods
+
+_`undefined`_ **`bind()`**
+
+Bind the structure.
