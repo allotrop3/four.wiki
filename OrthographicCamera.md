@@ -19,3 +19,31 @@ Name | Type | Default | Description
 `bottom` | `number` | `-1` | Specifies the bottom most boundary of the projection.
 `near` | `number` | `0.1` | Specifies the front most boundary of the projection.
 `far` | `number` | `1000` | Specifies the back most boundary of the projection.
+
+## Properties
+
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+
+**`left`** :`number`
+
+The left most boundary of the projection.
+
+**`right`** :`number`
+
+The right most boundary of the projection.
+
+**`top`** :`number`
+
+The top most boundary of the projection.
+
+**`bottom`** :`number`
+
+The bottom most boundary of the projection.
+
+**`near`** :`number`
+
+The front most boundary of the projection.
+
+**`far`** :`number`
+
+The back most boundary of the projection.
