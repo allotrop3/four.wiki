@@ -145,3 +145,45 @@ Rotate the camera by a given amount around the z axis.
 Name | Type | Default | Description
 --- | --- | --- | ---
 `rotation` | `number` | | Specifies the rotation in degrees around the z axis.
+
+
+
+_`undefined`_ **`translate(translateX, translateY, translateZ)`**
+
+Translate the camera by given translation units.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`translateX` | `number` | | Specifies the translation along the x axis.
+`translateY` | `number` | | Specifies the translation along the y axis.
+`translateZ` | `number` | | Specifies the translation along the z axis.
+
+
+
+_`undefined`_ **`translateX(translate)`**
+
+Translate the camera by given translation units along the x axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`translate` | `number` | | Specifies the translation along the x axis.
+
+
+
+_`undefined`_ **`translateY(translate)`**
+
+Translate the camera by given translation units along the y axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`translate` | `number` | | Specifies the translation along the y axis.
+
+
+
+_`undefined`_ **`translateZ(translate)`**
+
+Translate the camera by given translation units along the z axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`translate` | `number` | | Specifies the translation along the z axis.
