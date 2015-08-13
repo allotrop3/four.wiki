@@ -23,3 +23,15 @@ The entities` friendly name.
 **`buffer `** :`null`
 
 The framebuffer is set to `null` and thus references the default framebuffer as the destination for rendering.
+
+## Methods
+
+_`undefined`_ **`bind(flush*)`**
+
+Bind the framebuffer as the destination for rendering until it is deleted or another framebuffer is bound.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`flush ` | `boolean ` | `true` | Specifies the whether to flush the contents of the active framebuffer. The initial value is set to `true`.
+
+---------
