@@ -13,7 +13,6 @@ Name | Type | Default | Description
 ## Classes
 
 - [Attribute](/allotrop3/four/wiki/Attribute)
-- [Fluid](/allotrop3/four/wiki/Fluid)
 - [Framebuffer](/allotrop3/four/wiki/Framebuffer)
 - [Mesh](/allotrop3/four/wiki/Mesh)
 - [MeshLoader](/allotrop3/four/wiki/MeshLoader)
