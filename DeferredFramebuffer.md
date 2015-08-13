@@ -3,7 +3,7 @@
 A deferred framebuffer encapsulates user-created framebuffer objects that can be used as the destination for rendering. Framebuffer objects require a color and, optionally, depth attachment to retain the rendered content.
 
 ```javascript
-new DeferredFramebuffer({ name*, colorAttachment, depthAttachment })
+new Four.DeferredFramebuffer({ name*, colorAttachment, depthAttachment })
 ```
 
 Name | Type | Default | Description
