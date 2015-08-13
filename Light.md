@@ -26,7 +26,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure).
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
 **`ambient`** :`vec3`
 
