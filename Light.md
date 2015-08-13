@@ -28,3 +28,22 @@ Name | Type | Default | Description
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure).
 
+**`ambient`** :`vec3`
+
+The ambient component of the light source.
+
+**`diffuse`** :`vec3`
+
+The diffuse component of the light source.
+
+**`specular`** :`vec3`
+
+The specular component of the light source.
+
+**`intensity`** :`number`
+
+The light intensity of the light source.
+
+**`location`** :`vec3`
+
+The location of the light source.
