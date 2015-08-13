@@ -11,3 +11,10 @@ Name | Type | Default | Description
 `name` | `string` | `mesh.loader` | Specifies the entities friendly name.
 `path` | `string` | | Specifies the relative path to the mesh file.
 
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [MeshLoader](/allotrop3/four/wiki/MeshLoader).
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [MeshLoader](/allotrop3/four/wiki/MeshLoader).
