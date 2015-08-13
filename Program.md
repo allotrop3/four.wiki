@@ -5,3 +5,9 @@ A program is an object to which shader objects can be attached. This provides a 
 ```javascript
 new Four.Program({ name*, vertexShader, fragmentShader })
 ```
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`name` | `string` | `program` | Specifies the entities friendly name.
+`vertexShader` | [VertexShader](/allotrop3/four/wiki/VertexShader) | | Specifies the vertex shader.
+`fragmentShader` | [FragmentShader](/allotrop3/four/wiki/FragmentShader) | | Specifies the fragment shader.
