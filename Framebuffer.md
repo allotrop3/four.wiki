@@ -16,9 +16,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-**`name`** :`string`
-
-The entities` friendly name.
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity)
 
 **`buffer `** :`null`
 
