@@ -21,3 +21,31 @@ Name | Type | Default | Description
 `direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the projection is aimed.
 `location` | `vec3` | | Specifies the position of the projection.
 `up` | `vec3` | `[0, 1, 0]` | Specifies the orientation of the projection.
+
+## Properties
+
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+
+**`width`** :`number`
+
+The projection width. The initial value is set to the width of the canvas.
+
+**`height`** :`number`
+
+The projection height. The initial value is set to the height of the canvas.
+
+**`fov`** :`number`
+
+The field of view of the projection.
+
+**`direction`** :`vec3`
+
+The position at which the projection is aimed.
+
+**`location`** :`vec3`
+
+The position of the projection.
+
+**`up`** :`vec3`
+
+The orientation of the projection.
