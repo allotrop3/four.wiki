@@ -52,6 +52,8 @@ _`undefined`_ **`disable()`**
 
 Disable generic vertex attribute array.
 
+---------
+
 _`undefined`_ **`enable(stride*)`**
 
 Enable generic vertex attribute and define an array of generic vertex attribute data.
