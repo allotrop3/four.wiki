@@ -1,0 +1,1 @@
+# [Entity](/allotrop3/four/wiki/Entity).[Framebuffer](/allotrop3/four/wiki/Framebuffer).DeferredFramebuffer
