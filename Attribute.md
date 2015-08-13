@@ -59,3 +59,11 @@ Enable generic vertex attribute and define an array of generic vertex attribute 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `stride` | `number ` | 0 | Specifies the byte offset between consecutive generic vertex attributes. If `stride` is `0`, the generic vertex attributes are understood to be tightly packed in the array. The initial value is `0`.
+
+_`number`_ **`getByteCount(bytes)`**
+
+Compute and return the number of occupying bytes.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`bytes` | `number ` | | Specifies the number of bytes per component.
