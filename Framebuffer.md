@@ -34,19 +34,19 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `flush ` | `boolean ` | `true` | Specifies the whether to flush the contents of the active framebuffer. The initial value is set to `true`.
 
----------
+
 
 _`undefined|Error`_ **`check()`**
 
 Validates the compile status of the active framebuffer.
 
----------
+
 
 _`undefined`_ **`unbind()`**
 
 Restore the default framebuffer as the destination for rendering.
 
----------
+
 
 _`undefined`_ **`flush()`**
 
