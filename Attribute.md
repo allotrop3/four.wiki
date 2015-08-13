@@ -16,7 +16,7 @@ Name | Type | Default | Description
 `normalized` | _`boolean`_ | `false` | Specifies whether fixed-point data values should be normalized (`true`) or converted directly as fixed-point values (`false`) when they are accessed.
 `offset` | _`number`_ | `0` | Specifies the offset of the first component of the first generic vertex attribute in the array in the data store of the buffer currently bound to the `gl.ARRAY_BUFFER`. The initial value is `0`.
 
-## Members
+## Properties
 
 **`name`** :`string`
 
@@ -37,3 +37,12 @@ The number of components per generic vertex attribute. Must be 1, 2, 3, 4.
 **`location`** :`number`
 
 The index of the generic vertex attribute.
+
+**`normalized`** :`number`
+
+Specifies whether fixed-point data values should be normalized (`true`) or converted directly as fixed-point values (false) when they are accessed.
+
+**`offset`** :`number`
+
+The offset of the first component of the first generic vertex attribute in the array in the data store of the buffer currently bound to the `gl.ARRAY_BUFFER`. The initial value is `0`.
+
