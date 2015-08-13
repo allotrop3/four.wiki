@@ -26,7 +26,7 @@ Name | Type | Default | Description
 - [Uniform](/allotrop3/four/wiki/Uniform)
 - [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
 
-## Members
+## Properties
 
 **`basename`** :`string`
 
