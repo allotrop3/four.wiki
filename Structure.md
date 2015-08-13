@@ -33,6 +33,8 @@ The collection of related uniform variables as is declared in the shader. The na
 
 ## Methods
 
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
+
 _`undefined`_ **`bind()`**
 
 Bind the structure.
