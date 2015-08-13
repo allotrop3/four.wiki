@@ -20,7 +20,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
 
 **`vao`** :[_**`VertexArrayObject`**_](/allotrop3/four/wiki/VertexArrayObject)
 
