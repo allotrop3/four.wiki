@@ -52,7 +52,7 @@ _`undefined`_ **`disable()`**
 
 Disable generic vertex attribute array.
 
----------
+
 
 _`undefined`_ **`enable(stride*)`**
 
@@ -62,7 +62,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `stride` | `number ` | `0` | Specifies the byte offset between consecutive generic vertex attributes. If `stride` is `0`, the generic vertex attributes are understood to be tightly packed in the array. The initial value is `0`.
 
----------
+
 
 _`number`_ **`getByteCount(bytes)`**
 
