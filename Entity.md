@@ -38,16 +38,6 @@ The entities` friendly name.
 
 ## Methods
 
-_`string`_ **`index(name)`**
-
-Auto-generate the entities index based on the number of instantiations of its basename.
-
-Name | Type | Default | Description
---- | --- | --- | ---
-`name` | `string` | | Specifies the entities friendly name.
-
-
-
 _`boolean`_ **`is(identity)`**
 
 Validate the identity of an entity against the given identity.
