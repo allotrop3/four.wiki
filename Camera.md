@@ -68,3 +68,27 @@ Name | Type | Default | Description
 `scaleX` | `number` | | Scale multiplier along the x axis.
 `scaleY` | `number` | | Scale multiplier along the y axis.
 `scaleZ` | `number` | | Scale multiplier along the z axis.
+
+_`undefined`_ **`scaleX(scale)`**
+
+Zoom the camera by a given multiplier along the x axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`scale` | `number` | | Scale multiplier along the x axis.
+
+_`undefined`_ **`scaleY(scale)`**
+
+Zoom the camera by a given multiplier along the y axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`scale` | `number` | | Scale multiplier along the y axis.
+
+_`undefined`_ **`scaleZ(scale)`**
+
+Zoom the camera by a given multiplier along the z axis.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`scale` | `number` | | Scale multiplier along the z axis.
