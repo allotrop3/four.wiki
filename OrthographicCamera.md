@@ -22,7 +22,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Camera](/allotrop3/four/wiki/Camera).
 
 **`left`** :`number`
 
@@ -50,7 +50,7 @@ The back most boundary of the projection.
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Camera](/allotrop3/four/wiki/Camera).
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Camera](/allotrop3/four/wiki/Camera).
 
 _`undefined`_ **`bind()`**
 
