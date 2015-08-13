@@ -14,6 +14,8 @@ Name | Type | Default | Description
 
 ## Properties
 
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Framebuffer](/allotrop3/four/wiki/Framebuffer).
+
 **`buffer`** :`WebGLFramebuffer`
 
 The framebuffer object used as the destination for rendering.
