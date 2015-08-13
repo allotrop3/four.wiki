@@ -1,0 +1,32 @@
+## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).PointLight
+
+A point light radiates light in all directions from the given location, however has a limited reach.
+
+```javascript
+new Four.PointLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, fade*, intensity, location* })
+```
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`name` | _`string`_ | `point.light` | Specifies the entities friendly name.
+`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the camera is used.
+`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'vec3 fade', 'vec3 location']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`ambient` | `vec3` | | Specifies the ambient component of the light source.
+`diffuse` | `vec3` | | Specifies the diffuse component of the light source.
+`specular` | `vec3` | | Specifies the specular component of the light source.
+`fade` | `vec3` | | Specifies the coefficient, linear and quadratic elements of the light source.
+`intensity` | `number` | `1` | Specifies the intensity of the light source.
+`location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
+
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
+
+**`fade`** :`vec3`
+
+The coefficient, linear and quadratic elements of the light source.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
