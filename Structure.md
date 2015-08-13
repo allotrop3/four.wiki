@@ -15,6 +15,6 @@ Name | Type | Default | Description
 
 ## Classes
 
-- [_**`Camera`**_](/allotrop3/four/wiki/Camera)
-- [_**`Light`**_](/allotrop3/four/wiki/Light)
-- [_**`Material`**_](/allotrop3/four/wiki/Material)
+- [Camera](/allotrop3/four/wiki/Camera)
+- [Light](/allotrop3/four/wiki/Light)
+- [Material](/allotrop3/four/wiki/Material)
