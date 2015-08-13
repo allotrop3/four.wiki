@@ -1,6 +1,6 @@
 ## [Entity](/allotrop3/four/wiki/Entity).[Camera](/allotrop3/four/wiki/Camera).PerspectiveCamera
 
-An orthographic camera produces a two dimensional projection into framebuffers.
+An perspective camera produces a three dimensional projection into framebuffers.
 
 ```javascript
 new Four.PerspectiveCamera({ name, program*, path, uniforms, background, width, height, fov, near, far, direction, location*, up* })
@@ -18,3 +18,6 @@ Name | Type | Default | Description
 `fov` | `number` | `45` | Specifies the field of view of the projection.
 `near` | `number` | `0.1` | Specifies the front most boundary of the projection.
 `far` | `number` | `1000` | Specifies the back most boundary of the projection.
+`direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the projection is aimed.
+`location` | `vec3` | | Specifies the position of the projection.
+`up` | `vec3` | `[0, 1, 0]` | Specifies the orientation of the projection.
