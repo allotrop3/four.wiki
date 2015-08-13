@@ -38,7 +38,7 @@ The entities` friendly name.
 
 ## Methods
 
-_`boolean`_ **`is(identity)`**
+_`boolean`_ **`is(identity*)`**
 
 Validate the identity of an entity against the given identity.
 
