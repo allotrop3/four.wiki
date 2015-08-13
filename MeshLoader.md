@@ -15,3 +15,28 @@ Name | Type | Default | Description
 - [OBJMeshLoader](/allotrop3/four/wiki/OBJMeshLoader)
 
 ## Properties
+
+**`name`** :`string`
+
+The entities` friendly name.
+
+**`request`** :`Promise`
+
+The mesh loader xhr promise handler to help emulate synchronous behaviour (callback execution).
+
+**`vertices`** :`Array`
+
+The mesh vertex positions.
+
+**`uvs`** :`Array`
+
+The mesh vertex texture mapping coordinates.
+
+**`normals`** :`Array`
+
+The mesh vertex normals.
+
+**`indices`** :`Array`
+
+The indices used to construct the primitives.
+
