@@ -47,3 +47,7 @@ The light intensity of the light source.
 **`location`** :`vec3`
 
 The location of the light source.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
