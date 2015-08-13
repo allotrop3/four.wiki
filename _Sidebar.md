@@ -14,3 +14,7 @@
         - [Camera](/allotrop3/four/wiki/Camera)
             - [OrthographicCamera](/allotrop3/four/wiki/OrthographicCamera)
             - [PerspectiveCamera](/allotrop3/four/wiki/PerspectiveCamera)
+        - [Light](/allotrop3/four/wiki/Light)
+            - [DirectionalLight](/allotrop3/four/wiki/DirectionalLight)
+            - [PointLight](/allotrop3/four/wiki/PointLight)
+            - [SpotLight](/allotrop3/four/wiki/SpotLight)
