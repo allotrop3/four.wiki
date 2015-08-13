@@ -8,5 +8,5 @@ new Four.FragmentShader({ name, path })
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`name` | _`string`_ | `vertex.shader` | Specifies the entities friendly name.
+`name` | _`string`_ | `fragment.shader` | Specifies the entities friendly name.
 `path`	| `string` | | Specifies the relative path to the shader file.
