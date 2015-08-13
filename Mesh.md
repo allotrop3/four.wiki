@@ -20,9 +20,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-**`name`** :`string`
-
-The entities` friendly name.
+> See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
 
 **`vao`** :[_**`VertexArrayObject`**_](/allotrop3/four/wiki/VertexArrayObject)
 
