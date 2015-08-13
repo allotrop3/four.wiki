@@ -15,8 +15,8 @@ Name | Type | Default | Description
 `ambient` | `vec3` | | Specifies the ambient component of the light source.
 `diffuse` | `vec3` | | Specifies the diffuse component of the light source.
 `specular` | `vec3` | | Specifies the specular component of the light source.
-`exponent` | `number` | Specifies the fade intensity of the illuminated boundary.
-`cutoff` | `number` | Specifies the illuminated boundary of the light source.
+`exponent` | `number` | | Specifies the fade intensity of the illuminated boundary.
+`cutoff` | `number` | | Specifies the illuminated boundary of the light source.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
 `location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
 `direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the light aimed.
