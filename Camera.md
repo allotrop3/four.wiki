@@ -59,7 +59,7 @@ _`undefined`_ **`restore()`**
 
 Revert the current view state to the previously saved state in view transformation stack.
 
-_`undefined`_ **`scale(scaleX, scaleY, scaleZ)`**
+_`undefined`_ **`scale(scaleX*, scaleY*, scaleZ*)`**
 
 Zoom the camera by a given multiplier.
 
@@ -69,7 +69,7 @@ Name | Type | Default | Description
 `scaleY` | `number` | | Specifies the scale multiplier along the y axis.
 `scaleZ` | `number` | | Specifies the scale multiplier along the z axis.
 
-_`undefined`_ **`scaleX(scale)`**
+_`undefined`_ **`scaleX(scale*)`**
 
 Zoom the camera by a given multiplier along the x axis.
 
@@ -77,7 +77,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the x axis.
 
-_`undefined`_ **`scaleY(scale)`**
+_`undefined`_ **`scaleY(scale*)`**
 
 Zoom the camera by a given multiplier along the y axis.
 
@@ -85,10 +85,19 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the y axis.
 
-_`undefined`_ **`scaleZ(scale)`**
+_`undefined`_ **`scaleZ(scale*)`**
 
 Zoom the camera by a given multiplier along the z axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `scale` | `number` | | Specifies the scale multiplier along the z axis.
+
+_`undefined`_ **`rotate(rotation*, pivot)`**
+
+Rotate the camera by a given amount around the given axis. The amount should be provided in degrees.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`rotation` | `number` | | Specifies the rotation in degrees around the given pivot.
+`pivot` | `string` | `y` | Specifies the axis around which to rotate the view.
