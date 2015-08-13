@@ -11,3 +11,17 @@ Name | Type | Default | Description
 `name` | _`string`_ | `deferred.framebuffer` | Specifies the entities friendly name.
 `colorAttachment` | [_**`DataTexture`**_](/allotrop3/four/wiki/DataTexture) | | Specifies the framebuffer color attachment.
 `depthAttachment` | [_**`Renderbuffer`**_](/allotrop3/four/wiki/Renderbuffer) | | Specifies the framebuffer depth attachment.
+
+## Properties
+
+**`name`** :`string`
+
+The entities` friendly name.
+
+**`buffer`** :`WebGLFramebuffer`
+
+The framebuffer object used as the destination for rendering.
+
+**`colorAttachment`** :[_**`DataTexture`**_](/allotrop3/four/wiki/DataTexture)
+
+The framebuffer object color attachment.
