@@ -3,7 +3,7 @@
 Entity is the base class from which all classes in the framework inherit. On instantiation of an Entity, an index is automatically generated to prevent naming conflicts e.g. `entity.01`.
 
 ```javascript
-new Four.Entity({ name* })
+new Four.Entity({ name })
 ```
 
 Name | Type | Default | Description
