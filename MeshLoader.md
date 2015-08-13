@@ -6,8 +6,12 @@ A mesh loader is a mesh file parser that extracts the collections of vertices an
 new Four.MeshLoader({ name*, path })
 ```
 
-
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | `string` | `mesh.loader` | Specifies the entities friendly name.
 `path` | `string` | | Specifies the relative path to the mesh file.
+
+## Classes
+- [OBJMeshLoader](/allotrop3/four/wiki/OBJMeshLoader)
+
+## Properties
