@@ -3,7 +3,7 @@
 vertex shader is a shader of type `gl.VERTEX_SHADER` and used to maintain the source code strings that define a shader executable on the programmable vertex processor.
 
 ```javascript
-new Four.FragmentShader({ name, path })
+new Four.FragmentShader({ name, path* })
 ```
 
 Name | Type | Default | Description
