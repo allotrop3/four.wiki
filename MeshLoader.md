@@ -40,3 +40,6 @@ The mesh vertex normals.
 
 The indices used to construct the primitives.
 
+## Methods
+
+> See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
