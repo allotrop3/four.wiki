@@ -42,6 +42,14 @@ The field of view of the projection.
 
 The aspect ratio of the projection. The initial value is the division of the width and height of the projection.
 
+**`near`** :`number`
+
+The front most boundary of the projection.
+
+**`far`** :`number`
+
+The back most boundary of the projection.
+
 **`direction`** :`vec3`
 
 The position at which the projection is aimed.
