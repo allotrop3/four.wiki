@@ -13,7 +13,7 @@ Name | Type | Default | Description
 `lod` | `number` | `0` | Specifies the level of detail.
 `width` | `number` | | Specifies the width of the texture.
 `height` | `number` | | Specifies the height of the texture.
-`length` | `number` | `4` | Specifies the number of components for the given color format.
+`length` | `number` | `3` | Specifies the number of components for the given color format.
 `components` | `number` | `gl.RGB` | Specifies the color format.
 `format` | `number` | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
 `magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter.
