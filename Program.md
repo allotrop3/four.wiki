@@ -32,12 +32,6 @@ The fragment shader.
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`link()`**
-
-Links the program by creating executables for the vertex and fragment shader to run on the vertex and fragment processors, respectively.
-
-
-
 _`undefined`_ **`bind()`**
 
 Installs the program as part of the current rendering state.
