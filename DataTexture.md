@@ -1,6 +1,6 @@
 ## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Texture](/allotrop3/four/wiki/Texture).DataTexture
 
-A data texture is a container for images designed for General Purpose on the Graphics Processing Unit tasks, with a default component format of type `gl.FLOAT`.
+A data texture is a container for images designed for General Purpose on the Graphics Processing Unit tasks, with a default component format of type `gl.FLOAT`. Since texture images have to be completely filled to be considered valid, the image data is automatically filled with a `-1` null value per color channel per pixel.
 
 ```javascript
 new Four.DataTexture({ name, image, lod, width*, height*, length, components, format, magnification, minification, S, T })
