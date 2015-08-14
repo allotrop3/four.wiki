@@ -24,3 +24,4 @@
     - [Texture](/allotrop3/four/wiki/Texture)
         - [DataTexture](/allotrop3/four/wiki/DataTexture)
         - [ImageTexture](/allotrop3/four/wiki/ImageTexture)
+- [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
