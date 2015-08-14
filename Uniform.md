@@ -27,7 +27,7 @@ The location of the uniform in the shader.
 
 _`undefined`_ **`set(value*)`**
 
-Set the uniform with the given value.
+Assigns the given value to the uniform.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
