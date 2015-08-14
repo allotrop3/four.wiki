@@ -66,3 +66,15 @@ The vertical texture wrapping method.
 **`unit`** :`number`
 
 The texture unit. This is automatically generated on instantiation of a texture object.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+_`undefined`_ **`bind()`**
+
+Bind the texture.
+
+_`undefined`_ **`unbind()`**
+
+Unbind the texture.
