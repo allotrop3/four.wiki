@@ -38,6 +38,10 @@ The projection height. The initial value is set to the height of the canvas.
 
 The field of view of the projection.
 
+**`ratio`** :`number`
+
+The aspect ratio of the projection. The initial value is the division of the width and height of the projection.
+
 **`direction`** :`vec3`
 
 The position at which the projection is aimed.
