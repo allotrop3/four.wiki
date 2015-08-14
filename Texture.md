@@ -30,18 +30,58 @@ Name | Type | Default | Description
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
-**`width`** :`number`
+**`buffer`** :`WebGLTexture`
+ 
+The texture buffer.
+ 
+**`image`** :`Array|HTMLImageElement`
+ 
+The default texture data.
+ 
+**`lod`** :`number`
+ 
+The level of detail.
 
-The width of the texture.
+**`components`** :`number`
 
-**`height`** :`number`
+The color format.
 
-The height of the texture.
+**`format`** :`number`
 
-**`length`** :`number`
+The data precision of the components.
 
-The number of components for the given color format.
+**`magnification`** :`number`
+
+The magnification sampling filter.
+
+**`minification`** :`number`
+
+The minification sampling filter.
+
+**`S`** :`number`
+
+The horizontal texture wrapping method.
+
+**`T`** :`number`
+
+The vertical texture wrapping method.
+
+**`unit`** :`number`
+
+The texture unit. This is automatically generated on instantiation of a texture object.
 
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+_`undefined`_ **`bind(sampler*)`**
+
+Bind the texture.
+
+Name | Type | Default | Description
+---- | --- | --- | ---
+`sampler ` | [_**`Uniform`**_](/allotrop3/four/wiki/Uniform) | | Specifies the sampler uniform to which to associate the texture for access in the shader.
+
+_`undefined`_ **`unbind()`**
+
+Unbind the texture.
