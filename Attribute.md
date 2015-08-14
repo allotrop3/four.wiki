@@ -24,17 +24,17 @@ Name | Type | Default | Description
 
 The vertex attribute as is declared in the shader.
 
-**`format`** :`number`
+**`location`** :`number`
 
-The data type of each component in the array.
+The index of the generic vertex attribute.
 
 **`length`** :`number`
 
 The number of components per generic vertex attribute. Must be 1, 2, 3, 4.
 
-**`location`** :`number`
+**`format`** :`number`
 
-The index of the generic vertex attribute.
+The data type of each component in the array.
 
 **`normalized`** :`number`
 
