@@ -71,7 +71,7 @@ The texture unit. This is automatically generated on instantiation of a texture 
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
-_`undefined`_ **`bind(sampler*)`**
+_`undefined`_ **`bind(sampler)`**
 
 Bind the texture.
 
@@ -79,7 +79,7 @@ Bind the texture.
 
 Name | Type | Default | Description
 ---- | --- | --- | ---
-`sampler ` | [_**`Uniform`**_](/allotrop3/four/wiki/Uniform) | | Specifies the sampler uniform to which to associate the texture for access in the shader.
+`sampler ` | [_**`Uniform`**_](/allotrop3/four/wiki/Uniform) | `undefined` | Specifies the sampler uniform to which to associate the texture for access in the shader.
 
 _`undefined`_ **`unbind()`**
 
