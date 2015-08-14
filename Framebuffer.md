@@ -42,12 +42,12 @@ Restore the default framebuffer as the destination for rendering.
 
 
 
-_`undefined|Error`_ **`check()`**
-
-Validates the compile status of the active framebuffer.
-
-
-
 _`undefined`_ **`flush()`**
 
 Flush the contents of the active framebuffer.
+
+
+
+_`undefined|Error`_ **`check()`**
+
+Validates the compile status of the active framebuffer.
