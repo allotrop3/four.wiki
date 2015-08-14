@@ -21,3 +21,7 @@ Name | Type | Default | Description
 ## Properties
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Texture](/allotrop3/four/wiki/Texture).
+
+**`anisotropy`** :`boolean|number`
+ 
+The level of anisotropic filtering to use to improve rendering quality of textures.
