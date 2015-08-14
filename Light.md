@@ -3,7 +3,7 @@
 A light source to globally illuminate the scene.
 
 ```javascript
-new Four.Light({ name, program*, path, uniforms, ambient*, diffuse*, specular*, intensity, location* })
+new Four.Light({ name, program*, path, uniforms, ambient*, diffuse*, specular*, intensity, location })
 ```
 
 Name | Type | Default | Description
