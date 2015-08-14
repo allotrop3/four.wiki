@@ -9,7 +9,7 @@ new Four.DataTexture({ name, image, lod, width*, height*, length, components, fo
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `data.texture` | Specifies the entities friendly name.
-`image` | `Array` | [] | Specifies the default texture data.
+`image` | `Array` | `[]` | Specifies the default texture data.
 `lod` | `number` | `0` | Specifies the level of detail.
 `width` | `number` | | Specifies the width of the texture.
 `height` | `number` | | Specifies the height of the texture.
