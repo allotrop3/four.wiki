@@ -1,6 +1,6 @@
 ## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).SpotLight
 
-A directional light radiates light in a specific direction.
+A spot light defines a directional cone-shaped radiation of light to illuminate a specific area.
 
 ```javascript
 new Four.SpotLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, exponent*, cutoff*, intensity, location, direction })
