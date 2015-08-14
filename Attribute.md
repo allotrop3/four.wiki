@@ -48,9 +48,13 @@ The offset of the first component of the first generic vertex attribute in the a
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`disable()`**
+_`number`_ **`getByteCount(bytes)`**
 
-Disable generic vertex attribute array.
+Compute and return the number of occupying bytes.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`bytes` | `number ` | | Specifies the number of bytes per component.
 
 
 
@@ -64,10 +68,6 @@ Name | Type | Default | Description
 
 
 
-_`number`_ **`getByteCount(bytes)`**
+_`undefined`_ **`disable()`**
 
-Compute and return the number of occupying bytes.
-
-Name | Type | Default | Description
---- | --- | --- | ---
-`bytes` | `number ` | | Specifies the number of bytes per component.
+Disable generic vertex attribute array.
