@@ -18,3 +18,5 @@
             - [DirectionalLight](/allotrop3/four/wiki/DirectionalLight)
             - [PointLight](/allotrop3/four/wiki/PointLight)
             - [SpotLight](/allotrop3/four/wiki/SpotLight)
+        - [Material](/allotrop3/four/wiki/Material)
+            - [PhongMaterial](/allotrop3/four/wiki/PhongMaterial)
