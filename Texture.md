@@ -17,3 +17,52 @@ Name | Type | Default | Description
 `minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter.
 `S` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
 `T` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
+
+## Classes
+
+- [DataTexture](/allotrop3/four/wiki/DataTexture)
+- [ImageTexture](/allotrop3/four/wiki/ImageTexture)
+
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+**`buffer`** :`WebGLTexture`
+
+The texture buffer.
+
+**`image`** :`Array|HTMLImageElement`
+
+The default texture data.
+
+**`lod`** :`number`
+
+The level of detail.
+
+**`components`** :`number`
+
+The color format.
+
+**`format`** :`number`
+
+The data precision of the components.
+
+**`magnification`** :`number`
+
+The magnification sampling filter.
+
+**`minification`** :`number`
+
+The minification sampling filter.
+
+**`S`** :`number`
+
+The horizontal texture wrapping method.
+
+**`T`** :`number`
+
+The vertical texture wrapping method.
+
+**`unit`** :`number`
+
+The texture unit. This is automatically generated on instantiation of a texture object.
