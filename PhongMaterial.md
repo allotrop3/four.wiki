@@ -20,7 +20,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Material](/allotrop3/four/wiki/Material].
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Material](/allotrop3/four/wiki/Material).
 
 **`specular`** :`vec3`
 
@@ -32,4 +32,4 @@ The shininess of the material.
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Material](/allotrop3/four/wiki/Material].
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Material](/allotrop3/four/wiki/Material).
