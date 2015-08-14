@@ -8,6 +8,7 @@
     - [OBJMeshLoader](/allotrop3/four/wiki/OBJMeshLoader)
 - [Program](/allotrop3/four/wiki/Program)
 - [Renderbuffer](/allotrop3/four/wiki/Renderbuffer)
+- [Scene](/allotrop3/four/wiki/Scene)
 - [Shader](/allotrop3/four/wiki/Shader)
     - [FragmentShader](/allotrop3/four/wiki/FragmentShader)
     - [VertexShader](/allotrop3/four/wiki/VertexShader)
