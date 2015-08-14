@@ -15,3 +15,27 @@ Name | Type | Default | Description
 `ambient` | `vec3` | | Specifies the ambient component of the material.
 `diffuse` | `vec3` | | Specifies the diffuse component of the material.
 `shading` | `string` | | Specifies the applied method of shading.
+
+## Classes
+
+- [PhongMaterial](/allotrop3/four/wiki/PhongMaterial)
+
+## Properties
+
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+**`ambient`** :`vec3`
+
+The ambient component of the material.
+
+**`diffuse`** :`vec3`
+
+The diffuse component of the material.
+
+**`shading`** :`vec3`
+
+The applied method of shading.
+
+## Methods
+
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
