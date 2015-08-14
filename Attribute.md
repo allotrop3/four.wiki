@@ -1,6 +1,6 @@
 ## [Entity](/allotrop3/four/wiki/Entity).Attribute
 
-This provides a wrapper to simplify locating, enabling and disabling generic vertex attributes. Vertex attributes are used to communicate from "outside" to the vertex shader. Unlike uniform variables, values are provided per vertex (and not globally for all vertices). Each generic vertex attribute array is initially disabled and isn't accessed when `gl[drawElements|drawArrays]` is called.
+A attribute is a GLSL variable declared with the "attribute" storage qualifier. This provides a wrapper to simplify locating, enabling and disabling generic vertex attributes. Vertex attributes are used to communicate from "outside" to the vertex shader. Unlike uniform variables, values are provided per vertex (and not globally for all vertices). Each generic vertex attribute array is initially disabled and isn't accessed when `gl[drawElements|drawArrays]` is called.
 
 ```javascript
 new Four.Attribute({ name, program*, attribute*, length, format, normalize, offset })
