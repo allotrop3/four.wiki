@@ -8,7 +8,7 @@ new Four.ImageTexture(name, image*, lod, components, format, magnification, mini
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`name` | _`string`_ | `texture` | Specifies the entities friendly name.
+`name` | _`string`_ | `image.texture` | Specifies the entities friendly name.
 `image` | `Array` | | Specifies the default texture data.
 `lod` | `number` | `0` | Specifies the level of detail.
 `components` | `number` | `gl.RGBA` | Specifies the color format.
