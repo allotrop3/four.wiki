@@ -6,7 +6,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `uniform` | Specifies the entities friendly name.
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the generic uniform is used.
-`uniform` | _`string`_ | | Specifies the uniform variable as used in the shader. The name implies the `u_` namespace is used as per the uniform variable naming convention.
+`uniform` | _`string`_ | | Specifies the uniform variable as is declared in the shader. The name implies the `u_` namespace is used as per the uniform variable naming convention.
 `format` | `number` | | Specifies the data format of the uniform - `i | vec2i | vec3i | vec4i | f | vec2f | vec3f | vec4f | mat2 | mat3 | mat4`.
 
 ## Properties
@@ -15,7 +15,7 @@ Name | Type | Default | Description
 
 **`uniform`** :`string`
 
-The uniform variable as used in the shader. The name implies the `u_` namespace is used as per the uniform variable naming convention.
+The uniform variable as is declared in the shader. The name implies the `u_` namespace is used as per the uniform variable naming convention.
 
 **`location`** :`WebGLUniformLocation`
 
