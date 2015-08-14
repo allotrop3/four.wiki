@@ -42,7 +42,7 @@ The mesh vertex texture mapping coordinates.
 
 The mesh vertex normals.
 
-**`indices`** :`boolean|Array`
+**`indices`** :`boolean|Uint16Array`
 
 The indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
 
