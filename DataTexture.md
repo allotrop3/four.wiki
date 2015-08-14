@@ -8,7 +8,7 @@ new Four.DataTexture({ name, image*, lod, components, format, magnification, min
 
 ## Properties
 
-> See inherited properties - [Entity](/allotrop3/four/wiki/Entity, [Structure](/allotrop3/four/wiki/Structure) and [Texture](/allotrop3/four/wiki/Texture).
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Texture](/allotrop3/four/wiki/Texture).
 
 **`width`** :`number`
 
