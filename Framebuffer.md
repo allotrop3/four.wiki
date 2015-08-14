@@ -36,15 +36,15 @@ Name | Type | Default | Description
 
 
 
-_`undefined|Error`_ **`check()`**
-
-Validates the compile status of the active framebuffer.
-
-
-
 _`undefined`_ **`unbind()`**
 
 Restore the default framebuffer as the destination for rendering.
+
+
+
+_`undefined|Error`_ **`check()`**
+
+Validates the compile status of the active framebuffer.
 
 
 
