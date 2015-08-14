@@ -49,7 +49,7 @@ The view transformation stack to retain saved modelview states.
 
 _`undefined`_ **`bind()`**
 
-Specify the value of the uniform variables for the current program object.
+Bind the camera.
 
 
 
