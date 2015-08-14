@@ -20,13 +20,13 @@ Name | Type | Default | Description
 
 The renderbuffer object.
 
-**`height `** :`number`
-
-The height of the renderbuffer.
-
 **`width `** :`number`
 
 The width of the renderbuffer.
+
+**`height `** :`number`
+
+The height of the renderbuffer.
 
 ## Methods
 
