@@ -21,3 +21,6 @@
         - [SpotLight](/allotrop3/four/wiki/SpotLight)
     - [Material](/allotrop3/four/wiki/Material)
         - [PhongMaterial](/allotrop3/four/wiki/PhongMaterial)
+    - [Texture](/allotrop3/four/wiki/Texture)
+        - [DataTexture](/allotrop3/four/wiki/DataTexture)
+        - [ImageTexture](/allotrop3/four/wiki/ImageTexture)
