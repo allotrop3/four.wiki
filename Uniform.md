@@ -15,7 +15,7 @@ Name | Type | Default | Description
 
 **`uniform`** :`string`
 
-The uniform variable as used in the shader. The names imply the u_ namespace is used as per the uniform variable naming convention.
+The uniform variable as used in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention.
 
 **`location`** :`WebGLUniformLocation`
 
