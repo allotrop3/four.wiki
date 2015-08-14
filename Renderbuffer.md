@@ -36,6 +36,8 @@ _`undefined`_ **`bind()`**
 
 Bind the renderbuffer.
 
+
+
 _`undefined`_ **`unbind()`**
 
 Unbind the renderbuffer.
