@@ -25,7 +25,7 @@ Name | Type | Default | Description
 
 **`anisotropy`** :`boolean|number`
  
-The level of anisotropic filtering to use to improve rendering quality of textures.
+The level of anisotropic filtering.
 
 ## Methods
 
