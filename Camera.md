@@ -114,7 +114,7 @@ Rotate the camera by a given amount around the given axis.
 Name | Type | Default | Description
 --- | --- | --- | ---
 `rotation` | `number` | | Specifies the rotation in degrees around the given pivot.
-`pivot` | `string` | `y` | Specifies the axis around which to rotate the view.
+`pivot` | `string` | `y` | Specifies the axis around which to rotate.
 
 
 
