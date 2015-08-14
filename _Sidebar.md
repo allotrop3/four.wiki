@@ -1,4 +1,5 @@
-**[Entity](/allotrop3/four/wiki/Entity)**
+#### [Entity](/allotrop3/four/wiki/Entity)
+
 - [Attribute](/allotrop3/four/wiki/Attribute)
 - [Framebuffer](/allotrop3/four/wiki/Framebuffer)
     - [DeferredFramebuffer](/allotrop3/four/wiki/DeferredFramebuffer)
