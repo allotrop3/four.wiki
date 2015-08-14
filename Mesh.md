@@ -78,4 +78,4 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `primitive ` | `number ` | `gl.TRIANGLES` | Specifies what kind of primitives to render - `LINES | LINE_STRIP | LINE_LOOP | TRIANGLE_STRIP | TRIANGLE_FAN | POINTS`
 `offset` | `number` | `0` | Specifies the starting index in the enabled arrays.
-`count` | `boolean|number` | `this.count` | Specifies the number of vertices/indices to be rendered. The default value is the length computed from the bound vertex array buffers.
+`count` | `boolean|number` | `this.count` | Specifies the number of vertices/indices to be rendered. The default value is the computed length of the bound vertex array buffers.
