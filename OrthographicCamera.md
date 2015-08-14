@@ -54,4 +54,4 @@ The back most boundary of the projection.
 
 _`undefined`_ **`bind()`**
 
-Specify the value of the uniform variables for the current program object; disable depth testing and set the viewport boundaries with the given bounds.
+Bind the camera.
