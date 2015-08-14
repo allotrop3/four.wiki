@@ -3,7 +3,7 @@
 A texture is a container of one or more images. 
 
 ```javascript
-new Four.Texture({ name, image*, lod, width*, height*, length*, components, format, magnification, minification, S, T })
+new Four.Texture({ name, image*, lod, components, format, magnification, minification, S, T })
 ```
 
 Name | Type | Default | Description
@@ -11,9 +11,6 @@ Name | Type | Default | Description
 `name` | _`string`_ | `texture` | Specifies the entities friendly name.
 `image` | `Array` | | Specifies the default texture data.
 `lod` | `number` | `0` | Specifies the level of detail.
-`width` | `number` | | Specifies the width of the texture.
-`height` | `number` | | Specifies the height of the texture.
-`length` | `number` | | Specifies the number of components for the given color format.
 `components` | `number` | `gl.RGBA` | Specifies the color format.
 `format` | `number` | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
 `magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter.
