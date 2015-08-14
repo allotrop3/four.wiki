@@ -16,7 +16,7 @@ Name | Type | Default | Description
 `diffuse` | `vec3` | | Specifies the diffuse component of the material.
 `specular` | `vec3` | | Specifies the specular component of the material.
 `shading` | `string` | | Specifies the applied method of shading.
-`shininess` | `vec3` | | Specifies the shininess of the material.
+`shininess` | `numner` | `75` | Specifies the shininess of the material.
 
 ## Properties
 
