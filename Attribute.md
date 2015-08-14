@@ -60,7 +60,7 @@ Name | Type | Default | Description
 
 _`undefined`_ **`enable(stride)`**
 
-Enable generic vertex attribute and define an array of generic vertex attribute data.
+Enable the generic vertex attribute and define an array of generic vertex attribute data.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
@@ -70,4 +70,4 @@ Name | Type | Default | Description
 
 _`undefined`_ **`disable()`**
 
-Disable generic vertex attribute array.
+Disable the generic vertex attribute array.
