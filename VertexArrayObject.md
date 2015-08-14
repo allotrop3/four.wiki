@@ -51,6 +51,6 @@ Bind and enable the vertex buffer objects and attributes, respectively.
 
 
 
-`_`undefined`_ **`unbind()`**`
+_`undefined`_ **`unbind()`**`
 
 Unbind and disable the vertex buffer objects and attributes respectively.
