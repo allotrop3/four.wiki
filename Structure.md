@@ -10,7 +10,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `shader` | Specifies the entities friendly name.
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the uniforms should be located.
-`path` | `string` | | Specifies the shader `struct` path to the uniforms, if required.
+`path` | `string` | `undefined` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `[]` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 
 ## Classes
