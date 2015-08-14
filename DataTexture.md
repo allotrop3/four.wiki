@@ -3,7 +3,7 @@
 A data texture is a container of one or more images. It is, however specifically designed for General Purpose on the Graphics Processing Unit tasks, with a default component format of type `gl.FLOAT`.
 
 ```javascript
-new Four.DataTexture({ name, image*, lod, components, format, magnification, minification, S, T })
+new Four.DataTexture({ name, image*, lod, width*, height*, length*, components, format, magnification, minification, S, T })
 ```
 
 ## Properties
