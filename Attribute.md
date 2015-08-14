@@ -10,7 +10,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `attribute` | Specifies the entities friendly name.
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the generic vertex attribute is used.
-`attribute` | _`string`_ | | Specifies the generic vertex attribute name as used in the shader.
+`attribute` | _`string`_ | | Specifies the generic vertex attribute name as used in the shader. The name implies the `a_` namespace is used as per the attribute variable naming convention.
 `length` | _`number`_ | | Specifies the number of components per generic vertex attribute. Must be 1, 2, 3, 4.
 `format` | _`number`_ | `gl.FLOAT` | Specifies the data type of each component in the array.
 `normalized` | _`boolean`_ | `false` | Specifies whether fixed-point data values should be normalized (`true`) or converted directly as fixed-point values (`false`) when they are accessed.
