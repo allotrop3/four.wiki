@@ -75,6 +75,8 @@ _`undefined`_ **`bind(sampler*)`**
 
 Bind the texture.
 
+
+
 Name | Type | Default | Description
 ---- | --- | --- | ---
 `sampler ` | [_**`Uniform`**_](/allotrop3/four/wiki/Uniform) | | Specifies the sampler uniform to which to associate the texture for access in the shader.
