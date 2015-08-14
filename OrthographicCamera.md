@@ -18,7 +18,7 @@ Name | Type | Default | Description
 `top` | `number` | `-1` | Specifies the top most boundary of the projection.
 `bottom` | `number` | | Specifies the bottom most boundary of the projection.
 `near` | `number` | `0.1` | Specifies the front most boundary of the projection.
-`far` | `number` | `1000` | Specifies the back most boundary of the projection.
+`far` | `number` | `1` | Specifies the back most boundary of the projection.
 
 ## Properties
 
