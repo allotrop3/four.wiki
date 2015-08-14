@@ -14,9 +14,9 @@ Name | Type | Default | Description
 `uniforms` | `Array` | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `background` | `vec4` | `[0, 0, 0, 1]` | Specifies the clear value for the color buffers.
 `left` | `number` | `-1` | Specifies the left most boundary of the projection.
-`right` | `number` | `-1` | Specifies the right most boundary of the projection.
+`right` | `number` | | Specifies the right most boundary of the projection.
 `top` | `number` | `-1` | Specifies the top most boundary of the projection.
-`bottom` | `number` | `-1` | Specifies the bottom most boundary of the projection.
+`bottom` | `number` | | Specifies the bottom most boundary of the projection.
 `near` | `number` | `0.1` | Specifies the front most boundary of the projection.
 `far` | `number` | `1000` | Specifies the back most boundary of the projection.
 
