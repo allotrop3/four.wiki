@@ -17,6 +17,7 @@ Name | Type | Default | Description
 `minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter.
 `S` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
 `T` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
+`anisotropy` | `boolean|number` | `false` | Specifies the level of anisotropic filtering.
 
 ## Properties
 
