@@ -68,4 +68,4 @@ The orientation of the projection.
 
 _`undefined`_ **`bind()`**
 
-Specify the value of the uniform variables for the current program object; enable depth testing and set the viewport boundaries with the given bounds.
+Bind the camera.
