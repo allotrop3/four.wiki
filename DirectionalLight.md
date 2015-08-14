@@ -11,7 +11,7 @@ Name | Type | Default | Description
 `name` | _`string`_ | `directional.light` | Specifies the entities friendly name.
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the light is used.
 `path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location', 'vec3 direction']` | The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location', 'vec3 direction']` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If a `struct` path is defined, the `u_` namespace is implied on this instead.
 `ambient` | `vec3` | | Specifies the ambient component of the light source.
 `diffuse` | `vec3` | | Specifies the diffuse component of the light source.
 `specular` | `vec3` | | Specifies the specular component of the light source.
