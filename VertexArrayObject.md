@@ -11,7 +11,7 @@ Name | Type | Default | Description
 `name` | _`string`_ | `vertex.array.object` | Specifies the entities friendly name.
 `indexed` | `boolean` | `false` | Specifies the usage of an element array buffer.
 `view` | `ArrayBuffer` | `Float32Array` | Specifies a reference to an array buffer view.
-`attributes` | `Array` | `[]` | Specifies a list of the generic vertex attributes as is used in the shader. The names imply the `a_` namespace is used as per the attribute variable naming convention.
+`attributes` | `Array` | `[]` | Specifies a collection of generic vertex attributes as is declared in the shader. The names imply the `a_` namespace is used as per the attribute variable naming convention.
 
 ## Properties
 
@@ -39,7 +39,7 @@ The reference to an array buffer view.
 
 **`attributes`** :`Array`
 
-The vertex attributes' locations.
+The collection of attributes.
 
 ## Methods
 
