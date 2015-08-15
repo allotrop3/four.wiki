@@ -27,3 +27,11 @@ The rotation of the scene in degrees.
 **`translation`** :`vec3`
 
 The translation of the scene.
+
+_`undefined`_ **`put(mesh)`**
+
+Render the mesh to the active framebuffer object.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`mesh ` | [_**`Mesh`**_](/allotrop3/four/wiki/Mesh) | | Specifies the mesh to add to the scene.
