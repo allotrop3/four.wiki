@@ -1,4 +1,4 @@
-## [Four](/allotrop3/four/wiki/Home)
+## [/](/allotrop3/four/wiki/Home)
 
 #### [Entity](/allotrop3/four/wiki/Entity)
 
