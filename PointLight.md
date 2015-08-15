@@ -3,7 +3,7 @@
 A point light radiates light in all directions from the given location, however has a limited reach.
 
 ```javascript
-new Four.PointLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, fade*, intensity, location })
+new Four.PointLight({ name, program*, path, uniforms, ambient, diffuse, specular, fade*, intensity, location })
 ```
 
 Name | Type | Default | Description
