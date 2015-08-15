@@ -18,11 +18,11 @@ Name | Type | Default | Description
 
 > See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
 
-**`buffer`** :`WebGLBuffer`
+**`primary`** :`WebGLBuffer`
 
 The vertex array buffer object.
 
-**`eBuffer`** :`WebGLBuffer`
+**`secondary`** :`WebGLBuffer`
 
 The vertex element array buffer object.
 
