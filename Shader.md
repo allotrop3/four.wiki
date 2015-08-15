@@ -9,7 +9,7 @@ new Four.Shader({ name, path* }, type*)
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `shader` | Specifies the entities friendly name.
-`path` | `string` | | Specifies the relative path to the shader file.
+`selector` | `string` | | Specifies the selector for the shader source code strings.
 `type` | `number` | | Specifies the type of shader.
 
 ## Classes
