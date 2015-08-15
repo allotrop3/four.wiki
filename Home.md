@@ -13,39 +13,39 @@ Simply download [Four](https://github.com/allotrop3/four/tree/master/public/scri
 ```
 ### Usage Example
 
-Below is an example script of how you would go about importing a mesh into scene.
+The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around mesh.
 
 ```javascript
-'use strict';
+<script>
+   var meshLoader = new Four.OBJMeshLoader({ path: '../path/to/mesh.obj' });
 
-var meshLoader = new Four.OBJMeshLoader({ path: '../path/to/mesh.obj' });
-
-function main()
-{
-   var program = new Four.Program({ selector: '.class-to-shaders' });
-
-   var pointLight = new Four.PointLight({ program: program, attenuation: [0.025, 0.01, 0.00025], location: [10, 15, 10] });
-
-   var view = new Four.Framebuffer();
-
-   var camera = new Four.PerspectiveCamera({ program: program, location: [40, 30, 40] });
-
-   var mesh = new Four.Mesh({
-      buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position', 'vec3 normal'] }),
-      vertices: meshLoader.vertices,
-      normals: meshLoader.normals,
-      material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
-   });
-
-   scene = new Four.Scene();
-
-   scene.put(mesh);
-
-   scene.render(view, camera, function()
+   function main()
    {
-      scene.rotation += 0.25;
-   });
-}
-
-setTimeout(main, 3000);
+      var program = new Four.Program({ selector: '.class-to-shaders' });
+   
+      var pointLight = new Four.PointLight({ program: program, attenuation: [0.025, 0.01, 0.00025], location: [10, 15, 10] });
+   
+      var view = new Four.Framebuffer();
+   
+      var camera = new Four.PerspectiveCamera({ program: program, location: [40, 30, 40] });
+      
+      var mesh = new Four.Mesh({
+         buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position', 'vec3 normal'] }),
+         vertices: meshLoader.vertices,
+         normals: meshLoader.normals,
+         material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
+      });
+   
+      scene = new Four.Scene();
+   
+      scene.put(mesh);
+   
+      scene.render(view, camera, function()
+      {
+         scene.rotation += 0.25;
+      });
+   }
+   
+   setTimeout(main, 3000);
+</script>
 ```
