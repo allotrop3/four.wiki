@@ -30,7 +30,7 @@ The translation of the scene.
 
 _`undefined`_ **`put(mesh)`**
 
-Render the mesh to the active framebuffer object.
+Add the given mesh to the scene.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
