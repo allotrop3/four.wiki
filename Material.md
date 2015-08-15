@@ -3,7 +3,7 @@
 A material defines the shading of the mesh.
 
 ```javascript
-new Four.Material({ name, program*, path, uniforms, ambient*, diffuse*, shading })
+new Four.Material({ name, program*, path, uniforms, pattern ambient*, diffuse*, shading })
 ```
 
 Name | Type | Default | Description
@@ -12,6 +12,7 @@ Name | Type | Default | Description
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the material is used.
 `path` | `string` | `material` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'i shading']` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If a `struct` path is defined, the `u_` namespace is implied on this instead.
+`pattern` | [_**`Texture*`**_](/allotrop3/four/wiki/Texture) | | Specifies the pattern of the material.
 `ambient` | `vec3` | | Specifies the ambient component of the material.
 `diffuse` | `vec3` | | Specifies the diffuse component of the material.
 `shading` | `string` | `smooth` | Specifies the applied method of shading.
@@ -23,6 +24,10 @@ Name | Type | Default | Description
 ## Properties
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+**`pattern`** :[_**`Texture*`**_](/allotrop3/four/wiki/Texture)
+
+The pattern of the material.
 
 **`ambient`** :`vec3`
 
