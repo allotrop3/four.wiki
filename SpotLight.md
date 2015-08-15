@@ -3,7 +3,7 @@
 A spot light defines a directional cone-shaped radiation of light to illuminate a specific area.
 
 ```javascript
-new Four.SpotLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, exponent*, cutoff*, intensity, location, direction })
+new Four.SpotLight({ name, program*, path, uniforms, ambient, diffuse, specular, exponent*, cutoff*, intensity, location, direction })
 ```
 
 Name | Type | Default | Description
