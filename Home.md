@@ -24,30 +24,17 @@ function main()
 {
    var program = new Four.Program({ selector: '.class-to-shaders' });
 
-   var pointLight = new Four.PointLight({
-      program: program,
-      attenuation: [0.025, 0.01, 0.00025],
-      location: [10, 15, 10]
-   });
+   var pointLight = new Four.PointLight({ program: program, attenuation: [0.025, 0.01, 0.00025], location: [10, 15, 10] });
 
    var view = new Four.Framebuffer();
 
-   var camera = new Four.PerspectiveCamera({
-      program: program,
-      location: [40, 30, 40]
-   });
-   
+   var camera = new Four.PerspectiveCamera({ program: program, location: [40, 30, 40] });
+
    var mesh = new Four.Mesh({
-      buffers: new Four.VertexArrayObject({
-         program: program,
-         attributes: ['vec3 position', 'vec3 normal']
-      }),
+      buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position', 'vec3 normal'] }),
       vertices: meshLoader.vertices,
       normals: meshLoader.normals,
-      material: new Four.Material({
-         program: program,
-         diffuse: 0x9F8A60
-      })
+      material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
    });
 
    scene = new Four.Scene();
