@@ -12,9 +12,9 @@ Name | Type | Default | Description
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the light is used.
 `path` | `string` | `light` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f exponent', 'f cutoff', 'f intensity', 'vec3 location', 'vec3 direction']` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If a `struct` path is defined, the `u_` namespace is implied on this instead.
-`ambient` | `vec3` | `[0, 0, 0]` | Specifies the ambient component of the light source.
-`diffuse` | `vec3` | `[1, 1, 1]` | Specifies the diffuse component of the light source.
-`specular` | `vec3` | `[1, 1, 1]` | Specifies the specular component of the light source.
+`ambient` | `hexadecimal` | `0x000000` | Specifies the ambient component of the light source.
+`diffuse` | `hexadecimal` | `0xFFFFFF` | Specifies the diffuse component of the light source.
+`specular` | `hexadecimal` | `0XFFFFFF` | Specifies the specular component of the light source.
 `exponent` | `number` | | Specifies the fade intensity of the illuminated boundary.
 `cutoff` | `number` | | Specifies the illuminated boundary of the light source.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
