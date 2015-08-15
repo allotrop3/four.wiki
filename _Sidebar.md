@@ -12,6 +12,7 @@
 - [Shader](/allotrop3/four/wiki/Shader)
     - [FragmentShader](/allotrop3/four/wiki/FragmentShader)
     - [VertexShader](/allotrop3/four/wiki/VertexShader)
+- [ShadowMapper](/allotrop3/four/wiki/ShadowMapper)
 - [Structure](/allotrop3/four/wiki/Structure)
     - [Camera](/allotrop3/four/wiki/Camera)
         - [OrthographicCamera](/allotrop3/four/wiki/OrthographicCamera)
