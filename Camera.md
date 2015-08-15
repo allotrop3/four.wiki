@@ -21,7 +21,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
+> See inherited properties – [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
 **`background`** :`vec3`
 
@@ -45,7 +45,7 @@ The view transformation stack to retain saved modelview states.
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
 _`undefined`_ **`save()`**
 
