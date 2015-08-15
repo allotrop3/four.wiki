@@ -1,5 +1,7 @@
 ## [Entity](/allotrop3/four/wiki/Entity).Scene
 
+A scene is a handler for rendering routines.
+
 ```javascript
 new Four.Scene({ name })
 ```
