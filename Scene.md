@@ -50,5 +50,5 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `target` | [_**`Framebuffer*`**_](/allotrop3/four/wiki/Framebuffer) | | Specifies the render destination of the scene.
 `camera` | [_**`Camera*`**_](/allotrop3/four/wiki/Camera) | | Specifies the camera of the scene.
-`prestep` | 'function' | | Specifies a pre-rendering execution routine.
-`poststep` | 'function' | | Specifies a post-rendering execution routine.
+`prestep` | `boolean|function` | `false` | Specifies a pre-rendering execution routine.
+`poststep` | `boolean|function` | `false` | Specifies a post-rendering execution routine.
