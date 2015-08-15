@@ -3,7 +3,7 @@
 A directional light radiates light in a specific direction.
 
 ```javascript
-new Four.DirectionalLight({ name, program*, path, uniforms, ambient*, diffuse*, specular*, intensity, location, direction })
+new Four.DirectionalLight({ name, program*, path, uniforms, ambient, diffuse, specular, intensity, location, direction })
 ```
 
 Name | Type | Default | Description
