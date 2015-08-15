@@ -47,12 +47,6 @@ The view transformation stack to retain saved modelview states.
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`bind()`**
-
-Bind the camera.
-
-
-
 _`undefined`_ **`save()`**
 
 Save the current state of the camera into the view transformation stack.
