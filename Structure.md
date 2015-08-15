@@ -38,3 +38,9 @@ The collection of related uniforms.
 _`undefined`_ **`bind()`**
 
 Bind the structure.
+
+
+
+_`undefined`_ **`unbind()`**
+
+Unbind the structure. This does not do anything by default, however is provided for those structures that dependent on unbinding functionality to extend.
