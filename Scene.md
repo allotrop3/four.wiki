@@ -28,6 +28,10 @@ The rotation of the scene in degrees.
 
 The translation of the scene.
 
+## Methods
+
+> See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
+
 _`undefined`_ **`put(mesh)`**
 
 Add the given mesh to the scene.
