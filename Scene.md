@@ -32,10 +32,23 @@ The translation of the scene.
 
 > See inherited methods – [Entity](/allotrop3/four/wiki/Entity).
 
-_`undefined`_ **`put(mesh)`**
+_`undefined`_ **`put(mesh*)`**
 
 Add the given mesh to the scene.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`mesh ` | [_**`Mesh`**_](/allotrop3/four/wiki/Mesh) | | Specifies the mesh to add to the scene.
+`mesh` | [_**`Mesh`**_](/allotrop3/four/wiki/Mesh) | | Specifies the mesh to add to the scene.
+
+
+
+_`undefined`_ **`render(target*, camera*, prestep, poststep)`**
+
+Render the scene and its contents.
+
+Name | Type | Default | Description
+--- | --- | --- | ---
+`target` | [_**`Framebuffer*`**_](/allotrop3/four/wiki/Framebuffer) | | Specifies the render destination of the scene.
+`camera` | [_**`Camera*`**_](/allotrop3/four/wiki/Camera) | | Specifies the camera of the scene.
+`prestep` | 'function' | | Specifies a pre-rendering execution routine.
+`poststep` | 'function' | | Specifies a post-rendering execution routine.
