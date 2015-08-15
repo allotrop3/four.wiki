@@ -3,7 +3,7 @@
 A fragment shader is a shader of type `gl.FRAGMENT_SHADER` and used to maintain the source code strings that define a shader executable on the programmable fragment processor.
 
 ```javascript
-new Four.FragmentShader({ name, path* })
+new Four.FragmentShader({ name, selector* })
 ```
 
 Name | Type | Default | Description
