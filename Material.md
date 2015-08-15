@@ -13,8 +13,8 @@ Name | Type | Default | Description
 `path` | `string` | `material` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'i shading']` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If a `struct` path is defined, the `u_` namespace is implied on this instead.
 `pattern` | [_**`Texture*`**_](/allotrop3/four/wiki/Texture) | | Specifies the pattern of the material.
-`ambient` | `vec3` | | Specifies the ambient component of the material.
-`diffuse` | `vec3` | | Specifies the diffuse component of the material.
+`ambient` | `vec3` | `[1, 1, 1]` | Specifies the ambient component of the material.
+`diffuse` | `vec3` | `[0, 0, 0]` | Specifies the diffuse component of the material.
 `shading` | `string` | `smooth` | Specifies the applied method of shading.
 
 ## Classes
