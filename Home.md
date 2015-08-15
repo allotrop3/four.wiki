@@ -1,4 +1,4 @@
-# <img src="https://github.com/allotrop3/four/blob/master/public/images/four-icon.png" alt="Four" height="50px"> Four
+# <img src="https://github.com/allotrop3/four/blob/master/public/images/four-icon.png" alt="Four" height="30px"> Four
 
 Four is a WebGL framework that abstracts the low-level API to a quickly usable interface.
 
