@@ -23,7 +23,7 @@ Name | Type | Default | Description
 
 > See inherited properties – [Entity](/allotrop3/four/wiki/Entity).
 
-**`background`** :`vec4`
+**`background`** :`vec3`
 
 The clear value for the color buffers.
 
