@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Texture
+## [Entity](/allotrop3/four/wiki/Entity).Texture
 
 A texture is a container of one or more images. 
 
@@ -25,7 +25,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity).
 
 **`buffer`** :`WebGLTexture`
  
@@ -69,7 +69,7 @@ The texture unit. This is automatically generated on instantiation of a texture 
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity).
 
 _`undefined`_ **`bind(sampler)`**
 
