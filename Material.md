@@ -25,9 +25,9 @@ Name | Type | Default | Description
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
 
-**`pattern`** :[_**`Texture*`**_](/allotrop3/four/wiki/Texture)
+**`image`** :`number`
 
-The pattern of the material.
+The sampler unit for material pattern.
 
 **`ambient`** :`vec3`
 
@@ -40,6 +40,10 @@ The diffuse component of the material.
 **`shading`** :`vec3`
 
 The applied method of shading.
+
+**`pattern`** :[_**`Texture*`**_](/allotrop3/four/wiki/Texture)
+
+The pattern of the material.
 
 ## Methods
 
