@@ -25,6 +25,10 @@ Name | Type | Default | Description
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Texture](/allotrop3/four/wiki/Texture).
 
+**`image`** :`Array`
+
+The default texture data.
+
 **`width`** :`number`
 
 The width of the texture.
