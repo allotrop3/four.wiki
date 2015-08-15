@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Texture](/allotrop3/four/wiki/Texture).ImageTexture
+## [Entity](/allotrop3/four/wiki/Entity).[Texture](/allotrop3/four/wiki/Texture).ImageTexture
 
 A image texture is a container for images typically used to texture map meshes.
 
@@ -21,7 +21,7 @@ Name | Type | Default | Description
 
 ## Properties
 
-> See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Texture](/allotrop3/four/wiki/Texture).
+> See inherited properties - [Entity](/allotrop3/four/wiki/Entity) and [Texture](/allotrop3/four/wiki/Texture).
 
 **`anisotropy`** :`boolean|number`
  
@@ -29,4 +29,4 @@ The level of anisotropic filtering.
 
 ## Methods
 
-> See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Texture](/allotrop3/four/wiki/Texture).
+> See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Texture](/allotrop3/four/wiki/Texture).
