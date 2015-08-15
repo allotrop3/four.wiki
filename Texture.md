@@ -30,10 +30,6 @@ Name | Type | Default | Description
  
 The texture buffer.
  
-**`image`** :`Array|Image`
- 
-The default texture data.
- 
 **`lod`** :`number`
  
 The level of detail.
