@@ -11,6 +11,13 @@ Simply download [Four](https://github.com/allotrop3/four/tree/master/public/scri
 ```javascript
 <script type="text/javascript" src="path/to/four.min.js"></script>
 ```
+
+Also be sure to include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window dimension.
+
+```html
+<canvas width="500" height="500"></canvas>
+```
+
 ### Example
 
 The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh.
