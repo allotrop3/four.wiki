@@ -3,7 +3,7 @@
 A material defines the shading of the mesh.
 
 ```javascript
-new Four.Material({ name, program*, path, uniforms, pattern ambient*, diffuse*, shading })
+new Four.Material({ name, program*, path, uniforms, pattern ambient, diffuse, shading })
 ```
 
 Name | Type | Default | Description
