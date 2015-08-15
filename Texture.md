@@ -13,8 +13,8 @@ Name | Type | Default | Description
 `lod` | `number` | `0` | Specifies the level of detail.
 `components` | `number` | `gl.RGBA` | Specifies the color format.
 `format` | `number` | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
-`magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter.
-`minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter.
+`magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter - `LINEAR | LINEAR_MIPMAP_NEAREST | LINEAR_MIPMAP_LINEAR `
+`minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter - `LINEAR`
 `S` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
 `T` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
 
