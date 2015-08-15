@@ -27,7 +27,7 @@ Name | Type | Default | Description
 
 **`image`** :`number`
 
-The sampler unit for material pattern.
+The sampler unit for the material pattern.
 
 **`ambient`** :`vec3`
 
