@@ -8,7 +8,7 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup Shaders, link Programs, and configure render targets for instance.
+At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup [Shaders](/allotrop3/four/wiki/Shaders), link [Programs](/allotrop3/four/wiki/Programs), and configure [Framebuffer](/allotrop3/four/wiki/Framebuffer) render targets for instance.
 
 - [Shaders](/allotrop3/four/wiki/Shaders)
 - [Programs](/allotrop3/four/wiki/Programs)
