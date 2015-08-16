@@ -14,10 +14,10 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 - [Programs](/allotrop3/four/wiki/Program)
 - [Attributes](/allotrop3/four/wiki/Attribute)
 - [Uniforms](/allotrop3/four/wiki/Uniforms)
-- [Framebuffer](/allotrop3/four/wiki/Framebuffer)
-- [Renderbuffer](/allotrop3/four/wiki/Renderbuffer)
-- [Texture](/allotrop3/four/wiki/Texture)
-- [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
+- [Framebuffers](/allotrop3/four/wiki/Framebuffer)
+- [Renderbuffers](/allotrop3/four/wiki/Renderbuffer)
+- [Textures](/allotrop3/four/wiki/Texture)
+- [Vertex array objects](/allotrop3/four/wiki/VertexArrayObject)
 
 ### Masonry
 
