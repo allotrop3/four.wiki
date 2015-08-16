@@ -36,6 +36,8 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 ### Sentry
 
+## Getting started
+
 ## Further work
 
 The framework is still under development, with many more features to come. Here are just a few:
