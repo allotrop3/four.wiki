@@ -17,7 +17,7 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 - [Framebuffers](/allotrop3/four/wiki/Framebuffer)
 - [Renderbuffers](/allotrop3/four/wiki/Renderbuffer)
 - [Textures](/allotrop3/four/wiki/Texture)
-- [Vertex array objects](/allotrop3/four/wiki/VertexArrayObject)
+- [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject)
 
 ### Masonry
 
@@ -30,7 +30,9 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 - [Meshes](/allotrop3/four/wiki/Mesh)
 - [Mesh loaders](/allotrop3/four/wiki/MeshLoader)
 
-> Structures are particularly noteworthy as they are analogous to Vertex Array Objects in that they generate the given uniforms. More importantly the uniforms defined map to properties on the Structure. Using the bind functionality, the Structure uses the values defined its properties to set the uniforms at render time.
+#### Structures
+
+Structures are particularly noteworthy. They collate a collection of related uniforms specific to a data construct - e.g. Camera. A camera has, among others, a `projectionMatrix`, `modelviewMatrix` and a `normalMatrix`; all of which exist as uniforms in the shader for rendering meshes. A Structure for a Camera, in this instance, would generate the given uniforms and assume their values to exist within properties on the Structure. Subsequently binding a Structure would set the given uniforms using the `projectionMatrix`, `modelviewMatrix` and `normalMatrix`, properties defined on the Camera Structure.
 
 ### Sentry
 
