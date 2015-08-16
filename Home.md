@@ -37,7 +37,7 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 ## Getting started
 
-Simply download [Four](https://github.com/allotrop3/four/tree/master/public/scripts/four.min.js) and include the script in your project.
+Simply download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
 > Four uses the gl-matrix library, which is included in the framework. The documentation for the gl-matrix librabry can be found [here](http://glmatrix.net/docs/2.2.0/).
 
