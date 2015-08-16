@@ -14,6 +14,10 @@ At the lowest level, sitting closest to the WebGL API, are the following:
 - Programs
 - Attributes
 - Uniforms
+- Framebuffer
+- Renderbuffer
+- Texture
+- VertexArrayObject
 
 
 
