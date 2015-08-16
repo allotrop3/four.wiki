@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).SpotLight
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; [Light](/allotrop3/four/wiki/Light) &raquo; SpotLight
 
 A spot light defines a directional cone-shaped radiation of light to illuminate a specific area.
 
