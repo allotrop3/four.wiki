@@ -23,4 +23,15 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 
 ### Sentry
 
+## Further work
+
+The framework is still under development, with many more features to come. Here are just a few:
+
+- Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
+- Reflection mapping
+- Shadow mapping
+- Normal mapping
+- Additional mesh loaders
+- Keyframe animation
+
 > The framework is currently at version 1 alpha to allow for early usability feedback and address any bugs, which there probably are.
