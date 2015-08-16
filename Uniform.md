@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).Uniform
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Uniform
 
 A uniform is a global GLSL variable declared with the `uniform` storage qualifier. These act as parameters that the user of a shader program can pass to that program. They are stored in a program object. Uniforms are so named because they do not change from one execution of a shader program to the next within a particular rendering call. This makes them unlike shader stage inputs and outputs, which are often different for each invocation of a program stage. Supported types include `i`, `vec2i`, `vec3i`, `vec4i`, `f`, `vec2f`, `vec3f`, `vec4f`, `mat2`, `mat3`, and `mat4`.
 
