@@ -32,7 +32,7 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 #### Structures
 
-[Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy as they collate uniforms specific to data constructs - e.g. Lights and Cameras. A camera has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [Structure](/allotrop3/four/wiki/Structure) for a [Camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given uniforms and assume their values to exist within properties of the same name. Subsequently binding a [Structure](/allotrop3/four/wiki/Structure) would automate applying these values to the given uniforms.
+[Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy as they collate [Uniforms](/allotrop3/four/wiki/Uniform) specific to data constructs - e.g. [Lights](/allotrop3/four/wiki/Light) and [Cameras](/allotrop3/four/wiki/Camera). A [Camera](/allotrop3/four/wiki/Camera) has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [Structure](/allotrop3/four/wiki/Structure) for a [Camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given [Uniforms](/allotrop3/four/wiki/Uniform) and assume their values to exist within properties of the same name. Subsequently binding a [Structure](/allotrop3/four/wiki/Structure) would automate applying these values to the generated [Uniforms](/allotrop3/four/wiki/Uniform).
 
 ### Sentry
 
