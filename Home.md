@@ -4,7 +4,7 @@ Four is a slightly higher level WebGL-based graphics API that abstracts only wha
 
 ## Multiple Abstractions
 
-Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly interfaces. Developers can work at any one of these levels to suit their needs.
+Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly programming interfaces. Developers can work at any one of these levels to suit their needs.
 
 ### Bedrock
 
@@ -24,9 +24,6 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 Just above the Bedrock layer reside the Masons. These use the Bedrock layer to abstract new concepts to achieve various tasks. From rendering [Meshes](/allotrop3/four/wiki/Meshes) to architecting [Structures](/allotrop3/four/wiki/Structure).
 
 - [Structures](/allotrop3/four/wiki/Structure)
-- [Cameras](/allotrop3/four/wiki/Camera)
-- [Lights](/allotrop3/four/wiki/Light)
-- [Materials](/allotrop3/four/wiki/Material)
 - [Meshes](/allotrop3/four/wiki/Mesh)
 - [Mesh loaders](/allotrop3/four/wiki/MeshLoader)
 
@@ -36,11 +33,15 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 ### Sentry
 
+- [Cameras](/allotrop3/four/wiki/Camera)
+- [Lights](/allotrop3/four/wiki/Light)
+- [Materials](/allotrop3/four/wiki/Material)
+
 ## Getting started
 
 Simply download [Four](https://github.com/allotrop3/four/tree/master/public/scripts/four.min.js) and include the script in your project.
 
-> Four uses the gl-matrix library, which is also included in the framework. The documentation for the gl-matrix librabry can be found [here](http://glmatrix.net/docs/2.2.0/).
+> Four uses the gl-matrix library, which is included in the framework. The documentation for the gl-matrix librabry can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
 <script type="text/javascript" src="path/to/four.min.js"></script>
@@ -52,7 +53,7 @@ Also be sure to include an HTML `canavs` element in your project. If no default 
 <canvas width="500" height="500"></canvas>
 ```
 
-### Example
+### Usage
 
 The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh.
 
@@ -101,4 +102,5 @@ The framework is still under development, with many more features to come. Here 
 - Normal mapping
 - Additional mesh loaders
 - Keyframe animation
+- Effects - bloom, cel...
 - And more...
