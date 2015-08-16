@@ -1,1 +1,1 @@
-The framework is currently at version 1 alpha to allow for early usability feedback and address any bugs, which there probably are.
+The framework is currently at version 1 alpha to allow for early usability feedback and address any bugs.
