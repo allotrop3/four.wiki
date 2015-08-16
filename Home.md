@@ -46,7 +46,7 @@ Simply download [Four](https://github.com/allotrop3/four/tree/master/public/scri
 <script type="text/javascript" src="path/to/four.min.js"></script>
 ```
 
-Also be sure to include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window dimension.
+Also be sure to include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window size.
 
 ```html
 <canvas width="500" height="500"></canvas>
