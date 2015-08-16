@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Camera](/allotrop3/four/wiki/Camera).PerspectiveCamera
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; [Camera](/allotrop3/four/wiki/Camera) &raquo; PerspectiveCamera
 
 An perspective camera produces a three dimensional projection into framebuffers.
 
