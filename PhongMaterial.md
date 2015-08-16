@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Material](/allotrop3/four/wiki/Material).PhongMaterial
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; [Material](/allotrop3/four/wiki/Material) &raquo; PhongMaterial
 
 A phong material uses the Blinn-Phong shading model.
 
