@@ -32,7 +32,7 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 #### Structures
 
-Structures are particularly noteworthy. They collate a collection of related uniforms specific to a data construct - e.g. Camera. A camera has, among others, a `projectionMatrix`, `modelviewMatrix` and a `normalMatrix`; all of which exist as uniforms in the shader for rendering meshes. A Structure for a Camera, in this instance, would generate the given uniforms and assume their values to exist within properties on the Structure. Subsequently binding a Structure would set the given uniforms using the `projectionMatrix`, `modelviewMatrix` and `normalMatrix`, properties defined on the Camera Structure.
+Structures are particularly noteworthy. They collate a collection of related uniforms specific to a data construct - e.g. Cameras. A camera has, among others, a `projectionMatrix`, `modelviewMatrix` and a `normalMatrix`; all of which exist as uniforms in the shader for rendering meshes. A Structure for a Camera, in this instance, would generate the given uniforms and assume their values to exist within properties on the Structure. Subsequently binding a Structure would set the given uniforms using the `projectionMatrix`, `modelviewMatrix` and `normalMatrix`, properties defined on the Camera Structure.
 
 ### Sentry
 
