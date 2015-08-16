@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Texture](/allotrop3/four/wiki/Texture).ImageTexture
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Texture](/allotrop3/four/wiki/Texture) &raquo; ImageTexture
 
 A image texture is a container for images typically used to texture map meshes.
 
