@@ -46,7 +46,7 @@ Name | Type | Default | Description
 
 _`undefined`_ **`render(target*, camera*, prestep, poststep)`**
 
-Renders the scene and its contents. Notably the last two arguments are pre and post rendering execution routines that run before and after the meshes in the scene have been drawn respectively.
+Renders the scene and its contents. Notably the last two arguments are pre and post rendering execution routines that run before and after the meshes in the scene have been drawn, respectively.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
