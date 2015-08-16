@@ -16,7 +16,7 @@ Name | Type | Default | Description
 `diffuse` | `hexadecimal` | `0xFFFFFF` | Specifies the diffuse component of the light source.
 `specular` | `hexadecimal` | `0XFFFFFF` | Specifies the specular component of the light source.
 `exponent` | `number` | | Specifies the fade intensity of the illuminated boundary.
-`cutoff` | `number` | | Specifies the illuminated boundary of the light source.
+`cutoff` | `number` | | Specifies the cutoff angle between `0` and `90`.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
 `location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
 `direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the light aimed.
@@ -31,7 +31,7 @@ The intensity of the illuminated field boundary.
 
 **`cutoff`** :`number`
 
-The illuminated field of the light source.
+The cutoff angle between `0` and `90`.
 
 **`direction`** :`vec3`
 
