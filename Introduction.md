@@ -10,15 +10,13 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 At the lowest level, sitting closest to the WebGL API, are the following:
 
-- Shaders
-- Programs
-- Attributes
-- Uniforms
-- Framebuffer
-- Renderbuffer
-- Texture
-- VertexArrayObject
+- [Shaders](/allotrop3/four/wiki/Shaders)
+- [Programs](/allotrop3/four/wiki/Programs)
+- [Attributes](/allotrop3/four/wiki/Attributes)
+- [Uniforms](/allotrop3/four/wiki/Uniforms)
+- [Framebuffer](/allotrop3/four/wiki/Framebuffer)
+- [Renderbuffer](/allotrop3/four/wiki/Renderbuffer)
+- [Texture](/allotrop3/four/wiki/Texture)
+- [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
 
-
-
-> The framework is currently at version 1 alpha to allow for early community functional and usability feedback.
+> The framework is currently at version 1 alpha to allow for early usability feedback and address any bugs, which there probably are.
