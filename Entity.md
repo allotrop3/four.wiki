@@ -29,11 +29,11 @@ Name | Type | Default | Description
 
 **`basename`** :`string`
 
-The entities' friendly name without the auto-generated index.
+The entities friendly name without the auto-generated index.
 
 **`name`** :`string`
 
-The entities` friendly name.
+The entities friendly name.
 
 ## Methods
 
