@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).ShadowMapper
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; ShadowMapper
 
 Coming soon...
 
