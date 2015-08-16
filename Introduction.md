@@ -4,7 +4,7 @@ Four is a slightly higher level WebGL-based graphics API that abstracts only wha
 
 ## Multiple Abstractions
 
-Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly interfaces. Developers can work at any one of these levels to suit their flexibility needs.
+Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly interfaces. Developers can work at any one of these levels to suit their needs.
 
 ### Bedrock
 
