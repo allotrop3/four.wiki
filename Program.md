@@ -1,4 +1,4 @@
-### [Entity](/allotrop3/four/wiki/Entity) &raquo; Program
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Program
 
 A program is an object to which shader objects can be attached. This provides a mechanism to specify the shader objects that will be linked to create a program. It also provides a means for checking the compatibility of the given vertex and fragment shaders.
 
