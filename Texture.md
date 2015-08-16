@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).Texture
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Texture
 
 A texture is a container of one or more images. 
 
