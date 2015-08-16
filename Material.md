@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Material
+## `[Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).Material`
 
 A material defines the shading of the mesh.
 
