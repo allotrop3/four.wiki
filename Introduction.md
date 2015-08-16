@@ -8,7 +8,7 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup shaders, link programs, configure render targets and so on.
+At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup Shaders, link Programs, and configure render targets for instance.
 
 - [Shaders](/allotrop3/four/wiki/Shaders)
 - [Programs](/allotrop3/four/wiki/Programs)
@@ -20,6 +20,8 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 - [VertexArrayObject](/allotrop3/four/wiki/VertexArrayObject)
 
 ### Masonry
+
+Just above the Bedrock layer reside the Masons. These use the Bedrock layer to abstract new concepts to achieve various tasks. From rendering Meshes to architecting Structures.
 
 ### Sentry
 
