@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).Renderbuffer
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Renderbuffer
 
 A renderbuffer is a data storage object containing a single image of a renderable internal format.
 
