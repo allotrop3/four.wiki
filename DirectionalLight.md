@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).DirectionalLight
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; [Light](/allotrop3/four/wiki/Light) &raquo; DirectionalLight
 
 A directional light radiates light in a specific direction.
 
