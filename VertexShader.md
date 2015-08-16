@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Shader](/allotrop3/four/wiki/Shader).VertexShader
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Shader](/allotrop3/four/wiki/Shader) &raquo; VertexShader
 
 A vertex shader is a shader of type `gl.VERTEX_SHADER` and used to maintain the source code strings that define a shader executable on the programmable vertex processor.
 
