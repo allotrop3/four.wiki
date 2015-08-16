@@ -6,7 +6,7 @@ Four is a slightly higher level WebGL graphics API that abstracts only what is n
 
 Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly interfaces.
 
-### Low-level
+### Lowest
 
 At the lowest level, sitting closest to the WebGL API, are the following:
 
