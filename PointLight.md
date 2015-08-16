@@ -15,7 +15,7 @@ Name | Type | Default | Description
 `ambient` | `hexadecimal` | `0x000000` | Specifies the ambient component of the light source.
 `diffuse` | `hexadecimal` | `0xFFFFFF` | Specifies the diffuse component of the light source.
 `specular` | `hexadecimal` | `0XFFFFFF` | Specifies the specular component of the light source.
-`fade` | `vec3` | | Specifies the coefficient, linear and quadratic elements of the light source.
+`attenuation` | `vec3` | | Specifies the coefficient, linear and quadratic elements of the light source.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
 `location` | `vec3` | `[0, 0, 0]` | Specifies the location of the light source.
 
@@ -23,7 +23,7 @@ Name | Type | Default | Description
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
 
-**`fade`** :`vec3`
+**`attenuation`** :`vec3`
 
 The coefficient, linear and quadratic elements of the light source.
 
