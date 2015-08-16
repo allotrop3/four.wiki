@@ -15,6 +15,7 @@ Name | Type | Default | Description
 `ambient` | `hexadecimal` | `0x000000` | Specifies the ambient component of the light source.
 `diffuse` | `hexadecimal` | `0xFFFFFF` | Specifies the diffuse component of the light source.
 `specular` | `hexadecimal` | `0XFFFFFF` | Specifies the specular component of the light source.
+`attenuation` | `vec3` | | Specifies the coefficient, linear and quadratic elements of the light source.
 `exponent` | `number` | | Specifies the fade intensity of the illuminated boundary.
 `cutoff` | `number` | | Specifies the cutoff angle between `0` and `90`.
 `intensity` | `number` | `1` | Specifies the intensity of the light source.
@@ -24,6 +25,10 @@ Name | Type | Default | Description
 ## Properties
 
 > See inherited properties - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
+
+**`attenuation`** :`vec3`
+
+The coefficient, linear and quadratic elements of the light source.
 
 **`exponent`** :`number`
 
