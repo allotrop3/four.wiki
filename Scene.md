@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).Scene
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Scene
 
 A scene is a handler for rendering routines.
 
