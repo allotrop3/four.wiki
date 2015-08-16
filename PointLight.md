@@ -1,4 +1,4 @@
-## [Entity](/allotrop3/four/wiki/Entity).[Structure](/allotrop3/four/wiki/Structure).[Light](/allotrop3/four/wiki/Light).PointLight
+> ## [Entity](/allotrop3/four/wiki/Entity) &raquo; [Structure](/allotrop3/four/wiki/Structure) &raquo; [Light](/allotrop3/four/wiki/Light) &raquo; PointLight
 
 A point light radiates light in all directions from the given location, however has a limited reach.
 
