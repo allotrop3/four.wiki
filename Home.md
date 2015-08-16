@@ -4,7 +4,7 @@ Four is a WebGL framework that abstracts the low-level API to a quickly usable i
 
 It uses the gl-matrix library, which is also included in the framework. The documentation for the gl-matrix librabry can be found [here](http://glmatrix.net/docs/2.2.0/).
 
-<canvas></canvas>
+<canvas width="500px" height="500px"></canvas>
 
 ## Getting started
 
