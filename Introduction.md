@@ -30,6 +30,8 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 - [Meshes](/allotrop3/four/wiki/Mesh)
 - [Mesh loaders](/allotrop3/four/wiki/MeshLoader)
 
+> Structures are particularly noteworthy as they are analogous to Vertex Array Objects in that they generate the given uniforms. More importantly the uniforms defined map to properties on the Structure. Using the bind functionality, the Structure uses the values defined its properties to set the uniforms at render time.
+
 ### Sentry
 
 ## Further work
