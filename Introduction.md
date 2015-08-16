@@ -21,7 +21,7 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 
 ### Masonry
 
-Just above the Bedrock layer reside the Masons. These use the Bedrock layer to abstract new concepts to achieve various tasks. From rendering [Meshes](/allotrop3/four/wiki/Meshes) to architecting Structures.
+Just above the Bedrock layer reside the Masons. These use the Bedrock layer to abstract new concepts to achieve various tasks. From rendering [Meshes](/allotrop3/four/wiki/Meshes) to architecting [Structures](/allotrop3/four/wiki/Structure).
 
 - [Structures](/allotrop3/four/wiki/Structure)
 - [Cameras](/allotrop3/four/wiki/Camera)
