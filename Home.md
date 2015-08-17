@@ -1,7 +1,5 @@
 # Four
 
-Since the ratification of the WebGL in 2011, developers have since had access to the rendering capabilities of gaming consoles. However what this 
-
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
 WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the `canvas` HTML element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
