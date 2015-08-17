@@ -47,7 +47,7 @@ Quite simply, everything else.
 - [Lights](/allotrop3/four/wiki/Light)
 - [Materials](/allotrop3/four/wiki/Material)
 
-## Getting started
+## Getting started with Four
 
 Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
