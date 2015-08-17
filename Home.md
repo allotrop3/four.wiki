@@ -121,7 +121,9 @@ The following example assumes an OBJ mesh file loader to import a mesh into the 
 
 Alongside this you need shaders. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
-The shaders should be included using "shader script tags" in the HTML file. The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
+The shaders should be included using "shader script tags" in the HTML file.
+
+> The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
 
 ```javascript
 <script class="your-shader-class" type="x-shader/x-vertex">
