@@ -2,7 +2,7 @@
 
 #### [Contributing](/allotrop3/four/wiki/Contributing)
 
-#### [Entity](/allotrop3/four/wiki/Entity)
+#### [API](/allotrop3/four/wiki/API)
 
 - [Attribute](/allotrop3/four/wiki/Attribute)
 - [Framebuffer](/allotrop3/four/wiki/Framebuffer)
