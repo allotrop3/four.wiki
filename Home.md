@@ -14,7 +14,7 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup [Shaders](/allotrop3/four/wiki/Shader), link [Programs](/allotrop3/four/wiki/Program), and configure [Framebuffer](/allotrop3/four/wiki/Framebuffer) render targets for instance.
+At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets for instance.
 
 - [Shaders](/allotrop3/four/wiki/Shader)
 - [Programs](/allotrop3/four/wiki/Program)
@@ -27,7 +27,7 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 
 ### Masonry
 
-Just above the Bedrock layer reside the Masonary classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [Meshes](/allotrop3/four/wiki/Meshes) to architecting [Structures](/allotrop3/four/wiki/Structure).
+Just above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [meshes](/allotrop3/four/wiki/Meshes) to architecting [structures](/allotrop3/four/wiki/Structure).
 
 - [Structures](/allotrop3/four/wiki/Structure)
 - [Meshes](/allotrop3/four/wiki/Mesh)
@@ -35,7 +35,7 @@ Just above the Bedrock layer reside the Masonary classes. These use the Bedrock 
 
 #### Structures
 
-[Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate [Uniforms](/allotrop3/four/wiki/Uniform) - e.g. [Lights](/allotrop3/four/wiki/Light) and [Cameras](/allotrop3/four/wiki/Camera). A [Camera](/allotrop3/four/wiki/Camera) has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [Structure](/allotrop3/four/wiki/Structure) for a [Camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given [Uniforms](/allotrop3/four/wiki/Uniform) and assume their values to exist within properties of the [Structure](/allotrop3/four/wiki/Structure) using the same name. Subsequently binding a [Structure](/allotrop3/four/wiki/Structure) would automate applying these values to the generated [Uniforms](/allotrop3/four/wiki/Uniform). What makes this appealing is the ability to expose additional functionality through the [Camera](/allotrop3/four/wiki/Camera) [Structure](/allotrop3/four/wiki/Structure) for the eventual computation and update of its [Uniforms](/allotrop3/four/wiki/Uniform) at render time.
+[Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate [uniforms](/allotrop3/four/wiki/Uniform) - e.g. [Lights](/allotrop3/four/wiki/Light) and [cameras](/allotrop3/four/wiki/Camera). A [camera](/allotrop3/four/wiki/Camera) has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [structure](/allotrop3/four/wiki/Structure) for a [camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given [uniforms](/allotrop3/four/wiki/Uniform) and assume their values to exist within properties of the [structure](/allotrop3/four/wiki/Structure) using the same name. Subsequently binding a [structure](/allotrop3/four/wiki/Structure) would automate applying these values to the generated [uniforms](/allotrop3/four/wiki/Uniform). What makes this appealing is the ability to expose additional functionality through the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure) for the eventual computation and update of its [uniforms](/allotrop3/four/wiki/Uniform) at render time.
 
 ### Sentry
 
@@ -62,6 +62,10 @@ Also be sure to include an HTML `canavs` element in your project. If no default 
 ```
 
 ### Usage
+
+There are two parts to scripting a Four application. Firstly, the JavaScript, secondly, the shaders.
+
+#### 1. Scripting
 
 The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh 0.25 degrees every frame.
 
@@ -110,6 +114,41 @@ The following example assumes an OBJ mesh file loader to import a mesh into the 
    }
    
    setTimeout(main, 3000);
+</script>
+```
+
+#### 2. Shaders
+
+Alongside this you need shaders. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
+
+The shaders should be included using "shader script tags" in the HTML file. The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
+
+```javascript
+<script class="your-shader-class" type="x-shader/x-vertex">
+    #version 100
+
+    struct camera
+    {
+        mat4 projectionMatrix;
+        mat4 modelViewMatrix;
+        mat3 normalMatrix;
+    }
+
+    uniform camera u_camera;
+
+    attribute vec3 a_position;    
+
+    void main()
+    {
+        gl_Position = camera.projectionMatrix * camera.modelViewMatrix * vec4(a_position, 1.0);
+    }
+</script>
+
+<script class="your-shader-class" type="x-shader/x-fragment">
+    void main()
+    {
+        gl_FragColor = vec4(1.0);
+    }
 </script>
 ```
 
