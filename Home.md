@@ -170,3 +170,6 @@ But before this, [Four](https://github.com/allotrop3/four) still needs some work
 - Keyframe animation
 - Effects - bloom, cel...
 - And more...
+
+## Conclusion
+
