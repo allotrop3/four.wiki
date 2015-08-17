@@ -6,8 +6,6 @@ WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems
 
 [Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts only what is necessary to simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
----
-
 ## Multiple Abstractions
 
 Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly programming interfaces. Developers can work at any one of these levels to suit their needs.
