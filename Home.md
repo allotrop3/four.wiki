@@ -63,7 +63,7 @@ Also be sure to include an HTML `canavs` element in your project. If no default 
 <canvas width="500" height="500"></canvas>
 ```
 
-### Usage
+### How to use it
 
 There are two parts to scripting a Four application. Firstly, the JavaScript, secondly, the shaders.
 
