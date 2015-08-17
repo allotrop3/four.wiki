@@ -81,7 +81,7 @@ A handler for the `canvas` viewport is created using a [framebuffer](/allotrop3/
 ```javascript
 var view = new Four.Framebuffer();
 ```
-The program attaches the shaders that will be used to model and render the scene on the Graphics Processing Unit (GPU). The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
+The program attaches the shaders that will be used to model and render the scene. The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
 ```javascript
 var program = new Four.Program({ selector: '.your-shader-class' });
 ```
