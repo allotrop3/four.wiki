@@ -1,6 +1,6 @@
 # Four
 
-Since the ratification of the WebGL in 2011, developers have since had the access to the rendering capabilities of gaming consoles.
+Since the ratification of the WebGL in 2011, developers have since had access to the rendering capabilities of gaming consoles. However what this 
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
@@ -51,66 +51,67 @@ Quite simply, everything else.
 
 Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
-> Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
+> [Four](https://github.com/allotrop3/four) uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
 <script type="text/javascript" src="path/to/four.min.js"></script>
-```
-
-Also be sure to include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window size.
-
-```html
-<canvas width="500" height="500"></canvas>
 ```
 
 ### How to use it
 
 There are two parts to scripting a Four application. Firstly, the JavaScript, secondly, the shaders.
 
-#### 1. Scripting
+#### 1. The canvas
 
-The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh 0.25 degrees every frame.
+The `canvas` is the viewport to which the final scene will be rendered. Include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window size.
 
+```html
+<canvas width="500" height="500"></canvas>
+```
+
+#### 2. Scripting
+
+The following example places a mesh into a scene. It further constructs a light source to illuminate the scene and a three dimensional perspective projection through which to view it. The pre-render execution routine of scene rotates the scene around the mesh 0.25 degrees every frame.
+
+In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
 <script>
-   var meshLoader = new Four.OBJMeshLoader({ path: '../path/to/mesh.obj' });
-
    function main()
    {
-      var program = new Four.Program({ selector: '.class-to-shaders' });
-   
-      var pointLight = new Four.PointLight({
-         program: program,
-         attenuation: [0.025, 0.01, 0.00025],
-         location: [10, 15, 10]
-      });
-   
+```
+The program attaches the shaders that will be used to model and render the scene on the Graphics Processing Unit (GPU). The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
+```javascript
       var view = new Four.Framebuffer();
+
+      var program = new Four.Program({ selector: '.your-shader-class' });
    
-      var camera = new Four.PerspectiveCamera({
+      var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
+
+      var light = new Four.Light({
          program: program,
-         location: [40, 30, 40]
+         location: [10, 10, 10]
       });
-      
+
       var mesh = new Four.Mesh({
          buffers: new Four.VertexArrayObject({
             program: program,
-            attributes: ['vec3 position', 'vec3 normal']
+            attributes: ['vec3 position']
          }),
-         vertices: meshLoader.vertices,
-         normals: meshLoader.normals,
-         material: new Four.Material({
-            program: program,
-            diffuse: 0x9F8A60
-         })
+         vertices: [...]
+         material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
       });
-   
+```
+We create a scene, add the mesh to it, and render the scene to the view.
+```javascript
       scene = new Four.Scene();
    
       scene.put(mesh);
    
       scene.render(view, camera, function()
       {
+         program.bind();
+         light.bind();
+
          scene.rotation += 0.25;
       });
    }
@@ -119,7 +120,7 @@ The following example assumes an OBJ mesh file loader to import a mesh into the 
 </script>
 ```
 
-#### 2. Shaders
+#### 3. Shaders
 
 Alongside this you need shaders. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
@@ -158,7 +159,7 @@ The shaders should be included using "shader script tags" in the HTML file.
 
 ## Further work
 
-The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
 But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these:
 
@@ -172,4 +173,3 @@ But before this, [Four](https://github.com/allotrop3/four) still needs some work
 - And more...
 
 ## Conclusion
-
