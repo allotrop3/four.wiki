@@ -55,7 +55,7 @@ Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and in
 
 ### How to use it
 
-There are two parts to scripting a Four application. Firstly, the JavaScript, secondly, the shaders.
+There are three parts to scripting a Four application. Firstly, the canvas, secondly, the JavaScript, and thirdly, the shaders.
 
 #### 1. The canvas
 
