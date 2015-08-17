@@ -39,6 +39,8 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 ### Sentry
 
+Quite simply, everything else.
+
 - [Cameras](/allotrop3/four/wiki/Camera)
 - [Lights](/allotrop3/four/wiki/Light)
 - [Materials](/allotrop3/four/wiki/Material)
@@ -61,7 +63,7 @@ Also be sure to include an HTML `canavs` element in your project. If no default 
 
 ### Usage
 
-The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh.
+The following example assumes an OBJ mesh file loader to import a mesh into the scene. It further constructs a point light source and a three dimensional perspective projection to illuminate and visualise the scene, respectively. The scenes pre-render execution routine simply rotates the scene around the mesh 0.25 degrees every frame.
 
 ```javascript
 <script>
