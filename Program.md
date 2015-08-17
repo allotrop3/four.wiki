@@ -9,8 +9,7 @@ new Four.Program({ name, vertexShader*, fragmentShader* })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | `string` | `program` | Specifies the entities friendly name.
-`vertexShader` | [_**`VertexShader`**_](/allotrop3/four/wiki/VertexShader) | | Specifies the vertex shader.
-`fragmentShader` | [_**`FragmentShader`**_](/allotrop3/four/wiki/FragmentShader) | | Specifies the fragment shader.
+`selector` | `string` | | Specifies a query selector that points to the location of the shaders in the DOM.
 
 ## Properties
 
