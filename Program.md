@@ -9,7 +9,7 @@ new Four.Program({ name, vertexShader*, fragmentShader* })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | `string` | `program` | Specifies the entities friendly name.
-`selector` | `string` | | Specifies a query selector that points to the location of the shaders in the DOM.
+`selector` | `string` | | Specifies a query selector that points to the location of the shaders in the HTML.
 
 ## Properties
 
