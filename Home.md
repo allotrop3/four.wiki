@@ -2,6 +2,8 @@
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
+Since the ratification of the WebGL in 2011, developers have since had the access to the rendering capabilities of gaming consoles.
+
 WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the `canvas` HTML element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
 
 [Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts only what is necessary to simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
@@ -27,7 +29,7 @@ At the lowest level, sitting closest to the WebGL API, are the basic scaffolding
 
 ### Masonry
 
-Just above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [meshes](/allotrop3/four/wiki/Meshes) to architecting [structures](/allotrop3/four/wiki/Structure).
+Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [meshes](/allotrop3/four/wiki/Meshes) to architecting [structures](/allotrop3/four/wiki/Structure).
 
 - [Structures](/allotrop3/four/wiki/Structure)
 - [Meshes](/allotrop3/four/wiki/Mesh)
@@ -47,7 +49,7 @@ Quite simply, everything else.
 
 ## Getting started
 
-Simply download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
+Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
 > Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
