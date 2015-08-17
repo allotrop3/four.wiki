@@ -1,4 +1,12 @@
-**Four** is a slightly higher level graphics API based on WebGL 1.0. It abstracts only what is necessary to simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
+# Four
+
+Most of us have heard about WebGL, and some reading this, maybe not at all, and that's ok! So to cover all basis: Briefly, what is WebGL?
+
+WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the `canvas` HTML element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex.
+
+[Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts only what is necessary to simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
+
+---
 
 ## Multiple Abstractions
 
@@ -39,7 +47,7 @@ Just above the Bedrock layer reside the Masons. These use the Bedrock layer to a
 
 Simply download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
-> Four uses the gl-matrix library, which is included in the framework. The documentation for the gl-matrix librabry can be found [here](http://glmatrix.net/docs/2.2.0/).
+> Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
 <script type="text/javascript" src="path/to/four.min.js"></script>
@@ -105,7 +113,9 @@ The following example assumes an OBJ mesh file loader to import a mesh into the 
 
 ## Further work
 
-The framework is still under development, with many more features to come. Here are just a few:
+The ambition of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+
+But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these (just :
 
 - Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
 - Reflection mapping
