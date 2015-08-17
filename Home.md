@@ -85,7 +85,7 @@ The program attaches the shaders that will be used to model and render the scene
 ```javascript
 var program = new Four.Program({ selector: '.your-shader-class' });
 ```
-We further construct a mesh shape to visualise, a light source to illuminate the scene and a three dimensional perspective projection through which to view it.
+We further construct a mesh shape to visualise; a light source to illuminate the scene; and a three dimensional perspective projection through which to view it.
 ```javascript
 var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
 var light = new Four.Light({ program: program, location: [10, 10, 10] });
