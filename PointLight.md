@@ -30,3 +30,31 @@ The coefficient, linear and quadratic elements of the light source.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
+
+## Shader source
+
+Below is the shader source code used to implement point lighting:
+
+```glsl
+vec3 pointLight(vec3 base)
+{
+    vec3 normal = normalize(v_normal);
+    vec3 direction = normalize(u_light.location - v_position);
+    float weight = max(dot(direction, normal), 0.0);
+    vec3 color = vec3(0.0);
+    float range = length(direction);
+    float attenuation = 1.0 / (u_light.attenuation.x + u_light.attenuation.y * range + u_light.attenuation.z * pow(range, 2.0));
+    vec3 ambient = u_light.ambient * u_material.ambient;
+    vec3 diffuse = u_light.intensity * u_light.diffuse * (u_material.diffuse + base) * weight;
+    vec3 specular = vec3(0.0);
+
+    if (u_material.type == 1)
+    {
+        if (weight > 0.0)
+        {
+            specular = u_light.specular * u_material.specular * pow(max(dot(reflect(-direction, normal), normalize(-v_position)), 0.0), u_material.shininess);
+        }
+    }
+    return (ambient + diffuse + specular) * attenuation;
+}
+```
