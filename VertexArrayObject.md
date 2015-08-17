@@ -1,6 +1,6 @@
 > ## [Entity](/allotrop3/four/wiki/Entity) &raquo; VertexArrayObject
 
-A vertex array object (VAO) stores all of the state needed to supply vertex data (with one minor exception noted below). It stores the format of the vertex data as well as the buffer objects providing the vertex data arrays. Note that VAO's do not copy, freeze or store the contents of the referenced buffers - if you change any of the data in the buffers referenced by an existing VAO, those changes will be seen by users of the VAO.
+A vertex array object (VAO) stores all of the state needed to supply vertex data to the GPU.
 
 ```javascript
 new Four.Camera({ name, program*, indexed, view, attributes })
