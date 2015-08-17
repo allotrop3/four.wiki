@@ -1,6 +1,6 @@
 # Four
 
-Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: Briefly, **What is WebGL?**
+Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
 WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the `canvas` HTML element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
 
@@ -115,9 +115,9 @@ The following example assumes an OBJ mesh file loader to import a mesh into the 
 
 ## Further work
 
-The ambition of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
-But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these (just :
+But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these:
 
 - Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
 - Reflection mapping
