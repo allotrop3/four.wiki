@@ -95,7 +95,7 @@ var mesh = new Four.Mesh({
     material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
 });
 ```
-We create a scene, add the mesh to it, and render the scene to the view. The pre-render execution routine of the scene rotates the scene around the mesh 0.25 degrees every frame.
+The final snippet adds the mesh to a scene and renders it to the view. The pre-render execution routine of the scene rotates the scene around the mesh 0.25 degrees every frame.
 ```javascript
 scene = new Four.Scene();
 
