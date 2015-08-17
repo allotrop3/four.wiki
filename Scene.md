@@ -1,6 +1,6 @@
 > ## [Entity](/allotrop3/four/wiki/Entity) &raquo; Scene
 
-A scene is a handler for rendering routines.
+A scene retains all the meshes in the scene and conducts the rendering routines.
 
 ```javascript
 new Four.Scene({ name })
