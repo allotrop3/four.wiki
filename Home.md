@@ -69,53 +69,46 @@ The `canvas` is the viewport to which the final scene will be rendered. Include 
 
 #### 2. Scripting
 
-The following example places a mesh into a scene. It further constructs a light source to illuminate the scene and a three dimensional perspective projection through which to view it. The pre-render execution routine of scene rotates the scene around the mesh 0.25 degrees every frame.
-
 In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
 <script>
-   function main()
-   {
+function main()
+{
+    // ...
+}
+setTimeout(main, 5000);
+</script>
+```
+A handler for the `canvas` viewport is created using a [framebuffer](/allotrop3/four/wiki/Framebuffer).
+```javascript
+var view = new Four.Framebuffer();
 ```
 The program attaches the shaders that will be used to model and render the scene on the Graphics Processing Unit (GPU). The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
 ```javascript
-      var view = new Four.Framebuffer();
-
-      var program = new Four.Program({ selector: '.your-shader-class' });
-   
-      var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
-
-      var light = new Four.Light({
-         program: program,
-         location: [10, 10, 10]
-      });
-
-      var mesh = new Four.Mesh({
-         buffers: new Four.VertexArrayObject({
-            program: program,
-            attributes: ['vec3 position']
-         }),
-         vertices: [...]
-         material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
-      });
+var program = new Four.Program({ selector: '.your-shader-class' });
 ```
-We create a scene, add the mesh to it, and render the scene to the view.
+We further construct a mesh shape to visualise, a light source to illuminate the scene and a three dimensional perspective projection through which to view it.
 ```javascript
-      scene = new Four.Scene();
-   
-      scene.put(mesh);
-   
-      scene.render(view, camera, function()
-      {
-         program.bind();
-         light.bind();
+var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
+var light = new Four.Light({ program: program, location: [10, 10, 10] });
+var mesh = new Four.Mesh({
+    buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position'] }),
+    vertices: [...]
+    material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
+});
+```
+We create a scene, add the mesh to it, and render the scene to the view. The pre-render execution routine of scene rotates the scene around the mesh 0.25 degrees every frame.
+```javascript
+scene = new Four.Scene();
 
-         scene.rotation += 0.25;
-      });
-   }
-   
-   setTimeout(main, 3000);
-</script>
+scene.put(mesh);
+scene.render(view, camera, function()
+{
+    program.bind();
+    light.bind();
+
+    scene.rotation += 0.25;
+});
 ```
 
 #### 3. Shaders
