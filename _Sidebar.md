@@ -1,5 +1,7 @@
 ## [Introduction](/allotrop3/four/wiki/Home)
 
+#### [Contributing](/allotrop3/four/wiki/Contributing)
+
 #### [Entity](/allotrop3/four/wiki/Entity)
 
 - [Attribute](/allotrop3/four/wiki/Attribute)
