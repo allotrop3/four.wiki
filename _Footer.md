@@ -1,1 +1,1 @@
-Four is currently at version 1.0.0a (alpha) to allow for early usability feedback and address any bugs.
+Four is currently at version 0.1.0a (alpha) to allow for early usability feedback and address any bugs.
