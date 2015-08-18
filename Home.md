@@ -1,14 +1,16 @@
-# Four
-
-I’m a full-stack web developer with a keen interest web-based computer graphics. With 3 years experiencing the trials and tribulations that hand-coding cross-browser WebGL applications affords you, I have developed a WebGL framework to help make this area of the web, hopefully, less daunting.
+WebGL has gained a lot of traction since the ratification of its specification in 2011. With the help of frameworks like ThreeJS, BabylonJS and Play Canvas, this area of the web had become less daunting, even for the novice developer. That is not to say, however it is easy pick up, as it does require, at least, a keen interest to learn the fundamentals of computer graphics. That said, this article will continue to explain what WebGL is and how Four contributes to making WebGL accesssible to all.
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
+## What is WebGL?
+
 WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
+
+## Introducing Four
 
 [Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to language of the WebGL API, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
-## Multiple Abstractions
+## How Four is structured
 
 Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly programming interfaces. Developers can work at any one of these levels to suit their needs.
 
@@ -16,40 +18,18 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets.
 
-#### [Shaders](/allotrop3/four/wiki/Shader)
-
-Shaders are used used to maintain the source code that define the rendering routines.
-
-#### [Programs](/allotrop3/four/wiki/Program)
-
-Programs are objects to which shader objects can be attached.
-
-#### [Attributes](/allotrop3/four/wiki/Attribute)
-
-Attributes maintain the variables defined in the shader source code with the `attribute` storage qualifier.
-
-#### [Uniforms](/allotrop3/four/wiki/Uniforms)
-
-Attributes maintain the variables defined in the shader source code with the `uniform` storage qualifier.
-
-#### [Framebuffers](/allotrop3/four/wiki/Framebuffer)
-
-These create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
-
+- [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
+- [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
+- [Attributes](/allotrop3/four/wiki/Attribute) maintain the variables defined in the shader source code with the `attribute` storage qualifier.
+- [Uniforms](/allotrop3/four/wiki/Uniforms) maintain the variables defined in the shader source code with the `uniform` storage qualifier.
+- [Framebuffers](/allotrop3/four/wiki/Framebuffers) create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
 - [Renderbuffers](/allotrop3/four/wiki/Renderbuffer)
 - [Textures](/allotrop3/four/wiki/Texture)
-- 
 - [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject)
 
 ### Masonry
 
 Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [meshes](/allotrop3/four/wiki/Meshes) to architecting [structures](/allotrop3/four/wiki/Structure).
-
-- [Structures](/allotrop3/four/wiki/Structure)
-- [Meshes](/allotrop3/four/wiki/Mesh)
-- [Mesh loaders](/allotrop3/four/wiki/MeshLoader)
-
-#### Structures
 
 [Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate [uniforms](/allotrop3/four/wiki/Uniform) - e.g. [Lights](/allotrop3/four/wiki/Light) and [cameras](/allotrop3/four/wiki/Camera). A [camera](/allotrop3/four/wiki/Camera) has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [structure](/allotrop3/four/wiki/Structure) for a [camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given [uniforms](/allotrop3/four/wiki/Uniform) and assume their values to exist within properties of the [structure](/allotrop3/four/wiki/Structure) using the same name. Subsequently binding a [structure](/allotrop3/four/wiki/Structure) would automate applying these values to the generated [uniforms](/allotrop3/four/wiki/Uniform). What makes this appealing is the ability to expose additional functionality through the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure) for the eventual computation and update of its [uniforms](/allotrop3/four/wiki/Uniform) at render time.
 
@@ -60,6 +40,7 @@ Quite simply, everything else.
 - [Cameras](/allotrop3/four/wiki/Camera)
 - [Lights](/allotrop3/four/wiki/Light)
 - [Materials](/allotrop3/four/wiki/Material)
+
 
 ## Getting started with Four
 
@@ -87,13 +68,10 @@ The `canvas` is the viewport to which the final scene will be rendered. Include 
 
 In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
-<script>
-function main() {
-    // ...
-}
+function main() { ... }
 setTimeout(main, 5000);
-</script>
 ```
+
 A handler for the `canvas` viewport is created using a [framebuffer](/allotrop3/four/wiki/Framebuffer).
 ```javascript
 var view = new Four.Framebuffer();
@@ -154,7 +132,8 @@ The shaders should be included using "shader script tags" in the HTML file.
         gl_Position = camera.projectionMatrix * camera.modelViewMatrix * vec4(a_position, 1.0);
     }
 </script>
-
+```
+```javascript
 <script class="your-shader-class" type="x-shader/x-fragment">
 	#version 100 
     precision lowp float;
