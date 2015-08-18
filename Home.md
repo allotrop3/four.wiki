@@ -1,4 +1,4 @@
-# Four
+<img src="http://allotrop3.github.io/four/images/four.jpg">
 
 WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and particularly Microsoft, it is difficult to imagine a web without it. 
 
