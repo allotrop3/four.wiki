@@ -1,10 +1,12 @@
 # Four
 
+I’m a full-stack web developer with a keen interest web-based computer graphics. With 3 years experiencing the trials and tribulations that hand-coding cross-browser WebGL applications affords you, I have developed a WebGL framework to help make this area of the web, hopefully, less daunting.
+
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
 WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
 
-[Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
+[Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to language of the WebGL API, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
 ## Multiple Abstractions
 
@@ -12,15 +14,31 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-At the lowest level, sitting closest to the WebGL API, are the basic scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets for instance.
+The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets.
 
-- [Shaders](/allotrop3/four/wiki/Shader)
-- [Programs](/allotrop3/four/wiki/Program)
-- [Attributes](/allotrop3/four/wiki/Attribute)
-- [Uniforms](/allotrop3/four/wiki/Uniforms)
-- [Framebuffers](/allotrop3/four/wiki/Framebuffer)
+#### [Shaders](/allotrop3/four/wiki/Shader)
+
+Shaders are used used to maintain the source code that define the rendering routines.
+
+#### [Programs](/allotrop3/four/wiki/Program)
+
+Programs are objects to which shader objects can be attached.
+
+#### [Attributes](/allotrop3/four/wiki/Attribute)
+
+Attributes maintain the variables defined in the shader source code with the `attribute` storage qualifier.
+
+#### [Uniforms](/allotrop3/four/wiki/Uniforms)
+
+Attributes maintain the variables defined in the shader source code with the `uniform` storage qualifier.
+
+#### [Framebuffers](/allotrop3/four/wiki/Framebuffer)
+
+These create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
+
 - [Renderbuffers](/allotrop3/four/wiki/Renderbuffer)
 - [Textures](/allotrop3/four/wiki/Texture)
+- 
 - [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject)
 
 ### Masonry
@@ -70,8 +88,7 @@ The `canvas` is the viewport to which the final scene will be rendered. Include 
 In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
 <script>
-function main()
-{
+function main() {
     // ...
 }
 setTimeout(main, 5000);
@@ -85,6 +102,7 @@ The program attaches the shaders that will be used to model and render the scene
 ```javascript
 var program = new Four.Program({ selector: '.your-shader-class' });
 ```
+
 We further construct a mesh shape to visualise; a light source to illuminate the scene; and a three dimensional perspective projection through which to view it.
 ```javascript
 var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
@@ -95,13 +113,14 @@ var mesh = new Four.Mesh({
     material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
 });
 ```
-The final snippet adds the mesh to a scene and renders it to the view. The pre-render execution routine of the scene rotates the scene around the mesh 0.25 degrees every frame.
+
+The final snippet adds the mesh to a scene and renders it to the view. The pre-render execution routine of the scene 
+rotates the scene around the mesh 0.25 degrees every frame.
 ```javascript
 scene = new Four.Scene();
 
 scene.put(mesh);
-scene.render(view, camera, function()
-{
+scene.render(view, camera, function() {
     program.bind();
     light.bind();
 
@@ -120,27 +139,27 @@ The shaders should be included using "shader script tags" in the HTML file.
 ```javascript
 <script class="your-shader-class" type="x-shader/x-vertex">
     #version 100
+    precision lowp float;
 
-    struct camera
-    {
+    struct camera {
         mat4 projectionMatrix;
         mat4 modelViewMatrix;
         mat3 normalMatrix;
     }
 
     uniform camera u_camera;
-
     attribute vec3 a_position;    
 
-    void main()
-    {
+    void main() {
         gl_Position = camera.projectionMatrix * camera.modelViewMatrix * vec4(a_position, 1.0);
     }
 </script>
 
 <script class="your-shader-class" type="x-shader/x-fragment">
-    void main()
-    {
+	#version 100 
+    precision lowp float;
+    
+    void main() {
         gl_FragColor = vec4(1.0);
     }
 </script>
