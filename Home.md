@@ -4,11 +4,11 @@ WebGL has been around for a good few years now and we have watched it mature int
 
 Since its specification was finalised in 2011, it has gained an enormous following. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is much easier to pick up, but it still requires some study as it is a different discipline altogether.
 
-Most of us have heard about WebGL, and some reading this, maybe not at all. This article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible, in other ways.
+Most of us have heard about WebGL, and some reading this, maybe not at all. This article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible, differently.
 
 ## What is WebGL?
 
-WebGL is a graphics API based on [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
+WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0). It allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex to track due to its underlying state machine architecture.
 
 ## Introducing Four
 
