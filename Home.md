@@ -64,11 +64,6 @@ The `canvas` is the viewport to which the final scene will be rendered. Include 
 
 #### The script
 
-In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
-```javascript
-function main() { … }
-```
-
 A handler for the `canvas` viewport is created using a [framebuffer](/allotrop3/four/wiki/Framebuffer).
 ```javascript
 var view = new Four.Framebuffer();
