@@ -159,4 +159,4 @@ But before this, Four still needs some work. So for now, let’s start with thes
 
 ## Conclusion
 
-Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function.
+Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function. It further as a tool to simplify the development of cross-browser 3D content for the web.
