@@ -16,19 +16,19 @@ Four is a high level graphics API based on WebGL 1.0. It abstracts away the repe
 
 ## How Four is structured
 
-Fundamental to the framework is the multiple levels of abstractions as each one uses the one below to build more user-friendly programming interfaces. Developers can work at any one of these levels to suit their needs.
+Fundamental to the framework are the three levels of abstractions, namely Bedrock, Masonry and Rest. Each one uses the one below to build more user-friendly programming interfaces. You can work at any one of these levels to suit your needs.
 
 ### Bedrock
 
-The Bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are covered below: 
+The Bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are mentioned here: 
 
-- [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
-- [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
-- [Attributes](/allotrop3/four/wiki/Attribute) maintain the variables defined in the shader source code with the `attribute` storage qualifier.
-- [Uniforms](/allotrop3/four/wiki/Uniforms) maintain the variables defined in the shader source code with the `uniform` storage qualifier.
-- [Framebuffers](/allotrop3/four/wiki/Framebuffers) create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
-- [Textures](/allotrop3/four/wiki/Texture) are storage containers for images usually mapped onto meshes to fake various details.
-- [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject) maintain the storage buffers for the vertex data to be processed in the shaders.
+- **Shaders** are used used to maintain the source code that define the rendering routines.
+- **Programs** are objects to which shader objects can be attached.
+- **Attributes** maintain the variables defined in the shader source code with the `attribute` storage qualifier.
+- **Uniforms** maintain the variables defined in the shader source code with the `uniform` storage qualifier.
+- **Framebuffers** create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
+- **Textures** are storage containers for images usually mapped onto meshes to fake various details.
+- **Vertex Array Objects** maintain the storage buffers for the vertex data to be processed in the shaders.
 
 ### Masonry
 
@@ -36,14 +36,9 @@ Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer 
 
 Structures are particularly noteworthy. They employ a similar “grouping” nature of the `struct` in shaders in that they collate uniforms - e.g. lights and cameras. A camera has, among others, a projection matrix, model view matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
 
-### Sentry
+### Rest
 
-Quite simply, everything else.
-
-- [Cameras](/allotrop3/four/wiki/Camera)
-- [Lights](/allotrop3/four/wiki/Light)
-- [Materials](/allotrop3/four/wiki/Material)
-
+At the topmost layer is the Rest abstraction. This uses the abstractions below to further simplify their use.
 
 ## Getting started with Four
 
@@ -59,7 +54,7 @@ Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and in
 
 There are three parts to scripting a Four application. Firstly, the canvas, secondly, the JavaScript, and thirdly, the shaders.
 
-#### 1. The canvas
+#### The canvas
 
 The `canvas` is the viewport to which the final scene will be rendered. Include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window size.
 
@@ -67,7 +62,7 @@ The `canvas` is the viewport to which the final scene will be rendered. Include 
 <canvas width=“500” height=“500”></canvas>
 ```
 
-#### 2. Scripting
+#### The script
 
 In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
@@ -109,11 +104,11 @@ scene.render(view, camera, function() {
 });
 ```
 
-#### 3. Shaders
+#### The other script
 
-Alongside the canvas and scripts you need shaders. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
+Alongside the canvas and JavaScript you need the shader scripts. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
-The shaders should be included using “shader script tags” in the HTML file.
+The shaders should be included using “shader script tags” in the HTML file. Note their classes should have the same value as the selector passed to the program in the JavaScript above. Apply the same class to a combination of a vertex and fragment shader to instantiate a valid program.
 
 > The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
 
@@ -163,3 +158,5 @@ But before this, Four still needs some work. So for now, let’s start with thes
 - And more…
 
 ## Conclusion
+
+Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function.
