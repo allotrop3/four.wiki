@@ -1,8 +1,11 @@
 # Four
 
-WebGL has gained a lot of traction since its specification was finalised in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is easier to pick up, but it still requires some effort as it is a different discipline altogether. That said, this article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible.
+WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and particularly Microsoft, it is difficult to imagine a web without it.
 
-Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
+
+WebGL has gained a lot of traction since its specification was finalised in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is much easier to pick up, but it still requires some study as it is a different discipline altogether.
+
+Most of us have heard about WebGL, and some reading this, maybe not at all. This article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible, differently.
 
 ## What is WebGL?
 
@@ -18,7 +21,7 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are covered below: 
+The Bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are covered below: 
 
 - [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
 - [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
@@ -32,7 +35,7 @@ The bedrock layer reflects, closely, the language of the WebGL API. Here lie the
 
 Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering meshes to architecting structures.
 
-Structures are particularly noteworthy. They employ a similar "grouping" nature of the `struct` in shaders in that they collate uniforms - e.g. lights and cameras. A camera has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
+Structures are particularly noteworthy. They employ a similar “grouping” nature of the `struct` in shaders in that they collate uniforms - e.g. lights and cameras. A camera has, among others, a projection matrix, model view matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
 
 ### Sentry
 
@@ -50,7 +53,7 @@ Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and in
 > Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
-<script type="text/javascript" src="path/to/four.min.js"></script>
+<script type=“text/javascript” src=“path/to/four.min.js”></script>
 ```
 
 ### How to use it
@@ -62,14 +65,14 @@ There are three parts to scripting a Four application. Firstly, the canvas, seco
 The `canvas` is the viewport to which the final scene will be rendered. Include an HTML `canavs` element in your project. If no default `width` or `height` attributes are set, the framework assumes their respective window size.
 
 ```html
-<canvas width="500" height="500"></canvas>
+<canvas width=“500” height=“500”></canvas>
 ```
 
 #### 2. Scripting
 
 In this example, the `main` function will contain all the source code responsible for configuring and rendering the scene.
 ```javascript
-function main() { ... }
+function main() { … }
 setTimeout(main, 5000);
 ```
 
@@ -79,7 +82,7 @@ var view = new Four.Framebuffer();
 ```
 The program attaches the shaders that will be used to model and render the scene. The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
 ```javascript
-var program = new Four.Program({ selector: '.your-shader-class' });
+var program = new Four.Program({ selector: ‘.your-shader-class’ });
 ```
 
 We further construct a mesh shape to visualise; a light source to illuminate the scene; and a three dimensional perspective projection through which to view it.
@@ -87,8 +90,8 @@ We further construct a mesh shape to visualise; a light source to illuminate the
 var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
 var light = new Four.Light({ program: program, location: [10, 10, 10] });
 var mesh = new Four.Mesh({
-    buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position'] }),
-    vertices: [...]
+    buffers: new Four.VertexArrayObject({ program: program, attributes: [‘vec3 position’] }),
+    vertices: […]
     material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
 });
 ```
@@ -111,12 +114,12 @@ scene.render(view, camera, function() {
 
 Alongside the canvas and scripts you need shaders. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
-The shaders should be included using "shader script tags" in the HTML file.
+The shaders should be included using “shader script tags” in the HTML file.
 
 > The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
 
 ```javascript
-<script class="your-shader-class" type="x-shader/x-vertex">
+<script class=“your-shader-class” type=“x-shader/x-vertex”>
     #version 100
     precision lowp float;
 
@@ -135,7 +138,7 @@ The shaders should be included using "shader script tags" in the HTML file.
 </script>
 ```
 ```javascript
-<script class="your-shader-class" type="x-shader/x-fragment">
+<script class=“your-shader-class” type=“x-shader/x-fragment”>
 	#version 100 
     precision lowp float;
     
@@ -149,7 +152,7 @@ The shaders should be included using "shader script tags" in the HTML file.
 
 The intention of Four is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
-But before this, Four still needs some work. So for now, let's start with these:
+But before this, Four still needs some work. So for now, let’s start with these:
 
 - Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
 - Reflection mapping
@@ -157,7 +160,7 @@ But before this, Four still needs some work. So for now, let's start with these:
 - Normal mapping
 - Additional mesh loaders
 - Keyframe animation
-- Effects - bloom, cel...
-- And more...
+- Effects - bloom, cel…
+- And more…
 
 ## Conclusion
