@@ -1,11 +1,10 @@
 # Four
 
-WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and particularly Microsoft, it is difficult to imagine a web without it.
+WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and particularly Microsoft, it is difficult to imagine a web without it. 
 
+Since its specification was finalised in 2011, it has gained an enormous following. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is much easier to pick up, but it still requires some study as it is a different discipline altogether.
 
-WebGL has gained a lot of traction since its specification was finalised in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is much easier to pick up, but it still requires some study as it is a different discipline altogether.
-
-Most of us have heard about WebGL, and some reading this, maybe not at all. This article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible, differently.
+Most of us have heard about WebGL, and some reading this, maybe not at all. This article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible, in other ways.
 
 ## What is WebGL?
 
