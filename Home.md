@@ -1,16 +1,16 @@
 # Four
 
-WebGL has gained a lot of traction since the ratification of its specification in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area of the web had become less daunting, even for the new comers. That is not to say, however it is easy pick up, as it does require, at least, a keen interest to learn the fundamentals of computer graphics to truly exploit its full potential. That said, this article will continue to explain what WebGL is and how Four contributes to making WebGL accesssible to all.
+WebGL has gained a lot of traction since its specification was finalised in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is easier to pick up, but it still requires some effort as it is a different discipline altogether. That said, this article will continue to introduce WebGL and how Four joins the ranks in helping to make WebGL more accessible.
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
 ## What is WebGL?
 
-WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
+WebGL is a graphics API based on [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
 
 ## Introducing Four
 
-[Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to language of the WebGL API, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
+Four is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the language of the WebGL API; including attributes; uniforms; structures; shaders; programs and more. All of these examples implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
 ## How Four is structured
 
@@ -18,7 +18,7 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets. A few are expanded below 
+The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are expanded below 
 
 - [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
 - [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
@@ -30,9 +30,9 @@ The bedrock layer reflects, closely, the language of the WebGL API. Here lie the
 
 ### Masonry
 
-Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering [meshes](/allotrop3/four/wiki/Meshes) to architecting [structures](/allotrop3/four/wiki/Structure).
+Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering meshes to architecting structures.
 
-[Structures](/allotrop3/four/wiki/Structure) are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate [uniforms](/allotrop3/four/wiki/Uniform) - e.g. [Lights](/allotrop3/four/wiki/Light) and [cameras](/allotrop3/four/wiki/Camera). A [camera](/allotrop3/four/wiki/Camera) has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A [structure](/allotrop3/four/wiki/Structure) for a [camera](/allotrop3/four/wiki/Camera), in this instance, would generate the given [uniforms](/allotrop3/four/wiki/Uniform) and assume their values to exist within properties of the [structure](/allotrop3/four/wiki/Structure) using the same name. Subsequently binding a [structure](/allotrop3/four/wiki/Structure) would automate applying these values to the generated [uniforms](/allotrop3/four/wiki/Uniform). What makes this appealing is the ability to expose additional functionality through the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure) for the eventual computation and update of its [uniforms](/allotrop3/four/wiki/Uniform) at render time.
+Structures are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate uniforms - e.g. Lights and cameras. A camera has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
 
 ### Sentry
 
@@ -47,7 +47,7 @@ Quite simply, everything else.
 
 Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and include the script in your project.
 
-> [Four](https://github.com/allotrop3/four) uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
+> Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
 <script type="text/javascript" src="path/to/four.min.js"></script>
@@ -147,9 +147,9 @@ The shaders should be included using "shader script tags" in the HTML file.
 
 ## Further work
 
-The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+The intention of Four is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
-But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these:
+But before this, Four still needs some work. So for now, let's start with these:
 
 - Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
 - Reflection mapping
