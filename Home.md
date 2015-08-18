@@ -76,7 +76,7 @@ var view = new Four.Framebuffer();
 ```
 The program attaches the shaders that will be used to model and render the scene. The `selector` argument specifies a css class selector that points to the location of the shaders in the HTML.
 ```javascript
-var program = new Four.Program({ selector: ‘.your-shader-class’ });
+var program = new Four.Program({ selector: '.your-shader-class' });
 ```
 
 We further construct a mesh shape to visualise; a light source to illuminate the scene; and a three dimensional perspective projection through which to view it.
@@ -84,7 +84,7 @@ We further construct a mesh shape to visualise; a light source to illuminate the
 var camera = new Four.PerspectiveCamera({ program: program, location: [50, 50, 50] });
 var light = new Four.Light({ program: program, location: [10, 10, 10] });
 var mesh = new Four.Mesh({
-    buffers: new Four.VertexArrayObject({ program: program, attributes: [‘vec3 position’] }),
+    buffers: new Four.VertexArrayObject({ program: program, attributes: ['vec3 position'] }),
     vertices: […]
     material: new Four.Material({ program: program, diffuse: 0x9F8A60 })
 });
@@ -108,12 +108,13 @@ scene.render(view, camera, function() {
 
 Alongside the canvas and JavaScript you need the shader scripts. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
-The shaders should be included using “shader script tags” in the HTML file. Note their classes should have the same value as the selector passed to the program in the JavaScript above. Apply the same class to a combination of a vertex and fragment shader to instantiate a valid program.
+The shaders should be included using “shader script tags” in the HTML file. Note their classes should have the same value as the selector passed to the program in the JavaScript above. Apply the same class to a combination of a vertex and fragment shader to link a program.
 
-> The example given demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
+> The example below demonstrates the use of the [camera](/allotrop3/four/wiki/Camera) [structure](/allotrop3/four/wiki/Structure).
 
+The vertex shader executes once for every vertex passed through the position attribute `a_position`. The output of the vertex shader is assigned to the built-in variable, `gl_Position`.
 ```javascript
-<script class=“your-shader-class” type=“x-shader/x-vertex”>
+<script class="your-shader-class" type="x-shader/x-vertex">
     #version 100
     precision lowp float;
 
@@ -131,8 +132,9 @@ The shaders should be included using “shader script tags” in the HTML file. 
     }
 </script>
 ```
+Between the the vertex and fragment processors, there are two that need to happen before the scene can be rendered. Firstly primitives are constructed using the outputted vertices from the vertex processor, and secondly fragments are computed to be subsequently shaded with the colour outputted by the fragment processor in `gl_FragColor`.
 ```javascript
-<script class=“your-shader-class” type=“x-shader/x-fragment”>
+<script class="your-shader-class" type="x-shader/x-fragment">
 	#version 100 
     precision lowp float;
     
