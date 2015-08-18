@@ -2,7 +2,7 @@
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
-WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the `canvas` HTML element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
+WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0) specification that allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex due to its state machine architecture.
 
 [Four](https://github.com/allotrop3/four) is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the concepts familiar to an OpenGL application, including Attributes, Uniforms, Structures, Shaders, Programs and more; all of which implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
