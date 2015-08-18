@@ -148,7 +148,7 @@ The shaders should be included using "shader script tags" in the HTML file.
 
 ## Further work
 
-The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *forth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+The intention of [Four](https://github.com/allotrop3/four) is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
 But before this, [Four](https://github.com/allotrop3/four) still needs some work. So for now, let's start with these:
 
