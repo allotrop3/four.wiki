@@ -18,21 +18,21 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are expanded below 
+The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are covered below: 
 
 - [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
 - [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
 - [Attributes](/allotrop3/four/wiki/Attribute) maintain the variables defined in the shader source code with the `attribute` storage qualifier.
 - [Uniforms](/allotrop3/four/wiki/Uniforms) maintain the variables defined in the shader source code with the `uniform` storage qualifier.
 - [Framebuffers](/allotrop3/four/wiki/Framebuffers) create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
-- [Textures](/allotrop3/four/wiki/Texture)
-- [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject)
+- [Textures](/allotrop3/four/wiki/Texture) are storage containers for images usually mapped onto meshes to fake various details.
+- [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject) maintain the storage buffers for the vertex data to be processed in the shaders.
 
 ### Masonry
 
 Above the Bedrock layer reside the Masonry classes. These use the Bedrock layer to abstract new concepts to achieve various tasks; from rendering meshes to architecting structures.
 
-Structures are particularly noteworthy. They employ a similar "grouping" nature of the `struct` qualifier in shaders in that they collate uniforms - e.g. Lights and cameras. A camera has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
+Structures are particularly noteworthy. They employ a similar "grouping" nature of the `struct` in shaders in that they collate uniforms - e.g. lights and cameras. A camera has, among others, a projection matrix, modelview matrix and a normal matrix; all of which exist as uniforms in the shader to render meshes. A structure for a camera, in this instance, would generate the given uniforms and assume their values to exist within properties of the structure using the same name. Subsequently binding a structure would automate applying these values to the generated uniforms. What makes this appealing is the ability to expose additional functionality through the camera structure for the eventual computation and update of its uniforms at render time.
 
 ### Sentry
 
@@ -145,7 +145,7 @@ The shaders should be included using "shader script tags" in the HTML file.
 </script>
 ```
 
-## Further work
+## The future of Four
 
 The intention of Four is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
 
