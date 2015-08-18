@@ -1,4 +1,6 @@
-WebGL has gained a lot of traction since the ratification of its specification in 2011. With the help of frameworks like ThreeJS, BabylonJS and Play Canvas, this area of the web had become less daunting, even for the novice developer. That is not to say, however it is easy pick up, as it does require, at least, a keen interest to learn the fundamentals of computer graphics. That said, this article will continue to explain what WebGL is and how Four contributes to making WebGL accesssible to all.
+# Four
+
+WebGL has gained a lot of traction since the ratification of its specification in 2011. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area of the web had become less daunting, even for the new comers. That is not to say, however it is easy pick up, as it does require, at least, a keen interest to learn the fundamentals of computer graphics to truly exploit its full potential. That said, this article will continue to explain what WebGL is and how Four contributes to making WebGL accesssible to all.
 
 Most of us have heard about WebGL, and some reading this, maybe not at all. So to cover all basis: **What is WebGL?**
 
@@ -16,14 +18,13 @@ Fundamental to the framework is the multiple levels of abstractions as each one 
 
 ### Bedrock
 
-The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets.
+The bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup [shaders](/allotrop3/four/wiki/Shader), link [programs](/allotrop3/four/wiki/Program), and configure [framebuffer](/allotrop3/four/wiki/Framebuffer) render targets. A few are expanded below 
 
 - [Shaders](/allotrop3/four/wiki/Shader) are used used to maintain the source code that define the rendering routines.
 - [Programs](/allotrop3/four/wiki/Program) are objects to which shader objects can be attached.
 - [Attributes](/allotrop3/four/wiki/Attribute) maintain the variables defined in the shader source code with the `attribute` storage qualifier.
 - [Uniforms](/allotrop3/four/wiki/Uniforms) maintain the variables defined in the shader source code with the `uniform` storage qualifier.
 - [Framebuffers](/allotrop3/four/wiki/Framebuffers) create render targets for your Four application. A generic framebuffer instance establishes a reference to the canvas viewport as the destination for rendering.
-- [Renderbuffers](/allotrop3/four/wiki/Renderbuffer)
 - [Textures](/allotrop3/four/wiki/Texture)
 - [Vertex Array Objects](/allotrop3/four/wiki/VertexArrayObject)
 
