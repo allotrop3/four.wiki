@@ -132,7 +132,7 @@ The vertex shader executes once for every vertex passed through the position att
     }
 </script>
 ```
-Between the the vertex and fragment processors, there are two that need to happen before the scene can be rendered. Firstly primitives are constructed using the outputted vertices from the vertex processor, and secondly fragments are computed to be subsequently shaded with the colour outputted by the fragment processor in `gl_FragColor`.
+Between the vertex and fragment processors, there are two things that need to happen before the scene can be rendered. Firstly primitives are constructed using the outputted vertices from the vertex processor, and secondly fragments are computed to be subsequently shaded with the colour outputted by the fragment processor in `gl_FragColor`.
 ```javascript
 <script class="your-shader-class" type="x-shader/x-fragment">
 	#version 100 
@@ -143,6 +143,7 @@ Between the the vertex and fragment processors, there are two that need to happe
     }
 </script>
 ```
+With our rendering pipeline completed, our scene can be rendered to the view.
 
 ## The future of Four
 
