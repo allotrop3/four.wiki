@@ -14,7 +14,9 @@ The API itself is exposed through JavaScript (JS), the use of which can be repet
 
 ## Introducing Four
 
-Over the past three years working in the realms of web-based physics simulations using WebGL, I have realised the lack of a web-based physics engine. And, as the latter issue above suggests, perhaps this was due to the limited resources available to JavaScript. The intention of Four, therefore, is to expose another resource, the powerful parallel multi-core processor architecture of the Graphics Processing Unit (GPU) using General Purpose computing on the Graphics Processing Unit (GPGPU) - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units). GPU's on average have hundreds of processors ripe for the execution of such complex data structures. This opens up the web to a world of performant three dimensional physical simulation not possible otherwise; few of which will be coming soon out of the box.
+Over the past three years working in the realms of web-based physics simulations using WebGL, I have realised the lack of a web-based physics engine. And, as the latter issue above suggests, perhaps this was due to the limited resources available to JavaScript. The intention of Four, therefore, is to expose another resource, the powerful parallel multi-core processor architecture of the Graphics Processing Unit (GPU) using General Purpose computing on the Graphics Processing Unit (GPGPU) - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
+
+GPU's today, on average, have hundreds of processors ripe for the manipulation of large data structures. This opens up the web to a world of performant three dimensional physical simulations not possible otherwise. A few of will be coming soon out of the box. But for then we need a firm foundation to support it. This is the foundation of Four.
 
 ## How Four is structured
 
