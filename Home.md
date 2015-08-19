@@ -8,7 +8,7 @@ Most of us have heard about WebGL, and some reading this, maybe not at all. This
 
 ## What is WebGL?
 
-WebGL is a graphics API based on the [Open Graphics Library for Embedded Systems](https://www.khronos.org/opengles/) (OpenGL ES 2.0). It allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex to track due to its underlying state machine architecture.
+WebGL is a graphics API based on the Open Graphics Library for Embedded Systems (OpenGL ES 2.0). This allows for three dimensional rendering in a supported web browser using the HTML canvas element. The OpenGL ES 2.0 specification was chosen in lieu of the fact it was a reputable open-standard for computer graphics and, more importantly, as the name suggests, it was designed to perform optimally on embedded devices, such as mobiles and tablets. This was crucial given the broad device accessibility of modern browsers.  The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex to track due to its underlying state machine architecture.
 
 ## Introducing Four
 
