@@ -51,7 +51,7 @@ Download [Four](http://allotrop3.github.io/four/demo/scripts/four.min.js) and in
 > Four uses the gl-matrix library for matrix and vector manipulation; which is included in the framework. The documentation for the gl-matrix library can be found [here](http://glmatrix.net/docs/2.2.0/).
 
 ```javascript
-<script type=“text/javascript” src=“path/to/four.min.js”></script>
+<script type="text/javascript" src="path/to/four.min.js"></script>
 ```
 
 ### How to use it
