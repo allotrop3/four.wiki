@@ -8,19 +8,21 @@ Most of us have heard about WebGL, and some reading this, maybe not at all. This
 
 ## What is WebGL?
 
-WebGL is a graphics API based on the Open Graphics Library for Embedded Systems (OpenGL ES 2.0). This allows for three dimensional rendering in a supported web browser using the HTML canvas element. The OpenGL ES 2.0 specification was chosen in lieu of the fact it was a reputable open-standard for computer graphics and, more importantly, as the name suggests, it was designed to perform optimally on embedded devices, such as mobiles and tablets. This was crucial given the broad device accessibility of modern browsers.  The API itself is exposed through JavaScript, the use of which can be tediously repetitive and complex to track due to its underlying state machine architecture.
+WebGL is a graphics API based on the Open Graphics Library for Embedded Systems (OpenGL ES 2.0). This allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The OpenGL ES 2.0 specification was chosen in lieu of the fact it was a reputable open-standard for computer graphics and, more importantly, as the name suggests, it was designed to perform optimally on embedded devices, such as mobiles and tablets. This was crucial given the broad device accessibility of modern browsers.
+
+The API itself is exposed through JavaScript (JS), the use of which can be repetitive and complex as the nature of typical OpenGL-based applications imposed programming design paradigms and data structures this language was not prepared for; from object-oriented programming; to unary operators that enabled fast matrix manipulation; to the multiple cores they executed on. This can be problematic for physical simulations dependent on the manipulation of large matrix structures and here is where Four comes in.
 
 ## Introducing Four
 
-Four is a high level graphics API based on WebGL 1.0. It abstracts away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Notably the classes defined map directly to the language of the WebGL API; including attributes; uniforms; structures; shaders; programs and more. All of these examples implement the basic functions associated to them, but with fewer function calls to the user. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
+Over past three years working in the realms of web-based physics simulations using WebGL, I have realised the lack of a web-based physics engine. And, as the latter issue above suggests, perhaps this was due to the limited resources available to JavaScript. The intention of Four, therefore, is to expose another resource, the powerful parallel multi-core processor architecture of the Graphics Processing Unit (GPU); and create a platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units) - both custom and a many out of the box.
 
 ## How Four is structured
 
-Fundamental to the framework are the three levels of abstractions, namely Bedrock, Masonry and Rest. Each one uses the one below to build more user-friendly programming interfaces. You can work at any one of these levels to suit your needs.
+Fundamental to the framework are the three levels of abstractions, namely Bedrock, Masonry and Rest. It begins by abstracting away the repetition and complexity to hasten and simplify getting started whilst still exposing the flexibility you would have using the WebGL API directly. Each one uses the one below to build more efficient programming interfaces. This allows you, as the developer, to focus on what is important: **getting something on the screen**.
 
 ### Bedrock
 
-The Bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. A few are mentioned here: 
+The Bedrock layer reflects, closely, the language of the WebGL API. Here lie the scaffolding classes one would use to setup shaders, link programs, and configure framebuffer render targets. Notably the classes defined map directly to the language of the WebGL API; including attributes; uniforms; structures; shaders; programs and more. A few are explained here: 
 
 - **Shaders** are used used to maintain the source code that define the rendering routines.
 - **Programs** are objects to which shader objects can be attached.
@@ -100,7 +102,7 @@ scene.render(view, camera, function() {
 
 #### The other script
 
-Alongside the canvas and JavaScript you need the shader scripts. These are programs that run on the Graphics Processing Unit (GPU) to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
+Alongside the canvas and JavaScript you need the shader scripts. These are programs that run on the GPU to model and render the data provided by the [mesh](/allotrop3/four/wiki/Mesh). This is developed using the [Graphics Library Shading Language (GLSL)](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) and requires both a [vertex](/allotrop3/four/wiki/VertexShader) and [fragment](/allotrop3/four/wiki/FragmentShader) shader.
 
 The shaders should be included using “shader script tags” in the HTML file. Note their classes should have the same value as the selector passed to the program in the JavaScript above. Apply the same class to a combination of a vertex and fragment shader to link a program.
 
@@ -141,9 +143,7 @@ With our rendering pipeline completed, our scene can be rendered to the view.
 
 ## The future of Four
 
-The intention of Four is to numerically integrate the *fourth* dimension, that is time, to create a user-friendly platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units).
-
-But before this, Four still needs some work. So for now, let’s start with these:
+Four still needs some work before we move on to the physical simulations. So for now, let’s start with these:
 
 - Mesh defaults for basic geometries e.g. cube, tetrahederal, sphere etc.
 - Reflection mapping
@@ -156,4 +156,4 @@ But before this, Four still needs some work. So for now, let’s start with thes
 
 ## Conclusion
 
-Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function. It further as a tool to simplify the development of cross-browser 3D content for the web.
+Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function.
