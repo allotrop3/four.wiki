@@ -158,4 +158,4 @@ Four still needs some work before we move on to the physical simulations. So for
 
 ## Conclusion
 
-Four is a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function.
+Four hopes to serve as the goto physics engine for the web. It is also a great framework to start learning the fundamentals of graphics applications thanks to its various levels of abstractions as it encourages developers to breakdown into the abstractions to increase their understanding of how graphics applications function. 
