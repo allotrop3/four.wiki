@@ -1,6 +1,6 @@
 <img src="http://allotrop3.github.io/four/images/four.jpg">
 
-WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and particularly Microsoft, it is difficult to imagine a web without it. 
+WebGL has been around for a good few years now and we have watched it mature into the reliable and widely supported graphics technology it is today. With advocates like Google and Firefox, and Microsoft as of late, it is difficult to imagine a web without it. 
 
 Since its specification was finalised in 2011, it has gained an enormous following. With the help of frameworks like [ThreeJS](http://threejs.org/), [BabylonJS](http://www.babylonjs.com/) and [Play Canvas](https://playcanvas.com/), this area has become less daunting. Thanks to them it is much easier to pick up, but it still requires some study as it is a different discipline altogether.
 
@@ -10,11 +10,11 @@ Most of us have heard about WebGL, and some reading this, maybe not at all. This
 
 WebGL is a graphics API based on the Open Graphics Library for Embedded Systems (OpenGL ES 2.0). This allows for three dimensional rendering in a supported web browser using the HTML `canvas` element. The OpenGL ES 2.0 specification was chosen in lieu of the fact it was a reputable open-standard for computer graphics and, more importantly, as the name suggests, it was designed to perform optimally on embedded devices, such as mobiles and tablets. This was crucial given the broad device accessibility of modern browsers.
 
-The API itself is exposed through JavaScript (JS), the use of which can be repetitive and complex as the nature of typical OpenGL-based applications imposed programming design paradigms and data structures this language was not prepared for; from object-oriented programming; to unary operators that enabled fast matrix manipulation; to the multiple cores they executed on. This can be problematic for physical simulations dependent on the manipulation of large matrix structures and here is where Four comes in.
+The API itself is exposed through JavaScript (JS), the use of which can be repetitive and complex as the nature of typical OpenGL-based applications imposed programming design paradigms and data structures this language was not prepared for; from object-oriented programming; to unary operators that enabled fast matrix manipulation; to the multiple cores they executed on. This can be problematic for physical simulations dependent on the manipulation of large matrix structures. This is where Four comes in.
 
 ## Introducing Four
 
-Over past three years working in the realms of web-based physics simulations using WebGL, I have realised the lack of a web-based physics engine. And, as the latter issue above suggests, perhaps this was due to the limited resources available to JavaScript. The intention of Four, therefore, is to expose another resource, the powerful parallel multi-core processor architecture of the Graphics Processing Unit (GPU); and create a platform for performant physical simulations using General Purpose computing on the Graphics Processing Unit (GPGPU) techniques - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units) - both custom and a many out of the box.
+Over the past three years working in the realms of web-based physics simulations using WebGL, I have realised the lack of a web-based physics engine. And, as the latter issue above suggests, perhaps this was due to the limited resources available to JavaScript. The intention of Four, therefore, is to expose another resource, the powerful parallel multi-core processor architecture of the Graphics Processing Unit (GPU) using General Purpose computing on the Graphics Processing Unit (GPGPU) - read more about this [here](https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units). GPU's on average have hundreds of processors ripe for the execution of such complex data structures. This opens up the web to a world of performant three dimensional physical simulation not possible otherwise; few of which will be coming soon out of the box.
 
 ## How Four is structured
 
