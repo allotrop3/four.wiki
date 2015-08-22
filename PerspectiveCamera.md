@@ -65,3 +65,7 @@ The orientation of the projection.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Camera](/allotrop3/four/wiki/Camera).
+
+## Shader usage
+
+Refer to the [Camera](/allotrop3/four/wiki/Camera) class for the shader usage.
