@@ -33,20 +33,9 @@ The coefficient, linear and quadratic elements of the light source.
 
 ## Shader usage
 
-Below is the shader source code used to implement per-fragment point lighting in the fragment shader:
+Below is the shader source code used to implement per-fragment point lighting in the fragment shader. Note that point lights are dependent on the existence of a material instance. Be sure to include this in the shader source code below – see [Material](/allotrop3/four/wiki/Material).
 
 ```glsl
-
-struct material
-{
-    vec3 ambient;
-    vec3 diffuse;
-    vec3 specular;
-    int shading;
-    float shininess;
-    int type;
-};
-
 struct light
 {
     vec3 ambient;
