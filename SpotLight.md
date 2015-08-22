@@ -45,3 +45,48 @@ The position at which the light is aimed.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
+
+## Shader usage
+
+Below is the shader source code used to implement per-fragment spot lighting in the fragment shader. Note that spot lights are dependent on the [PointLight](/allotrop3/four/wiki/PointLight) implementation . Include the [PointLight](/allotrop3/four/wiki/PointLight) shader usage as part of the source code below.
+
+```glsl
+
+struct light
+{
+    vec3 ambient;
+    vec3 diffuse;
+    vec3 specular;
+    vec3 attenuation;
+    float intensity;
+    vec3 location;
+    int type;
+};
+
+uniform light u_light;
+
+varying vec3 v_position;
+varying vec3 v_normal;
+
+vec3 spotLight(vec3 base)
+{
+    vec3 normal = normalize(v_normal);
+    vec3 direction = normalize(u_light.location - v_position);
+    vec3 aim = normalize(u_light.direction);
+    float angle = acos(dot(-direction, aim));
+    float cutoff = radians(clamp(u_light.cutoff, 0.0, 90.0));
+
+    if (angle < cutoff)
+    {
+        return
+            pointLight(base) *
+            pow(dot(-direction, aim), u_light.exponent) *
+            u_light.intensity;
+        }
+        else
+        {
+            return vec3(0.0);
+        }
+    }
+}
+```
