@@ -36,7 +36,7 @@ The shininess of the material.
 
 ## Shader usage
 
-Below is the shader source code used to implement Phong materials in the vertex shader:
+Below is the shader source code used to implement Phong materials in the fragment shader:
 
 ```glsl
 struct material
