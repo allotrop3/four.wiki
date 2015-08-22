@@ -48,3 +48,21 @@ The pattern of the material.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+## Shader usage
+
+Below is the shader source code used to implement materials in the vertex shader:
+
+```glsl
+struct material
+{
+    vec3 ambient;
+    vec3 diffuse;
+    vec3 specular;
+    int shading;
+    float shininess;
+    int type;
+};
+
+uniform material u_material;
+```
