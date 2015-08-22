@@ -184,7 +184,7 @@ Name | Type | Default | Description
 
 ## Shader usage
 
-Below is the shader source code used to implement a camera projection:
+Below is the shader source code used to implement a camera projection in the vertex shader:
 
 ```c
 struct camera
