@@ -33,9 +33,37 @@ The coefficient, linear and quadratic elements of the light source.
 
 ## Shader source
 
-Below is the shader source code used to implement point lighting:
+Below is the shader source code used to implement per-fragment point lighting:
 
 ```glsl
+
+struct material
+{
+    vec3 ambient;
+    vec3 diffuse;
+    vec3 specular;
+    int shading;
+    float shininess;
+    int type;
+};
+
+struct light
+{
+    vec3 ambient;
+    vec3 diffuse;
+    vec3 specular;
+    vec3 attenuation;
+    float intensity;
+    vec3 location;
+    int type;
+};
+
+uniform material u_material;
+uniform light u_light;
+
+varying vec3 v_position;
+varying vec3 v_normal;
+
 vec3 pointLight(vec3 base)
 {
     vec3 normal = normalize(v_normal);
@@ -43,16 +71,23 @@ vec3 pointLight(vec3 base)
     float weight = max(dot(direction, normal), 0.0);
     vec3 color = vec3(0.0);
     float range = length(direction);
-    float attenuation = 1.0 / (u_light.attenuation.x + u_light.attenuation.y * range + u_light.attenuation.z * pow(range, 2.0));
+    float attenuation = 1.0 / (
+        u_light.attenuation.x +
+        u_light.attenuation.y * range +
+        u_light.attenuation.z * pow(range, 2.0)
+    );
     vec3 ambient = u_light.ambient * u_material.ambient;
-    vec3 diffuse = u_light.intensity * u_light.diffuse * (u_material.diffuse + base) * weight;
+    vec3 diffuse = u_light.intensity * u_light.diffuse *
+        (u_material.diffuse + base) * weight;
     vec3 specular = vec3(0.0);
-
+    
+    // Phong material
     if (u_material.type == 1)
     {
         if (weight > 0.0)
         {
-            specular = u_light.specular * u_material.specular * pow(max(dot(reflect(-direction, normal), normalize(-v_position)), 0.0), u_material.shininess);
+            specular = u_light.specular * u_material.specular *
+                pow(max(dot(reflect(-direction, normal), normalize(-v_position)), 0.0), u_material.shininess);
         }
     }
     return (ambient + diffuse + specular) * attenuation;
