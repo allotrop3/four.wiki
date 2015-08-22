@@ -51,3 +51,34 @@ The location of the light source.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
+
+## Shader usage
+
+There are currently two forms of lights available in Four, namely, point lights and spot lights. Each light has a given type number that can be used to check against for different lighting. Have a look below at how this can be implemented in your fragment shader:
+
+```glsl
+void main()
+{
+    vec3 color = vec3(0.0);
+
+    // Directional light
+    if (u_light.type == 1)
+    {
+        // todo
+    }
+
+    // Point light
+    if (u_light.type == 2)
+    {
+        color = pointLight(vec3(0.0));
+    }
+
+    // Spot light
+    if (u_light.type == 3)
+    {
+        color = spotLight(vec3(0.0));
+    }
+
+    gl_FragColor = vec4(color, 1.0);
+}
+```
