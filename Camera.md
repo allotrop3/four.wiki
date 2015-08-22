@@ -181,3 +181,23 @@ Translate the camera by given translation units along the z axis.
 Name | Type | Default | Description
 --- | --- | --- | ---
 `translate` | `number` | | Specifies the translation along the z axis.
+
+## Shader usage
+
+Below is the shader source code used to implement a camera projection:
+
+```c
+struct camera
+{
+    mat4 projectionMatrix;
+    mat4 modelViewMatrix;
+    mat3 normalMatrix;
+}
+
+uniform camera u_camera;
+
+void main()
+{
+    gl_Position = u_camera.projectionMatrix * u_camera.modelViewMatrix * {your vertex position attribute};
+}
+```
