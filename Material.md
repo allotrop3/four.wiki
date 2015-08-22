@@ -51,7 +51,7 @@ The pattern of the material.
 
 ## Shader usage
 
-Below is the shader source code used to implement materials in the vertex shader:
+Below is the shader source code used to implement materials in the fragment shader:
 
 ```glsl
 struct material
