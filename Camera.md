@@ -186,7 +186,7 @@ Name | Type | Default | Description
 
 Below is the shader source code used to implement a camera projection in the vertex shader:
 
-```c
+```glsl
 struct camera
 {
     mat4 projectionMatrix;
