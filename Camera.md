@@ -198,6 +198,9 @@ uniform camera u_camera;
 
 void main()
 {
-    gl_Position = u_camera.projectionMatrix * u_camera.modelViewMatrix * {your vertex position attribute};
+    gl_Position =
+        u_camera.projectionMatrix *
+        u_camera.modelViewMatrix *
+        {your vertex position attribute};
 }
 ```
