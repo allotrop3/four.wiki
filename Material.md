@@ -60,7 +60,6 @@ struct material
     vec3 diffuse;
     vec3 specular;
     int shading;
-    float shininess;
     int type;
 };
 
