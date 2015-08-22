@@ -31,9 +31,9 @@ The coefficient, linear and quadratic elements of the light source.
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity), [Structure](/allotrop3/four/wiki/Structure) and [Light](/allotrop3/four/wiki/Light).
 
-## Shader source
+## Shader usage
 
-Below is the shader source code used to implement per-fragment point lighting:
+Below is the shader source code used to implement per-fragment point lighting in the fragment shader:
 
 ```glsl
 
