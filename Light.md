@@ -3,13 +3,12 @@
 A light source to globally illuminate the scene.
 
 ```javascript
-new Four.Light({ name, program*, path, uniforms, ambient, diffuse, specular, intensity, location })
+new Four.Light({ name, path, uniforms, ambient, diffuse, specular, intensity, location })
 ```
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `light` | Specifies the entities friendly name.
-`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the light is used.
 `path` | `string` | `light` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `ambient` | `hexadecimal` | `0x000000` | Specifies the ambient component of the light source.
