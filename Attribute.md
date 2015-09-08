@@ -3,13 +3,12 @@
 A attribute is a GLSL variable declared with the `attribute` storage qualifier. This provides a wrapper to simplify locating, enabling and disabling generic vertex attributes. Vertex attributes are used to communicate from "outside" to the vertex shader. Unlike uniform variables, values are provided per vertex (and not globally for all vertices). Each generic vertex attribute array is initially disabled and isn't accessed when `gl[drawElements|drawArrays]` is called.
 
 ```javascript
-new Four.Attribute({ name, program*, attribute*, length, format, normalize, offset })
+new Four.Attribute({ name, attribute*, length, format, normalize, offset })
 ```
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `attribute` | Specifies the entities friendly name.
-`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the generic vertex attribute is used.
 `attribute` | _`string`_ | | Specifies the generic vertex attribute variable as is declared in the shader. The name implies the `a_` namespace is used as per the attribute variable naming convention.
 `length` | _`number`_ | | Specifies the number of components per generic vertex attribute. Must be 1, 2, 3, 4.
 `format` | _`number`_ | `gl.FLOAT` | Specifies the data type of each component in the array.
