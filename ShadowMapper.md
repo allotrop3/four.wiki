@@ -9,8 +9,8 @@ new Four.ShadowMapper({ name, path, uniforms })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `camera` | Specifies the entities friendly name.
-`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `[]` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`path` | _`string`_ | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | _`Array`_ | `[]` | Specifies a collection of related uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 
 ## Properties
 
