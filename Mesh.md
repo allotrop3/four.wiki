@@ -11,12 +11,12 @@ Name | Type | Default | Description
 `name` | _`string`_ | `mesh` | Specifies the entities friendly name.
 `vao` | [_**`VertexArrayObject`**_](/allotrop3/four/wiki/VertexArrayObject) | `undefined` | Specifies the vertex array object via which the mesh data is stored and sent to the shader.
 `loader` | [_**`MeshLoader*`**_](/allotrop3/four/wiki/MeshLoader) | `undefined` | Specifies a mesh loader from which to get the vertex data for the mesh.
-`vertices` | `Array` | `[]` | Specifies the mesh vertex positions.
-`colors` | `Array` | `[]` | Specifies the mesh vertex colors.
-`uvs` | `Array` | `[]` | Specifies the mesh vertex texture mapping coordinates.
-`normals` | `Array` | `[]` | Specifies the mesh vertex normals.
-`indices` | `boolean|Uint16Array` | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
-`usage` | `number` | `gl.STATIC_DRAW` | Specifies the expected usage pattern of the data store.
+`vertices` | _`Array`_ | `[]` | Specifies the mesh vertex positions.
+`colors` | _`Array`_ | `[]` | Specifies the mesh vertex colors.
+`uvs` | _`Array`_ | `[]` | Specifies the mesh vertex texture mapping coordinates.
+`normals` | _`Array`_ | `[]` | Specifies the mesh vertex normals.
+`indices` | _`boolean|Uint16Array`_ | `false` | Specifies the indices used to construct the primitives if it uses an element array buffer object. If it does not, this value is set to `false`. The initial value is `false`.
+`usage` | _`number`_ | `gl.STATIC_DRAW` | Specifies the expected usage pattern of the data store.
 `material` | [_**`Material*`**_](/allotrop3/four/wiki/Material) | | Specifies the visual make-up of the mesh.
 
 ## Properties
