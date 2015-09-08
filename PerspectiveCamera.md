@@ -9,17 +9,17 @@ new Four.PerspectiveCamera({ name, path, uniforms, background, width, height, fo
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `perspective.camera` | Specifies the entities friendly name.
-`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
-`background` | `hexadecimal` | `0x000000` | Specifies the clear value for the color buffers.
-`width` | `number` | `gl.canvas.width` | Specifies the projection width. The initial value is set to the width of the canvas.
-`height` | `number` | `gl.canvas.height` | Specifies the projection height. The initial value is set to the height of the canvas.
-`fov` | `number` | `45` | Specifies the field of view of the projection.
-`near` | `number` | `0.1` | Specifies the front most boundary of the projection.
-`far` | `number` | `1000` | Specifies the back most boundary of the projection.
-`direction` | `vec3` | `[0, 0, 0]` | Specifies the position at which the projection is aimed.
-`location` | `vec3` | | Specifies the position of the projection.
-`up` | `vec3` | `[0, 1, 0]` | Specifies the orientation of the projection.
+`path` | _`string`_ | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | _`Array`_ | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`background` | _`hexadecimal`_ | `0x000000` | Specifies the clear value for the color buffers.
+`width` | _`number`_ | `gl.canvas.width` | Specifies the projection width. The initial value is set to the width of the canvas.
+`height` | _`number`_ | `gl.canvas.height` | Specifies the projection height. The initial value is set to the height of the canvas.
+`fov` | _`number`_ | `45` | Specifies the field of view of the projection.
+`near` | _`number`_ | `0.1` | Specifies the front most boundary of the projection.
+`far` | _`number`_ | `1000` | Specifies the back most boundary of the projection.
+`direction` | _`vec3`_ | `[0, 0, 0]` | Specifies the position at which the projection is aimed.
+`location` | _`vec3`_ | | Specifies the position of the projection.
+`up` | _`vec3`_ | `[0, 1, 0]` | Specifies the orientation of the projection.
 
 ## Properties
 
