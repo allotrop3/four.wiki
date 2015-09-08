@@ -9,7 +9,7 @@ new Four.Texture({ name, image*, lod, components, format, magnification, minific
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `texture` | Specifies the entities friendly name.
-`lod` | _`number` | `0` | Specifies the level of detail.
+`lod` | _`number`_ | `0` | Specifies the level of detail.
 `components` | _`number`_ | `gl.RGBA` | Specifies the color format.
 `format` | _`number`_ | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
 `magnification` | _`number`_ | `gl.NEAREST` | Specifies the magnification sampling filter - `LINEAR | LINEAR_MIPMAP_NEAREST | LINEAR_MIPMAP_LINEAR `
