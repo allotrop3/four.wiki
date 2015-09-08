@@ -11,7 +11,7 @@ Name | Type | Default | Description
 `name` | _`string`_ | `uniform` | Specifies the entities friendly name.
 `path` | _`string`_ | `undefined` | Specifies the `struct` path in which this uniform can be found.
 `uniform` | _`string`_ | | Specifies the uniform variable as is declared in the shader. The name implies the `u_` namespace is used as per the uniform variable naming convention.
-`format` | `number` | | Specifies the data format of the uniform - `i | vec2i | vec3i | vec4i | f | vec2f | vec3f | vec4f | mat2 | mat3 | mat4`.
+`format` | _`number`_ | | Specifies the data format of the uniform - `i | vec2i | vec3i | vec4i | f | vec2f | vec3f | vec4f | mat2 | mat3 | mat4`.
 
 ## Properties
 
@@ -40,4 +40,4 @@ Assigns the given value to the uniform.
 Name | Type | Default | Description
 --- | --- | --- | ---
 `program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the uniform is used.
-`value` | `number` | | Specifies the value of the uniform.
+`value` | _`number`_ | | Specifies the value of the uniform.
