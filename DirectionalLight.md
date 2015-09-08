@@ -3,13 +3,12 @@
 A directional light radiates light in a specific direction.
 
 ```javascript
-new Four.DirectionalLight({ name, program*, path, uniforms, ambient, diffuse, specular, intensity, location, direction })
+new Four.DirectionalLight({ name, path, uniforms, ambient, diffuse, specular, intensity, location, direction })
 ```
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `directional.light` | Specifies the entities friendly name.
-`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the light is used.
 `path` | `string` | `light` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f intensity', 'vec3 location', 'vec3 direction']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `ambient` | `hexadecimal` | `0x000000` | Specifies the ambient component of the light source.
