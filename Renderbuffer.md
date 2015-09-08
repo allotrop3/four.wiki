@@ -9,8 +9,8 @@ new Four.Renderbuffer({ name, width*, height* })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `renderbuffer` | Specifies the entities friendly name.
-`width`	| `number` | | Specifies the width of the renderbuffer.
-`height` | `number` | | Specifies the height of the renderbuffer.
+`width`	| _`number`_ | | Specifies the width of the renderbuffer.
+`height` | _`number`_ | | Specifies the height of the renderbuffer.
 
 ## Properties
 
