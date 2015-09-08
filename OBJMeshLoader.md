@@ -8,8 +8,8 @@ new Four.OBJMeshLoader({ name, path* })
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`name` | `string` | `mesh.loader` | Specifies the entities friendly name.
-`path` | `string` | | Specifies the relative path to the mesh file.
+`name` | _`string`_ | `mesh.loader` | Specifies the entities friendly name.
+`path` | _`string`_ | | Specifies the relative path to the mesh file.
 
 ## Properties
 
