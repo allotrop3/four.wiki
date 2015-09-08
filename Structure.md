@@ -3,13 +3,12 @@
 A structure, at a high-level, is a concept that groups a collection of related uniforms and their values. Alternatively, it is an abstraction layer to link client-side properties with their uniform counter-part, thereby simplifying the process of updating uniforms on the shader. Extensions, however, may introduce functionality bespoke to a particular concept.
 
 ```javascript
-new Four.Structure({ name, program*, path, uniforms })
+new Four.Structure({ name, path, uniforms })
 ```
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `shader` | Specifies the entities friendly name.
-`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the uniforms should be located.
 `path` | `string` | `undefined` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `[]` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 
