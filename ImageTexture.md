@@ -9,15 +9,15 @@ new Four.ImageTexture(name, image*, lod, components, format, magnification, mini
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `image.texture` | Specifies the entities friendly name.
-`path` | `string` | | Specifies the relative path to the image file.
-`lod` | `number` | `0` | Specifies the level of detail.
-`components` | `number` | `gl.RGBA` | Specifies the color format.
-`format` | `number` | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
-`magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter.
-`minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter.
-`S` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
-`T` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
-`anisotropy` | `boolean|number` | `false` | Specifies the level of anisotropic filtering.
+`path` | _`string`_ | | Specifies the relative path to the image file.
+`lod` | _`number`_ | `0` | Specifies the level of detail.
+`components` | _`number`_ | `gl.RGBA` | Specifies the color format.
+`format` | _`number`_ | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
+`magnification` | _`number`_ | `gl.NEAREST` | Specifies the magnification sampling filter.
+`minification` | _`number`_ | `gl.NEAREST` | Specifies the minification sampling filter.
+`S` | _`number`_ | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
+`T` | _`number`_ | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
+`anisotropy` | _`boolean|number`_ | `false` | Specifies the level of anisotropic filtering.
 
 ## Properties
 
