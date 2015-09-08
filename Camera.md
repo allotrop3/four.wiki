@@ -3,7 +3,7 @@
 A camera simplifies transforming the perspective of the view, including scaling, rotating and translating, thereby configuring projections into framebuffers or output display.
 
 ```javascript
-new Four.Camera({ name, program*, path, uniforms, background })
+new Four.Camera({ name, path, uniforms, background })
 ```
 
 Name | Type | Default | Description
