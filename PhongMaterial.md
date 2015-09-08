@@ -3,13 +3,12 @@
 A phong material uses the Blinn-Phong shading model.
 
 ```javascript
-new Four.PhongMaterial({ name, program*, path, uniforms, ambient, diffuse, specular, shading, shininess })
+new Four.PhongMaterial({ name, path, uniforms, ambient, diffuse, specular, shading, shininess })
 ```
 
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `phong.material` | Specifies the entities friendly name.
-`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) |  | Specifies the program in which the material is used.
 `path` | `string` | `material` | Specifies the shader `struct` path to the uniforms, if required.
 `uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'vec3 specular', 'f shininess', 'i shading']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `ambient` | `hexdecimal` | `0xFFFFFF` | Specifies the ambient component of the material.
