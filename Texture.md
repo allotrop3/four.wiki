@@ -9,13 +9,13 @@ new Four.Texture({ name, image*, lod, components, format, magnification, minific
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `texture` | Specifies the entities friendly name.
-`lod` | `number` | `0` | Specifies the level of detail.
-`components` | `number` | `gl.RGBA` | Specifies the color format.
-`format` | `number` | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
-`magnification` | `number` | `gl.NEAREST` | Specifies the magnification sampling filter - `LINEAR | LINEAR_MIPMAP_NEAREST | LINEAR_MIPMAP_LINEAR `
-`minification` | `number` | `gl.NEAREST` | Specifies the minification sampling filter - `LINEAR`
-`S` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
-`T` | `number` | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
+`lod` | _`number` | `0` | Specifies the level of detail.
+`components` | _`number`_ | `gl.RGBA` | Specifies the color format.
+`format` | _`number`_ | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
+`magnification` | _`number`_ | `gl.NEAREST` | Specifies the magnification sampling filter - `LINEAR | LINEAR_MIPMAP_NEAREST | LINEAR_MIPMAP_LINEAR `
+`minification` | _`number`_ | `gl.NEAREST` | Specifies the minification sampling filter - `LINEAR`
+`S` | _`number`_ | `gl.CLAMP_TO_EDGE` | Specifies the horizontal texture wrapping method.
+`T` | _`number`_ | `gl.CLAMP_TO_EDGE` | Specifies the vertical texture wrapping method.
 
 ## Classes
 
