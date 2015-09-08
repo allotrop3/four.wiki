@@ -10,7 +10,7 @@ Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `mesh` | Specifies the entities friendly name.
 `vao` | [_**`VertexArrayObject`**_](/allotrop3/four/wiki/VertexArrayObject) | `undefined` | Specifies the vertex array object via which the mesh data is stored and sent to the shader.
-`loader` | [_**`MeshLoader*`**_](/allotrop3/four/wiki/MeshLoader) | | Specifies a mesh loader from which to get the vertex data for the mesh.
+`loader` | [_**`MeshLoader*`**_](/allotrop3/four/wiki/MeshLoader) | `undefined` | Specifies a mesh loader from which to get the vertex data for the mesh.
 `vertices` | `Array` | `[]` | Specifies the mesh vertex positions.
 `colors` | `Array` | `[]` | Specifies the mesh vertex colors.
 `uvs` | `Array` | `[]` | Specifies the mesh vertex texture mapping coordinates.
