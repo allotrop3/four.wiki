@@ -9,8 +9,8 @@ new Four.Structure({ name, path, uniforms })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `shader` | Specifies the entities friendly name.
-`path` | `string` | `undefined` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `[]` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`path` | _`string`_ | `undefined` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | _`Array`_ | `[]` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 
 ## Classes
 
