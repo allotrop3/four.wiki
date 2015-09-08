@@ -9,12 +9,12 @@ new Four.Material({ name, path, uniforms, pattern ambient, diffuse, shading })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `material` | Specifies the entities friendly name.
-`path` | `string` | `material` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `['vec3 ambient', 'vec3 diffuse', 'i shading']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`path` | _`string`_ | `material` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | _`Array`_ | `['vec3 ambient', 'vec3 diffuse', 'i shading']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
 `pattern` | [_**`Texture*`**_](/allotrop3/four/wiki/Texture) | | Specifies the pattern of the material.
-`ambient` | `hexdecimal` | `0xFFFFFF` | Specifies the ambient component of the material.
-`diffuse` | `hexdecimal` | `0x000000` | Specifies the diffuse component of the material.
-`shading` | `string` | `smooth` | Specifies the applied method of shading.
+`ambient` | _`hexdecimal`_ | `0xFFFFFF` | Specifies the ambient component of the material.
+`diffuse` | _`hexdecimal`_ | `0x000000` | Specifies the diffuse component of the material.
+`shading` | _`string`_ | `smooth` | Specifies the applied method of shading.
 
 ## Classes
 
@@ -47,20 +47,3 @@ The pattern of the material.
 ## Methods
 
 > See inherited methods - [Entity](/allotrop3/four/wiki/Entity) and [Structure](/allotrop3/four/wiki/Structure).
-
-## Shader usage
-
-Below is the shader source code used to implement materials in the fragment shader:
-
-```glsl
-struct material
-{
-    vec3 ambient;
-    vec3 diffuse;
-    vec3 specular;
-    int shading;
-    int type;
-};
-
-uniform material u_material;
-```
