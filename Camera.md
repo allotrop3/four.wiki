@@ -9,9 +9,9 @@ new Four.Camera({ name, path, uniforms, background })
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `camera` | Specifies the entities friendly name.
-`path` | `string` | `camera` | Specifies the shader `struct` path to the uniforms, if required.
-`uniforms` | `Array` | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
-`background` | `hexadecimal` | `0x000000` | Specifies the clear value for the color buffers.
+`path` | _`string`_ | `camera` | Specifies the shader `struct` path to the uniforms, if required.
+`uniforms` | _`Array`_ | `['mat4 projectionMatrix', 'mat4 modelViewMatrix', 'mat3 normalMatrix']` | Specifies the uniform variables as is declared in the shader. The names imply the `u_` namespace is used as per the uniform variable naming convention. If the `struct` path is defined, the `u_` namespace is implied on the `path` instead.
+`background` | _`hexadecimal`_ | `0x000000` | Specifies the clear value for the color buffers.
 
 ## Classes
 
@@ -64,9 +64,9 @@ Zoom the camera by a given multiplier.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`scaleX` | `number` | | Specifies the scale multiplier along the x axis.
-`scaleY` | `number` | | Specifies the scale multiplier along the y axis.
-`scaleZ` | `number` | | Specifies the scale multiplier along the z axis.
+`scaleX` | _`number`_ | | Specifies the scale multiplier along the x axis.
+`scaleY` | _`number`_ | | Specifies the scale multiplier along the y axis.
+`scaleZ` | _`number`_ | | Specifies the scale multiplier along the z axis.
 
 
 
@@ -76,7 +76,7 @@ Zoom the camera by a given multiplier along the x axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`scale` | `number` | | Specifies the scale multiplier along the x axis.
+`scale` | _`number`_ | | Specifies the scale multiplier along the x axis.
 
 
 
@@ -86,7 +86,7 @@ Zoom the camera by a given multiplier along the y axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`scale` | `number` | | Specifies the scale multiplier along the y axis.
+`scale` | _`number`_ | | Specifies the scale multiplier along the y axis.
 
 
 
@@ -96,7 +96,7 @@ Zoom the camera by a given multiplier along the z axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`scale` | `number` | | Specifies the scale multiplier along the z axis.
+`scale` | _`number`_ | | Specifies the scale multiplier along the z axis.
 
 
 
@@ -106,8 +106,8 @@ Rotate the camera by a given amount around the given axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`rotation` | `number` | | Specifies the rotation in degrees around the given pivot.
-`pivot` | `string` | `y` | Specifies the axis around which to rotate.
+`rotation` | _`number`_ | | Specifies the rotation in degrees around the given pivot.
+`pivot` | _`string`_ | `y` | Specifies the axis around which to rotate.
 
 
 
@@ -117,7 +117,7 @@ Rotate the camera by a given amount around the x axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`rotation` | `number` | | Specifies the rotation in degrees around the x axis.
+`rotation` | _`number`_ | | Specifies the rotation in degrees around the x axis.
 
 
 
@@ -127,7 +127,7 @@ Rotate the camera by a given amount around the y axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`rotation` | `number` | | Specifies the rotation in degrees around the y axis.
+`rotation` | _`number`_ | | Specifies the rotation in degrees around the y axis.
 
 
 
@@ -137,7 +137,7 @@ Rotate the camera by a given amount around the z axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`rotation` | `number` | | Specifies the rotation in degrees around the z axis.
+`rotation` | _`number`_ | | Specifies the rotation in degrees around the z axis.
 
 
 
@@ -147,9 +147,9 @@ Translate the camera by given translation units.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`translateX` | `number` | | Specifies the translation along the x axis.
-`translateY` | `number` | | Specifies the translation along the y axis.
-`translateZ` | `number` | | Specifies the translation along the z axis.
+`translateX` | _`number`_ | | Specifies the translation along the x axis.
+`translateY` | _`number`_ | | Specifies the translation along the y axis.
+`translateZ` | _`number`_ | | Specifies the translation along the z axis.
 
 
 
@@ -159,7 +159,7 @@ Translate the camera by given translation units along the x axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`translate` | `number` | | Specifies the translation along the x axis.
+`translate` | _`number`_ | | Specifies the translation along the x axis.
 
 
 
@@ -169,7 +169,7 @@ Translate the camera by given translation units along the y axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`translate` | `number` | | Specifies the translation along the y axis.
+`translate` | _`number`_ | | Specifies the translation along the y axis.
 
 
 
@@ -179,27 +179,4 @@ Translate the camera by given translation units along the z axis.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`translate` | `number` | | Specifies the translation along the z axis.
-
-## Shader usage
-
-Below is the shader source code used to implement a camera projection in the vertex shader:
-
-```glsl
-struct camera
-{
-    mat4 projectionMatrix;
-    mat4 modelViewMatrix;
-    mat3 normalMatrix;
-}
-
-uniform camera u_camera;
-
-void main()
-{
-    gl_Position =
-        u_camera.projectionMatrix *
-        u_camera.modelViewMatrix *
-        {your vertex position attribute};
-}
-```
+`translate` | _`number`_ | | Specifies the translation along the z axis.
