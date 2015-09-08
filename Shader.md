@@ -9,8 +9,8 @@ new Four.Shader({ name, selector* }, type*)
 Name | Type | Default | Description
 --- | --- | --- | ---
 `name` | _`string`_ | `shader` | Specifies the entities friendly name.
-`selector` | `string` | | Specifies a css class selector that points to the location of the shader in the HTML.
-`type` | `number` | | Specifies the type of shader.
+`selector` | _`string`_ | | Specifies a css class selector that points to the location of the shader in the HTML.
+`type` | _`number`_ | | Specifies the type of shader.
 
 ## Classes
 
