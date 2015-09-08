@@ -57,13 +57,14 @@ Name | Type | Default | Description
 
 
 
-_`undefined`_ **`enable(stride)`**
+_`undefined`_ **`enable(program*, stride)`**
 
 Enable the generic vertex attribute and define an array of generic vertex attribute data.
 
 Name | Type | Default | Description
 --- | --- | --- | ---
-`stride` | `number ` | `0` | Specifies the byte offset between consecutive generic vertex attributes. If `stride` is `0`, the generic vertex attributes are understood to be tightly packed in the array. The initial value is `0`.
+`program` | [_**`Program`**_](/allotrop3/four/wiki/Program) | | Specifies the program in which the attribute is used.
+`stride` | `number` | `0` | Specifies the byte offset between consecutive generic vertex attributes. If `stride` is `0`, the generic vertex attributes are understood to be tightly packed in the array. The initial value is `0`.
 
 
 
