@@ -14,7 +14,7 @@ Name | Type | Default | Description
 `width` | _`number`_ | | Specifies the width of the texture.
 `height` | _`number`_ | | Specifies the height of the texture.
 `length` | _`number`_ | `4` | Specifies the number of components for the given color format.
-`components` | _`number`_ | `gl.RGB` | Specifies the color format.
+`components` | _`number`_ | `gl.RGBA` | Specifies the color format.
 `format` | _`number`_ | `gl.UNSIGNED_BYTE` | Specifies the data precision of the components.
 `magnification` | _`number`_ | `gl.NEAREST` | Specifies the magnification sampling filter.
 `minification` | _`number`_ | `gl.NEAREST` | Specifies the minification sampling filter.
